@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:uja-graduate-fellowship@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:UJA Graduate Fellowship Program deadline
+DESCRIPTION:March 1\, 2027 at 5:00 PM Confirm the deadline on the official page: https://www.ujafedny.org/stay-informed/resources/uja-graduate-fellowship-program
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/uja-graduate-fellowship/
+END:VEVENT
+END:VCALENDAR

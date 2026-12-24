@@ -49,6 +49,22 @@ input, select, button, textarea {
   font: inherit;
 }
 button { background: var(--navy); color: white; border: 0; cursor: pointer; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.actions button, .actions .calendar {
+  width: auto;
+  margin: 0;
+  padding: 8px 12px;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 0.9rem;
+}
+.actions .calendar {
+  display: inline-block;
+  border: 1px solid var(--navy);
+  text-decoration: none;
+  background: white;
+}
+.related { margin-top: 24px; }
+.related ul { padding-left: 1.2rem; }
 .card {
   background: var(--card);
   border: 1px solid var(--line);

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:israel-quest-grant@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Israel Quest Grant deadline
+DESCRIPTION:April 1\, 2027. Applications are reviewed on a rolling basis. Confirm the deadline on the official page: https://www.shalomdc.org/get-involved/teens-youth/israel-quest/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/israel-quest-grant/
+END:VEVENT
+END:VCALENDAR

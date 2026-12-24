@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:omaha-academic-excellence-scholarship@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:David Keiser and Lillian Keiser Stoms Academic Excellence Scholarship deadline
+DESCRIPTION:March 1\, 2027 Confirm the deadline on the official page: https://www.jewishomaha.org/academic-excellence-scholarship/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-academic-excellence-scholarship/
+END:VEVENT
+END:VCALENDAR

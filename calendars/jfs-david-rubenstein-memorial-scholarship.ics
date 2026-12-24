@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jfs-david-rubenstein-memorial-scholarship@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:JFS–David Rubenstein Memorial Scholarship deadline
+DESCRIPTION:January 15\, 2027 Confirm the deadline on the official page: https://www.jfssd.org/jewish-community/jewish-community-services/jfs-david-rubenstein-memorial-scholarship/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/jfs-david-rubenstein-memorial-scholarship/
+END:VEVENT
+END:VCALENDAR

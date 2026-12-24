@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:omaha-post-secondary-scholarship@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Jewish Federation of Omaha Post-Secondary Education Scholarship deadline
+DESCRIPTION:March 1\, 2027 Confirm the deadline on the official page: https://www.jewishomaha.org/post-secondary-education-scholarship/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-post-secondary-scholarship/
+END:VEVENT
+END:VCALENDAR

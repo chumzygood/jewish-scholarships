@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:omaha-camp-israel-scholarships@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:JFO scholarships for JCC summer camp\, Jewish overnight camp\, and Israel programs deadline
+DESCRIPTION:January 27\, 2027 Confirm the deadline on the official page: https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-camp-israel-scholarships/
+END:VEVENT
+END:VCALENDAR

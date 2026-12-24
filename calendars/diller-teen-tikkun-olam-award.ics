@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:diller-teen-tikkun-olam-award@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Diller Teen Tikkun Olam Award deadline
+DESCRIPTION:January 7\, 2027 Confirm the deadline on the official page: https://dillerteenawards.org/apply/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/diller-teen-tikkun-olam-award/
+END:VEVENT
+END:VCALENDAR

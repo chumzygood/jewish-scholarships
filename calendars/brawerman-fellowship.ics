@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:brawerman-fellowship@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Geri and Richard Brawerman Fellowship deadline
+DESCRIPTION:February 8\, 2027 Confirm the deadline on the official page: https://jewishla.spectrumportal.net/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/brawerman-fellowship/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:houston-camp-israel-scholarships@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Jewish Federation of Greater Houston Camp and Israel Scholarships deadline
+DESCRIPTION:April 30\, 2027. Applications for long-term Israel programs of 8 weeks to 1 year should be submitted by March 1. The year is not written next to March 1. Confirm the deadline on the official page: https://www.houstonjewish.org/resources/camp-israel-scholarships/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/houston-camp-israel-scholarships/
+END:VEVENT
+END:VCALENDAR

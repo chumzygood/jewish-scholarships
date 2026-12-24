@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:miami-ella-riley-adler-camp-scholarship@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:2027 Ella Riley Adler Jewish Overnight Camp Scholarship deadline
+DESCRIPTION:February 28\, 2027 Confirm the deadline on the official page: https://gmjf.submittable.com/submit
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/miami-ella-riley-adler-camp-scholarship/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cjp-one-happy-camper@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:One Happy Camper grant through Combined Jewish Philanthropies deadline
+DESCRIPTION:March 12\, 2027 Confirm the deadline on the official page: https://jewishcamp.org/families/grants-scholarships/one-happy-camper/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/cjp-one-happy-camper/
+END:VEVENT
+END:VCALENDAR

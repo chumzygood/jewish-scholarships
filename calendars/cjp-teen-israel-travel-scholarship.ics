@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cjp-teen-israel-travel-scholarship@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:CJP Teen Israel Travel Scholarship deadline
+DESCRIPTION:Summer applications are due Friday\, March 12\, 2027. Semester applications are reviewed on a rolling basis while funds are available. Confirm the deadline on the official page: https://www.cjp.org/israel-teen-travel-boston
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/cjp-teen-israel-travel-scholarship/
+END:VEVENT
+END:VCALENDAR

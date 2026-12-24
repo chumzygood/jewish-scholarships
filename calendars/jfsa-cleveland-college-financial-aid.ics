@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jfsa-cleveland-college-financial-aid@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:JFSA College Financial Aid Program deadline
+DESCRIPTION:Applications for 2027–2028 open December 28\, 2026. The deadline is April 1\, 2027. Confirm the deadline on the official page: https://www.jfsa-cleveland.org/get-help/empowering-youth/college-financial-aid/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/jfsa-cleveland-college-financial-aid/
+END:VEVENT
+END:VCALENDAR

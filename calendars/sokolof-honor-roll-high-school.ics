@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sokolof-honor-roll-high-school@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Phil and Ruth Sokolof Honor Roll Scholarship for graduating high school students deadline
+DESCRIPTION:April 1\, 2027 Confirm the deadline on the official page: https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/sokolof-honor-roll-high-school/
+END:VEVENT
+END:VCALENDAR

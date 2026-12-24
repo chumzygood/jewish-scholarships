@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dorot-fellowship-in-israel@jewish-scholarships
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Dorot Fellowship in Israel deadline
+DESCRIPTION:January 14\, 2027 at 5:00 PM EST Confirm the deadline on the official page: https://dorot.smapply.org/prog/dorot/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/
+END:VEVENT
+END:VCALENDAR

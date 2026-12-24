@@ -5,8 +5,42 @@
 Canonical site: https://chumzygood.github.io/jewish-scholarships/
 Last checked: 2026-12-24
 
+## Quick answers
+
+- Open or upcoming scholarships: 53.
+- Closed for the current cycle: 13.
+- Counts are from the directory data checked on 2026-12-24.
+
+### Nearest January 2027 deadlines
+
+- [Diller Teen Tikkun Olam Award](https://chumzygood.github.io/jewish-scholarships/scholarships/diller-teen-tikkun-olam-award/): January 7, 2027
+- [Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/): January 14, 2027 at 5:00 PM EST
+- [JFS–David Rubenstein Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/jfs-david-rubenstein-memorial-scholarship/): January 15, 2027
+- [Friedel Jewish Academy and Pennie Z. Davis Early Learning Center scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-friedel-early-learning-scholarships/): January 27, 2027
+- [JFO scholarships for JCC summer camp, Jewish overnight camp, and Israel programs](https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-camp-israel-scholarships/): January 27, 2027
+
+### Nearest February 2027 deadlines
+
+- [Geri and Richard Brawerman Fellowship](https://chumzygood.github.io/jewish-scholarships/scholarships/brawerman-fellowship/): February 8, 2027
+- [2027 Ella Riley Adler Jewish Overnight Camp Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/miami-ella-riley-adler-camp-scholarship/): February 28, 2027
+
+### Top national awards by level
+
+National means the recorded locations include the United States, or are limited to the United States and Canada. Amounts below are the stated award text. A numeric ranking is used only when that text is a single figure, an upper limit, or a range.
+
+- Early childhood: no open or upcoming national award with a stated amount.
+- K-12: [One Happy Camper](https://chumzygood.github.io/jewish-scholarships/scholarships/one-happy-camper/), Up to $1,500 off a first summer at Jewish overnight camp.
+- High school: [Diller Teen Tikkun Olam Award](https://chumzygood.github.io/jewish-scholarships/scholarships/diller-teen-tikkun-olam-award/), $36,000, which the source says can be applied to the recipient’s education or initiative.
+  Also stated for this level: [National Jewish Committee on Scouting Eagle Scout Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/eagle-scout-scholarships/), Chester M. Vernon Memorial: one-time $5,000 with financial need. Rick Arkans: one-time $5,000 with financial need. Frank L. Weil Memorial: two one-time $5,000 scholarships. That amount is not a single comparable figure.
+- Undergraduate: [Aronson Fussman Excellence Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/aronson-fussman-excellence-scholarship/), $18,000, renewable.
+- Graduate: [Lilly E. Reiser Graduate Student Award](https://chumzygood.github.io/jewish-scholarships/scholarships/reiser-graduate-award/), $5,000, one-time.
+  Also stated for this level: [Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/), Up to $8,000 toward a Personal Learning Program and a $30,000 living stipend. That amount is not a single comparable figure.
+- Vocational: no open or upcoming national award with a stated amount.
+- Young adult: [Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/), Up to $8,000 toward a Personal Learning Program and a $30,000 living stipend. This stated amount is not a single comparable figure.
+
 ## Key pages
 - [Deadline list](https://chumzygood.github.io/jewish-scholarships/)
+- [Shortlist](https://chumzygood.github.io/jewish-scholarships/shortlist/)
 - [Recently added](https://chumzygood.github.io/jewish-scholarships/new/)
 - [About and FAQ](https://chumzygood.github.io/jewish-scholarships/about/)
 - [By level](https://chumzygood.github.io/jewish-scholarships/level/)
