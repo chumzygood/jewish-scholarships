@@ -1,0 +1,1754 @@
+{
+  "site": "Scholarship Luach",
+  "checked_on": "2026-12-24",
+  "scholarships": [
+    {
+      "id": "diller-teen-tikkun-olam-award",
+      "name": "Diller Teen Tikkun Olam Award",
+      "provider": "Diller Teen Tikkun Olam Awards",
+      "eligibility": "Applicants must be 15–19 years old by the application deadline, identify as Jewish, reside in the United States, and currently lead an unpaid initiative with measurable impact that embodies tikkun olam.",
+      "amount": "$36,000, which the source says can be applied to the recipient’s education or initiative",
+      "deadline": "January 7, 2027",
+      "deadline_date": "2027-01-07",
+      "deadline_kind": "dated",
+      "application_url": "https://dillerteenawards.org/apply/",
+      "source_url": "https://dillerteenawards.org/apply/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "community-service",
+        "leadership"
+      ],
+      "locations": [
+        "United States"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "dorot-fellowship-in-israel",
+      "name": "Dorot Fellowship in Israel",
+      "provider": "Dorot Foundation",
+      "eligibility": "Open to American and Canadian Jews ages 22–30 who must be Jewish before the program year. The fellowship is a ten-month leadership program in Israel. Candidates who do not intend to reside in North America may not be eligible.",
+      "amount": "Up to $8,000 toward a Personal Learning Program and a $30,000 living stipend",
+      "deadline": "January 14, 2027 at 5:00 PM EST",
+      "deadline_date": "2027-01-14",
+      "deadline_kind": "dated",
+      "application_url": "https://dorot.smapply.org/prog/dorot/",
+      "source_url": "https://www.dorot.org/dorot-fellowship/",
+      "levels": [
+        "young-adult",
+        "graduate"
+      ],
+      "fields": [
+        "leadership",
+        "israel-programs",
+        "jewish-studies"
+      ],
+      "locations": [
+        "United States",
+        "Canada",
+        "Israel"
+      ],
+      "notes": "Award amounts are stated on the Dorot Fellowship FAQ at https://www.dorot.org/dorot-fellowship/faq/. The application portal is named on the Dorot application materials.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "jfs-david-rubenstein-memorial-scholarship",
+      "name": "JFS–David Rubenstein Memorial Scholarship",
+      "provider": "Jewish Family Service of San Diego",
+      "eligibility": "Jewish high school, college, or graduate students planning to attend an accredited U.S. college, university, or vocational school full time; legal permanent residents of San Diego County for at least two years; U.S. citizens or green-card holders; demonstrated financial need and a meaningful connection to the Jewish community. Family income must be under 80% of San Diego County area median income.",
+      "amount": "Up to $10,000 for the 2027–2028 school year",
+      "deadline": "January 15, 2027",
+      "deadline_date": "2027-01-15",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jfssd.org/jewish-community/jewish-community-services/jfs-david-rubenstein-memorial-scholarship/",
+      "source_url": "https://www.jfssd.org/jewish-community/jewish-community-services/jfs-david-rubenstein-memorial-scholarship/",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "graduate",
+        "vocational"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "San Diego County, California"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "omaha-camp-israel-scholarships",
+      "name": "JFO scholarships for JCC summer camp, Jewish overnight camp, and Israel programs",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "The Federation administers need-based scholarships for Jewish overnight summer camp, JCC summer camp, and Israel programs. The scholarships page says awards are for programs in summer 2027 and academic year 2027–2028.",
+      "deadline": "January 27, 2027",
+      "deadline_date": "2027-01-27",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "source_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "levels": [
+        "high-school",
+        "young-adult"
+      ],
+      "fields": [
+        "camp",
+        "israel-programs"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "omaha-friedel-early-learning-scholarships",
+      "name": "Friedel Jewish Academy and Pennie Z. Davis Early Learning Center scholarships",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "Need-based scholarships administered by the Jewish Federation of Omaha for Friedel Jewish Academy and the Pennie Z. Davis Early Learning Center.",
+      "deadline": "January 27, 2027",
+      "deadline_date": "2027-01-27",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "source_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "levels": [
+        "early-childhood",
+        "k-12"
+      ],
+      "fields": [
+        "jewish-education"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "brawerman-fellowship",
+      "name": "Geri and Richard Brawerman Fellowship",
+      "provider": "Jewish Federation Los Angeles",
+      "eligibility": "Jewish graduating high school seniors who will enroll as freshmen at an accredited four-year U.S. college in 2027–2028; minimum 3.5 GPA; demonstrated financial need; legal residents of Los Angeles County for at least two years as of September 2027, with parents or guardians who are permanent Los Angeles residents; leadership and commitment to the Los Angeles Jewish community.",
+      "amount": "Up to $60,000 over four years. Sixteen finalists are selected for interview; finalists not chosen as Fellows each receive a $5,000 scholarship.",
+      "deadline": "February 8, 2027",
+      "deadline_date": "2027-02-08",
+      "deadline_kind": "dated",
+      "application_url": "https://jewishla.spectrumportal.net/",
+      "source_url": "https://www.jewishla.org/program/brawerman-fellowship/application-guidelines/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "leadership",
+        "general"
+      ],
+      "locations": [
+        "Los Angeles County, California"
+      ],
+      "notes": "The application portal URL is the one named on the Federation’s application guidelines.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "miami-ella-riley-adler-camp-scholarship",
+      "name": "2027 Ella Riley Adler Jewish Overnight Camp Scholarship",
+      "provider": "Greater Miami Jewish Federation",
+      "eligibility": "Campers ages 8–17 who are Miami-Dade County residents and demonstrate financial need. Funding is for Jewish overnight camps listed on the Foundation for Jewish Camp website, limited to one session.",
+      "deadline": "February 28, 2027",
+      "deadline_date": "2027-02-28",
+      "deadline_kind": "dated",
+      "application_url": "https://gmjf.submittable.com/submit",
+      "source_url": "https://gmjf.submittable.com/submit",
+      "levels": [
+        "k-12"
+      ],
+      "fields": [
+        "camp"
+      ],
+      "locations": [
+        "Miami-Dade County, Florida"
+      ],
+      "notes": "The Federation scholarships page points applicants to this application manager. The camp scholarship listing on that manager states the February 28, 2027 deadline.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "uja-graduate-fellowship",
+      "name": "UJA Graduate Fellowship Program",
+      "provider": "UJA-Federation of New York",
+      "eligibility": "Graduate students interested in interning or working in the Jewish nonprofit sector; local to the New York area for the next two years; U.S. citizens or permanent residents; attending or planning to attend an accredited graduate program. Fields listed include social work, Jewish education, rabbinic ordination, and related programs. The page does not state that applicants must identify as Jewish; it is a fellowship for careers in the Jewish nonprofit sector.",
+      "amount": "Up to $10,000 a year for up to two years, applied to tuition",
+      "deadline": "March 1, 2027 at 5:00 PM",
+      "deadline_date": "2027-03-01",
+      "deadline_kind": "dated",
+      "application_url": "https://www.ujafedny.org/stay-informed/resources/uja-graduate-fellowship-program",
+      "source_url": "https://www.ujafedny.org/stay-informed/resources/uja-graduate-fellowship-program",
+      "levels": [
+        "graduate"
+      ],
+      "fields": [
+        "jewish-communal-service",
+        "jewish-education",
+        "social-work"
+      ],
+      "locations": [
+        "New York City",
+        "Long Island",
+        "Westchester"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "omaha-academic-excellence-scholarship",
+      "name": "David Keiser and Lillian Keiser Stoms Academic Excellence Scholarship",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "Merit-based scholarship for a high school senior from the Omaha metropolitan area Jewish community. The recipient must demonstrate a commitment to the Jewish community.",
+      "deadline": "March 1, 2027",
+      "deadline_date": "2027-03-01",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jewishomaha.org/academic-excellence-scholarship/",
+      "source_url": "https://www.jewishomaha.org/academic-excellence-scholarship/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "omaha-post-secondary-scholarship",
+      "name": "Jewish Federation of Omaha Post-Secondary Education Scholarship",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "Need-based scholarships for undergraduate, graduate, professional, yeshiva, and vocational studies. The application asks whether the applicant is Jewish and about Jewish involvement. One application covers numerous funds.",
+      "deadline": "March 1, 2027",
+      "deadline_date": "2027-03-01",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jewishomaha.org/post-secondary-education-scholarship/",
+      "source_url": "https://www.jewishomaha.org/post-secondary-education-scholarship/",
+      "levels": [
+        "undergraduate",
+        "graduate",
+        "vocational"
+      ],
+      "fields": [
+        "general",
+        "jewish-studies"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "notes": "An earlier search snippet listed January 27, 2027. The application page checked on 2026-12-24 says applications, transcript, and recommendations must be received by March 1, 2027. The scholarships overview page also says March 1, 2027.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "kooper-charitable-foundation-scholarship",
+      "name": "Robert H. and Dorothy G. Kooper Charitable Foundation Trust scholarship",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "Scholarships to Jewish undergraduate students that meet eligibility requirements including financial need.",
+      "deadline": "March 1, 2027",
+      "deadline_date": "2027-03-01",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "source_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "fellman-charitable-foundation-scholarship",
+      "name": "Bruce M. Fellman Charitable Foundation Trust scholarship",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "Scholarships to Jewish undergraduate students that meet eligibility requirements including financial need.",
+      "deadline": "March 1, 2027",
+      "deadline_date": "2027-03-01",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "source_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "jvs-socal-scholarship",
+      "name": "JVS SoCal Undergraduate and Graduate Scholarship",
+      "provider": "JVS SoCal",
+      "eligibility": "Must identify as Jewish; at least 16; permanent legal resident of Los Angeles County for at least three years; U.S. citizen or green-card holder; planning to attend or attending an accredited U.S. college, university, or vocational school full time; minimum 2.7 GPA for undergraduates or 3.0 for graduate students; demonstrated financial need. Part-time enrollment, summer-only programs, gap years, yeshiva, and unaccredited schools are not funded.",
+      "deadline": "March 12, 2027",
+      "deadline_date": "2027-03-12",
+      "deadline_kind": "dated",
+      "application_url": "https://jvs-socal.org/scholarship-application/",
+      "source_url": "https://jvs-socal.org/scholarship-application/",
+      "levels": [
+        "undergraduate",
+        "graduate",
+        "vocational"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Los Angeles County, California"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "cjp-teen-israel-travel-scholarship",
+      "name": "CJP Teen Israel Travel Scholarship",
+      "provider": "Combined Jewish Philanthropies",
+      "eligibility": "Teens in grades 8–12 who live in CJP’s catchment area, are registered and accepted into a group Israel travel program of at least 12 days and no more than four months run by a nonprofit with a Jewish educational framework, live in a household with adjusted gross income of $250,000 or less, and are not enrolled in college or applying for a gap year.",
+      "amount": "Up to $1,500",
+      "deadline": "Summer applications are due Friday, March 12, 2027. Semester applications are reviewed on a rolling basis while funds are available.",
+      "deadline_date": "2027-03-12",
+      "deadline_kind": "dated",
+      "application_url": "https://www.cjp.org/israel-teen-travel-boston",
+      "source_url": "https://www.cjp.org/israel-teen-travel-boston",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Greater Boston, Massachusetts"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "cjp-camp-affordability-scholarship",
+      "name": "CJP Jewish Overnight Camp Affordability Scholarship",
+      "provider": "Combined Jewish Philanthropies",
+      "eligibility": "For a child registered at a Jewish overnight camp in the United States that is not one of CJP’s 14 partner camps, for at least 12 days, entering grades 1–12 after camp, living in CJP’s catchment area, with household adjusted gross income not exceeding $250,000. Partner-camp aid is handled by the camp.",
+      "amount": "$1,500 per camper, maximum $6,000 per family, subject to funding availability",
+      "deadline": "March 12, 2027",
+      "deadline_date": "2027-03-12",
+      "deadline_kind": "dated",
+      "application_url": "https://www.cjp.org/jewish-summer-camps",
+      "source_url": "https://www.cjp.org/jewish-summer-camps",
+      "levels": [
+        "k-12"
+      ],
+      "fields": [
+        "camp"
+      ],
+      "locations": [
+        "Greater Boston, Massachusetts"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "cjp-one-happy-camper",
+      "name": "One Happy Camper grant through Combined Jewish Philanthropies",
+      "provider": "Combined Jewish Philanthropies, in partnership with the Foundation for Jewish Camp",
+      "eligibility": "First summer at a participating Jewish overnight camp for a minimum session of 12 days, living in CJP’s catchment area. The Foundation for Jewish Camp says One Happy Camper is for a child who identifies as Jewish.",
+      "amount": "Up to $1,000. CJP lists $700 for 12–18 consecutive days and $1,000 for 19 or more consecutive days, plus a $500 sibling grant in stated cases.",
+      "deadline": "March 12, 2027",
+      "deadline_date": "2027-03-12",
+      "deadline_kind": "dated",
+      "application_url": "https://jewishcamp.org/families/grants-scholarships/one-happy-camper/",
+      "source_url": "https://www.cjp.org/jewish-summer-camps",
+      "levels": [
+        "k-12"
+      ],
+      "fields": [
+        "camp"
+      ],
+      "locations": [
+        "Greater Boston, Massachusetts"
+      ],
+      "notes": "CJP’s camp page says to apply through jewishcamp.org and to submit by March 12, 2027.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "juf-israel-high-school-scholarship",
+      "name": "JUF Israel Experience High School Scholarship",
+      "provider": "Jewish United Fund",
+      "eligibility": "Students enrolled in grades 9–12, including graduating seniors on a post-high school program, who reside in metropolitan Chicago, demonstrate financial need, and have applied to an approved Israel program that begins after the application deadline. Families with adjusted gross income of $150,000 or higher are not permitted to apply. The program’s stated purpose is to strengthen Jewish identity.",
+      "deadline": "Winter and spring programs: November 9 for the named 2026–2027 winter and spring term. The year is not written beside November 9. Summer programs: March 15. Fall or academic-year programs: June 1. The source does not state the year next to March 15 or June 1. The summer and fall application link will be available late January.",
+      "deadline_date": "2027-03-15",
+      "deadline_kind": "dated-year-partial",
+      "application_url": "https://www.juf.org/travel-with-juf/access-affordability/",
+      "source_url": "https://www.juf.org/travel-with-juf/access-affordability/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Chicago metropolitan area"
+      ],
+      "notes": "Sort date uses March 15 because that is the next summer deadline named on the page; the year is not written beside March 15. The winter/spring instructions name the 2026–2027 term and do not write a year beside November 9.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "juf-israel-college-scholarship",
+      "name": "JUF Israel Experience College Student and Young Adult Scholarship",
+      "provider": "Jewish United Fund",
+      "eligibility": "Applicants who have graduated high school, are ages 17–28, demonstrate financial need, reside in metropolitan Chicago, and have applied to an approved Israel program that begins after the deadline.",
+      "deadline": "Winter and spring programs: November 9 for the named 2026–2027 winter and spring term. The year is not written beside November 9. Summer programs: March 15. Fall or academic-year programs: June 1. The source does not state the year next to March 15 or June 1. The summer and fall application link will be available late January.",
+      "deadline_date": "2027-03-15",
+      "deadline_kind": "dated-year-partial",
+      "application_url": "https://www.juf.org/travel-with-juf/access-affordability/",
+      "source_url": "https://www.juf.org/travel-with-juf/access-affordability/",
+      "levels": [
+        "undergraduate",
+        "young-adult"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Chicago metropolitan area"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": "The affordability page names the 2026–2027 winter and spring term and does not write a year beside November 9, March 15, or June 1."
+    },
+    {
+      "id": "juf-israel-merit-scholarship",
+      "name": "JUF Israel Experience College Student and Young Adult Merit Scholarship",
+      "provider": "Jewish United Fund",
+      "eligibility": "At least a sophomore in high school up to age 23; resides or attends school in metropolitan Chicago; applying to an approved Israel program that begins after the deadline; demonstrates leadership. Financial status is not considered. Previous merit winners may not reapply.",
+      "deadline": "Closed for the current cycle. The JUF Access and Affordability page says the merit scholarship application is currently closed and to check back in late January. The merit scholarship page says applications are due March 15 for summer, fall, and academic-year programs; the year is not stated. A next-cycle calendar deadline is not stated.",
+      "deadline_date": null,
+      "deadline_kind": "closed",
+      "application_url": "https://www.juf.org/college/scholarships/merit-scholarship-program/",
+      "source_url": "https://www.juf.org/college/scholarships/merit-scholarship-program/",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "young-adult"
+      ],
+      "fields": [
+        "israel-programs",
+        "leadership"
+      ],
+      "locations": [
+        "Chicago metropolitan area"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": "Official JUF pages checked on 2026-12-24 do not agree on whether the merit application is currently open. The affordability page says it is currently closed and to check back in late January. The merit page still says applications are due March 15 and does not state the year."
+    },
+    {
+      "id": "bay-area-college-scholarship-program",
+      "name": "Jewish Federation Bay Area College Scholarship Program",
+      "provider": "Jewish Federation Bay Area",
+      "eligibility": "Most of the 18 scholarships are for Jewish students who are permanent residents of nine Bay Area counties. Awards are available to graduating high school seniors, undergraduates, re-entry students, and graduate students. Household adjusted gross income above $300,000 is not eligible this cycle. Remaining need must be $25,000 or less before the application is shared with funders.",
+      "amount": "The Federation says it awards approximately 70 scholarships totaling close to $400,000 each year. Individual award amounts vary by named scholarship.",
+      "deadline": "Applications for 2027–2028 open on January 4, 2027. The page refers to an April 16 deadline for application materials; the year is not written next to April 16. May 2, 2027 is the Financial Data Lock.",
+      "deadline_date": "2027-01-04",
+      "deadline_kind": "opens",
+      "application_url": "https://jewishfed.org/what-we-do/our-programs/scholarships/college-scholarships/",
+      "source_url": "https://jewishfed.org/what-we-do/our-programs/scholarships/college-scholarships/",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "graduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "notes": "Sorted by the opening date, January 4, 2027, because the April 16 deadline on this page does not include a year.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "sokolof-honor-roll-high-school",
+      "name": "Phil and Ruth Sokolof Honor Roll Scholarship for graduating high school students",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "$10,000 merit scholarships for college or university education to two graduating Jewish high school students, based on character, scholastic performance, personal achievements, and community service.",
+      "amount": "$10,000",
+      "deadline": "April 1, 2027",
+      "deadline_date": "2027-04-01",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "source_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "sokolof-health-care-scholarship",
+      "name": "Sokolof merit scholarship for health-care study",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "$10,000 merit scholarships to two Jewish students currently attending college or university and pursuing a course of study leading to a career in health care.",
+      "amount": "$10,000",
+      "deadline": "April 1, 2027",
+      "deadline_date": "2027-04-01",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "source_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "health"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "karen-sokolof-javitch-music-scholarship",
+      "name": "Karen Sokolof Javitch Music Scholarship",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "Up to two annual merit scholarships to Jewish students currently attending college, university, or music conservatory who are majoring in music performance, composition, or music education.",
+      "deadline": "April 1, 2027",
+      "deadline_date": "2027-04-01",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "source_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "music"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "jfsa-cleveland-college-financial-aid",
+      "name": "JFSA College Financial Aid Program",
+      "provider": "Jewish Family Service Association of Cleveland, funded in part by the Jewish Federation of Cleveland",
+      "eligibility": "Resident of Cuyahoga, Summit, Portage, Geauga, Medina, Lorain, or Lake counties; family income approximately $240,000 or less; full-time student at an accredited four-year American college, with online schools not eligible; high school senior, undergraduate, or graduate student who identifies as Jewish; minimum 2.5 GPA.",
+      "amount": "Award amounts range from $800 to $12,500",
+      "deadline": "Applications for 2027–2028 open December 28, 2026. The deadline is April 1, 2027.",
+      "deadline_date": "2027-04-01",
+      "deadline_kind": "dated",
+      "application_url": "https://www.jfsa-cleveland.org/get-help/empowering-youth/college-financial-aid/",
+      "source_url": "https://www.jfsa-cleveland.org/get-help/empowering-youth/college-financial-aid/",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "graduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Greater Cleveland, Ohio"
+      ],
+      "notes": "Deadline and award range are from the program page. Eligibility is from https://www.jfsa-cleveland.org/get-help/empowering-youth/college-financial-aid/college-financial-aid-eligibility-guidelines-requirements/.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "israel-quest-grant",
+      "name": "Israel Quest Grant",
+      "provider": "Jewish Federation of Greater Washington",
+      "eligibility": "Teens who identify as Jewish, live in Greater Washington, travel between 8th and 12th grade or the summer after high school, and are first-time Israel Quest recipients. Trips must include at least 14 days in Israel and be peer-based teen programs.",
+      "amount": "$1,000 for 2–3 weeks; $1,850 for 4–5 weeks; $2,250 for 6–13 weeks; $3,000 for 14 or more weeks. Grants may not exceed 30% of trip cost.",
+      "deadline": "April 1, 2027. Applications are reviewed on a rolling basis.",
+      "deadline_date": "2027-04-01",
+      "deadline_kind": "dated",
+      "application_url": "https://www.shalomdc.org/get-involved/teens-youth/israel-quest/",
+      "source_url": "https://www.shalomdc.org/get-involved/teens-youth/israel-quest/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Greater Washington"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "houston-camp-israel-scholarships",
+      "name": "Jewish Federation of Greater Houston Camp and Israel Scholarships",
+      "provider": "Jewish Federation of Greater Houston",
+      "eligibility": "Jewish residents of Greater Houston. Overnight camp scholarships are for ages 7–18 attending a Jewish-content overnight camp in North America for at least one week. Israel travel scholarships are for current 10th, 11th, and 12th graders on a Jewish-organization Israel program of at least 3 weeks and up to 1 year. Household income up to $250,000, or extenuating circumstances.",
+      "amount": "$200–$2,500 per child",
+      "deadline": "April 30, 2027. Applications for long-term Israel programs of 8 weeks to 1 year should be submitted by March 1. The year is not written next to March 1.",
+      "deadline_date": "2027-04-30",
+      "deadline_kind": "dated",
+      "application_url": "https://www.houstonjewish.org/resources/camp-israel-scholarships/",
+      "source_url": "https://www.houstonjewish.org/resources/camp-israel-scholarships/",
+      "levels": [
+        "k-12",
+        "high-school"
+      ],
+      "fields": [
+        "camp",
+        "israel-programs"
+      ],
+      "locations": [
+        "Greater Houston, Texas"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "philly-fleisher-scholarship",
+      "name": "Ida Foreman Fleisher Fund scholarships for graduate studies for women",
+      "provider": "Jewish Federation of Greater Philadelphia",
+      "eligibility": "Scholarships for women, preferably Jewish, who wish to pursue a graduate degree. Eligibility is limited to women who have a hometown or attend school in the Greater Philadelphia area, including New Jersey and Delaware.",
+      "amount": "Grant distributions can range from $2,000 to $8,000, sent to the school for tuition",
+      "deadline": "Scholarships for the 2027–2028 academic year will open on March 1, 2027. The closing deadline is not stated. The page also says 2026–2027 applications are closed.",
+      "deadline_date": "2027-03-01",
+      "deadline_kind": "opens",
+      "application_url": "https://jewishphilly.org/resources/scholarships/endowed-scholarship-and-loan-funds/",
+      "source_url": "https://jewishphilly.org/resources/scholarships/endowed-scholarship-and-loan-funds/",
+      "levels": [
+        "graduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Greater Philadelphia"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "philly-hirsch-herman-fund",
+      "name": "Hirsch Herman Fund",
+      "provider": "Jewish Federation of Greater Philadelphia",
+      "eligibility": "Grants to graduate students, preferably of the Jewish faith, to study medicine, theology, or law. Applicants must demonstrate financial need and academic achievement, have a connection to Greater Philadelphia, and be enrolled in an accredited medical, osteopathic, or law school, or a graduate theology school or program.",
+      "amount": "Up to $10,000",
+      "deadline": "Scholarships for the 2027–2028 academic year will open on March 1, 2027. The closing deadline is not stated. The page also says 2026–2027 applications are closed.",
+      "deadline_date": "2027-03-01",
+      "deadline_kind": "opens",
+      "application_url": "https://jewishphilly.org/resources/scholarships/endowed-scholarship-and-loan-funds/",
+      "source_url": "https://jewishphilly.org/resources/scholarships/endowed-scholarship-and-loan-funds/",
+      "levels": [
+        "graduate"
+      ],
+      "fields": [
+        "medicine",
+        "law",
+        "theology"
+      ],
+      "locations": [
+        "Greater Philadelphia"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "philly-margaret-rice-music",
+      "name": "Margaret R. Rice Music Scholarship Fund",
+      "provider": "Jewish Federation of Greater Philadelphia",
+      "eligibility": "A limited number of grants for gifted Jewish women to obtain a music education. Recipients attend local music schools. Interested students submit a letter and resume to the Jewish Federation.",
+      "amount": "Up to $2,000",
+      "deadline": "not stated",
+      "deadline_date": null,
+      "deadline_kind": "not-stated",
+      "application_url": "https://jewishphilly.org/resources/scholarships/endowed-scholarship-and-loan-funds/",
+      "source_url": "https://jewishphilly.org/resources/scholarships/endowed-scholarship-and-loan-funds/",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "music"
+      ],
+      "locations": [
+        "Greater Philadelphia"
+      ],
+      "notes": "The page says to email lknapp@jewishphilly.org with interest and a resume. No deadline is stated.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "morton-stein-yeshiva-scholarship",
+      "name": "Morton Stein Scholarship Fund for Orthodox Yeshivot in Israel",
+      "provider": "Jewish Federation of Greater Philadelphia",
+      "eligibility": "Financially needy residents of the Greater Philadelphia area, including high school and college-age youth, young adults, and teachers in Jewish settings, attending study programs in Orthodox yeshivot in Israel whose educational mission reflects a commitment to the State of Israel.",
+      "deadline": "Opens on January 4, 2027 for summer-session students only. The closing deadline is not stated.",
+      "deadline_date": "2027-01-04",
+      "deadline_kind": "opens",
+      "application_url": "https://jewishphilly.org/resources/scholarships/endowed-scholarship-and-loan-funds/",
+      "source_url": "https://jewishphilly.org/resources/scholarships/endowed-scholarship-and-loan-funds/",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "young-adult"
+      ],
+      "fields": [
+        "jewish-studies",
+        "israel-programs"
+      ],
+      "locations": [
+        "Greater Philadelphia",
+        "Israel"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "philly-israel-program-scholarship",
+      "name": "Jewish Federation of Greater Philadelphia Israel Program Scholarship",
+      "provider": "Jewish Federation of Greater Philadelphia",
+      "eligibility": "Applicants who identify as Jewish, plan to participate in an educational Israel program of at least 10 days, are in seventh grade or older, and have a permanent address in Bucks, Chester, Delaware, Montgomery, or Philadelphia counties, or belong to a synagogue or attend a Jewish school in that area. Adjusted gross income must not exceed $200,000 after stated deductions.",
+      "amount": "Maximum $2,000, $1,000, or $500 depending on age and program length, and not more than 50% of program cost",
+      "deadline": "rolling",
+      "deadline_date": null,
+      "deadline_kind": "rolling",
+      "application_url": "https://jewishphilly.org/resources/scholarships/israel-program-scholarships-faqs/",
+      "source_url": "https://jewishphilly.org/resources/scholarships/israel-program-scholarships-faqs/",
+      "levels": [
+        "k-12",
+        "undergraduate",
+        "young-adult"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Greater Philadelphia"
+      ],
+      "notes": "The source says applications are considered as received and while funds remain. The fiscal year is September through August.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "pittsburgh-israel-scholarships",
+      "name": "Jewish Federation of Greater Pittsburgh Israel Scholarships",
+      "provider": "Jewish Federation of Greater Pittsburgh",
+      "eligibility": "Dependent Jewish students with at least one Jewish parent whose parents or guardians live in Western Pennsylvania areas served by the Federation, or independent young adults who are permanent residents of those areas. Ages from 8th grade through 27. Programs must be in Israel and last 21 days or longer, with stated exceptions.",
+      "amount": "$2,200 for programs of 21 days or longer. Need-based awards range from $500 to $3,000.",
+      "deadline": "rolling",
+      "deadline_date": null,
+      "deadline_kind": "rolling",
+      "application_url": "https://grantmakingportal.smapply.org/",
+      "source_url": "https://jewishpgh.org/info/scholarships/",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "young-adult"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Western Pennsylvania"
+      ],
+      "notes": "The source says scholarships are awarded first-come, first-served until funds are exhausted, and names grantmakingportal.smapply.org as the online application.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "pittsburgh-jewish-scholarship-service",
+      "name": "Jewish Scholarship Service of Greater Pittsburgh",
+      "provider": "Jewish Family and Community Services of Pittsburgh, a program of the Jewish Federation of Greater Pittsburgh",
+      "eligibility": "Jewish high school seniors and students enrolled in undergraduate, post-undergraduate, or technical school with demonstrated financial need. Graduate students are encouraged to apply. Residency of 2 or more years is required in Allegheny, Beaver, Butler, Lawrence, Washington, or Westmoreland counties, with additional county rules stated on the page.",
+      "deadline": "Upcoming opening: January 2027. The 2026–2027 application is closed. The 2027–2028 application will be available in January 2027. The closing deadline for 2027–2028 is not stated. The same page still contains older wording that the 2026–27 deadline is April 6; that date is past.",
+      "deadline_date": "2027-01-01",
+      "deadline_kind": "opens",
+      "application_url": "https://www.jfcspgh.org/services/scholarships-2/",
+      "source_url": "https://www.jfcspgh.org/services/scholarships-2/",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "graduate",
+        "vocational"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Greater Pittsburgh"
+      ],
+      "notes": "The same page also contains older wording that 2026–27 applications are open with a deadline of April 6. The opening statement checked on 2026-12-24 says the 2026–2027 application is closed and the next application will be available in January 2027.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "hfls-rose-biller-scholarship",
+      "name": "UJA-Federation of NY Rose Biller Scholarship Fund",
+      "provider": "Hebrew Free Loan Society, administering funds for UJA-Federation of New York",
+      "eligibility": "Jewish residents of New York City’s five boroughs, Westchester, and Long Island with financial need, attending undergraduate, graduate, and professional schools. Undergraduate freshmen are not eligible. The page says the program provides approximately $1 million, primarily in those areas.",
+      "deadline": "Opens on April 1, 2027. The closing deadline is not stated. Applications for 2026/2027 are closed.",
+      "deadline_date": "2027-04-01",
+      "deadline_kind": "opens",
+      "application_url": "https://hfls.org/apply-for-a-scholarship/",
+      "source_url": "https://hfls.org/apply-for-a-scholarship/",
+      "levels": [
+        "undergraduate",
+        "graduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "New York City",
+        "Long Island",
+        "Westchester"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "omaha-riekes-music-cultural-arts",
+      "name": "Dorothy L. Riekes Music and Cultural Arts Scholarship",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "Need-based scholarships available only to Jewish residents of the Omaha metropolitan area for music and cultural arts programs.",
+      "deadline": "Applications must be submitted a minimum of two weeks before the event or registration date.",
+      "deadline_date": null,
+      "deadline_kind": "rolling",
+      "application_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/music-cultural-arts-scholarship/",
+      "source_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/music-cultural-arts-scholarship/",
+      "levels": [
+        "k-12",
+        "young-adult"
+      ],
+      "fields": [
+        "music",
+        "arts"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "omaha-youth-group-scholarships",
+      "name": "Jewish Federation of Omaha youth group scholarships",
+      "provider": "Jewish Federation of Omaha",
+      "eligibility": "The scholarships page lists youth group program scholarships as available year-round. The page says Federation scholarships are awarded on a financial-need basis.",
+      "deadline": "rolling",
+      "deadline_date": null,
+      "deadline_kind": "rolling",
+      "application_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "source_url": "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "leadership"
+      ],
+      "locations": [
+        "Omaha, Nebraska"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "rootone-voucher",
+      "name": "RootOne Voucher",
+      "provider": "RootOne at The Jewish Education Project",
+      "eligibility": "Current 9th, 10th, or 11th grade Jewish teens who reside in the United States or Canada and apply to a program listed on RootOne’s Find a Trip page. For summer 2027, current 12th graders are also eligible. Recipients must complete pre-trip requirements.",
+      "amount": "Up to $3,600 per participant. The source says the amount varies by trip.",
+      "deadline": "rolling",
+      "deadline_date": null,
+      "deadline_kind": "rolling",
+      "application_url": "https://rootone.org/faqs/",
+      "source_url": "https://rootone.org/faqs/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "United States",
+        "Canada"
+      ],
+      "notes": "The FAQ says there is no set deadline because applications are rolling, and applicants are waitlisted when vouchers run out. Teens apply through a trip provider, which then sends the RootOne application.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "bbyo-summer-scholarships",
+      "name": "BBYO summer experience need-based scholarships",
+      "provider": "BBYO",
+      "eligibility": "Need-based funding for teens who are interested in, or registered for, BBYO Camp Leadership programs, including CLTC, ILTC, and International Kallah, and summer experiences in Israel, including connected programs. The page describes the scholarships as part of BBYO’s mission to share Jewish experiences with Jewish teens.",
+      "deadline": "rolling",
+      "deadline_date": null,
+      "deadline_kind": "rolling",
+      "application_url": "https://bbyo.org/summer/resources/scholarship/",
+      "source_url": "https://bbyo.org/summer/resources/scholarship/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "camp",
+        "israel-programs",
+        "leadership"
+      ],
+      "locations": [
+        "United States"
+      ],
+      "notes": "The source says applications open on October 1 and are reviewed on a rolling basis until funds run out, and that there are no application deadlines. It does not state the year next to October 1.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "one-happy-camper",
+      "name": "One Happy Camper",
+      "provider": "Foundation for Jewish Camp",
+      "eligibility": "A need-blind incentive grant for a child already enrolled in an eligible nonprofit Jewish overnight camp who identifies as Jewish and lives in the United States or Canada. Eligibility and amounts vary by local partner.",
+      "amount": "Up to $1,500 off a first summer at Jewish overnight camp",
+      "deadline": "not stated",
+      "deadline_date": null,
+      "deadline_kind": "not-stated",
+      "application_url": "https://jewishcamp.org/families/grants-scholarships/one-happy-camper/",
+      "source_url": "https://jewishcamp.org/families/grants-scholarships/one-happy-camper/",
+      "levels": [
+        "k-12"
+      ],
+      "fields": [
+        "camp"
+      ],
+      "locations": [
+        "United States",
+        "Canada"
+      ],
+      "notes": "The national page does not state one deadline. Local partners set their own deadlines. See the CJP entry for the Greater Boston deadline stated by that partner.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "detroit-get-there-need-based",
+      "name": "Get There! Need-Based Grant",
+      "provider": "Jewish Federation of Detroit",
+      "eligibility": "Jewish residents of metropolitan Detroit (Oakland, Macomb, and Wayne counties), ages 13–28. The program must provide a Jewish educational experience, last one year or less, and be a recognized Israel or overseas program approved by the Federation. Internships and volunteer programs do not qualify for this grant. Taglit-Birthright Israel and previous Get There! recipients are not eligible.",
+      "amount": "Up to $10,000, based on individual circumstances",
+      "deadline": "January 1 and July 1",
+      "deadline_date": "2027-01-01",
+      "deadline_kind": "dated-year-partial",
+      "application_url": "https://jewishdetroit.org/get-involved/israel-and-overseas/get-there/",
+      "source_url": "https://jewishdetroit.org/get-involved/israel-and-overseas/get-there/",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "young-adult"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Metropolitan Detroit, Michigan"
+      ],
+      "notes": "The source says applications must be submitted by January 1 for a mid-January review and by July 1 for a mid-July review. It does not write a year next to those dates.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "detroit-get-there-incentive",
+      "name": "Get There! Incentive Grant",
+      "provider": "Jewish Federation of Detroit",
+      "eligibility": "Jewish residents of metropolitan Detroit (Oakland, Macomb, and Wayne counties), ages 13–26, on a first-time organized peer trip or educational program of one year or less that is approved by the Federation. Birthright, NEXTGen Detroit, Teen Mission, and previous recipients are not eligible.",
+      "amount": "Trips up to 42 days: $1,250. Trips from 43 days to 12 months: $1,750. Amounts are subject to funding availability.",
+      "deadline": "rolling",
+      "deadline_date": null,
+      "deadline_kind": "rolling",
+      "application_url": "https://jewishdetroit.org/get-involved/israel-and-overseas/get-there/",
+      "source_url": "https://jewishdetroit.org/get-involved/israel-and-overseas/get-there/",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "young-adult"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Metropolitan Detroit, Michigan"
+      ],
+      "notes": "The source lists review windows rather than one application deadline: applications received December 2–March 1 hear by April 1, and so on through the year.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "atlanta-israel-gap-year-fellowship",
+      "name": "Atlanta Israel Gap Year Fellowship",
+      "provider": "Jewish Federation of Greater Atlanta, in partnership with Masa Israel Journey",
+      "eligibility": "Jewish graduating seniors within Greater Atlanta, eligible only in the year immediately following high school graduation. The gap-year program must be an approved Masa program of more than 8 months in Israel.",
+      "amount": "Up to $10,000 toward the program cost",
+      "deadline": "rolling",
+      "deadline_date": null,
+      "deadline_kind": "rolling",
+      "application_url": "https://jewishatlanta.org/initiative/gap-year-fellowship/",
+      "source_url": "https://jewishatlanta.org/initiative/gap-year-fellowship/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "israel-programs",
+        "jewish-studies"
+      ],
+      "locations": [
+        "Greater Atlanta, Georgia",
+        "Israel"
+      ],
+      "notes": "The source says the application opens each fall and is processed on a rolling basis. It does not state a closing date.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "atlanta-teen-scholarship-grant",
+      "name": "Jewish Federation of Greater Atlanta Teen Scholarship Grant",
+      "provider": "Jewish Federation of Greater Atlanta",
+      "eligibility": "Jewish teens in Atlanta, ages 13 to 18, who wish to attend Jewish immersive overnight programs or events, locally or nationally. The application must be completed by the teen.",
+      "amount": "Up to 50% of program or event costs, maximum $500. One scholarship per student during the 2026–2027 school year.",
+      "deadline": "rolling",
+      "deadline_date": null,
+      "deadline_kind": "rolling",
+      "application_url": "https://jewishatlanta.org/initiative/grants/",
+      "source_url": "https://jewishatlanta.org/initiative/grants/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "camp",
+        "leadership"
+      ],
+      "locations": [
+        "Atlanta, Georgia"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "baltimore-cfie",
+      "name": "Community Fund for Israel Experiences",
+      "provider": "Jewish Educational Services, on behalf of The Associated: Jewish Federation of Baltimore",
+      "eligibility": "High-school and first-year post-high-school students who are residents of Baltimore City or County. The scholarship is meant to assist families with financial need, though no financial disclosure is required. Priority is given to students who have never been on an organized trip to Israel.",
+      "amount": "Up to $500 for summer, up to $1,000 for a semester, and up to $1,500 for a gap year, plus a limited number of $500 merit scholarships for gap-year recipients",
+      "deadline": "Opens in February 2027. Applications for summer, semester, and gap-year programs are closed. The closing deadline is not stated.",
+      "deadline_date": "2027-02-01",
+      "deadline_kind": "opens",
+      "application_url": "https://www.jesbaltimore.org/grants-funding/community-fund-for-israel-experiences/",
+      "source_url": "https://www.jesbaltimore.org/grants-funding/community-fund-for-israel-experiences/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Baltimore, Maryland"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "melinda-joy-siegel-scholarship",
+      "name": "Melinda Joy Siegel Memorial Scholarship",
+      "provider": "The Associated: Jewish Federation of Baltimore",
+      "eligibility": "Young adults ages 18–26 who are legal residents of, or full-time students in, the Baltimore/Washington area or the Tampa, St. Petersburg, or Clearwater areas; planning to spend at least 3 months in Israel; interested in broadening knowledge of Judaism and exploring what it means to be Jewish.",
+      "deadline": "Closed for the current cycle. Past deadline: July 15, 2025. The official page does not state a next-cycle deadline or opening date.",
+      "deadline_date": "2025-07-15",
+      "deadline_kind": "closed",
+      "application_url": "https://associated.org/getinvolved/travel/travel-subsidies/",
+      "source_url": "https://associated.org/getinvolved/travel/travel-subsidies/",
+      "levels": [
+        "undergraduate",
+        "young-adult"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Baltimore",
+        "Washington",
+        "Tampa Bay, Florida"
+      ],
+      "notes": "The page still lists the due date as Tuesday, July 15, 2025. A later cycle is not stated.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "miami-israel-program-scholarship",
+      "name": "Greater Miami Jewish Federation Israel Program Scholarship",
+      "provider": "Greater Miami Jewish Federation",
+      "eligibility": "The Federation scholarships page says need-based assistance is for Miami-Dade County residents ages 15 to 26, one time only, for an approved Israel program of at least three weeks. The application manager says the applicant must be a Miami-Dade County resident or a college student ages 15 to 26 attending a Miami-Dade County school, and that approved programs must be educational and at least 21 days in Israel, with an exception for college-level programs. The application must be received before participation.",
+      "deadline": "not stated",
+      "deadline_date": null,
+      "deadline_kind": "not-stated",
+      "application_url": "https://gmjf.submittable.com/submit",
+      "source_url": "https://jewishmiami.org/connect/interest/scholarships-loans/",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "young-adult"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Miami-Dade County, Florida"
+      ],
+      "notes": "The scholarships overview says at least three weeks. The application manager says at least 21 days, with an exception for college-level programs. Neither page states a calendar deadline.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "sylvia-tuman-scholarship",
+      "name": "Sylvia Tuman Scholarship",
+      "provider": "Foundation of the Greater Miami Jewish Federation",
+      "eligibility": "Jewish students who require financial assistance and are enrolled or accepted into an accredited undergraduate or graduate degree program at a college or university in Miami-Dade or Broward counties. Vocational and technical schools are not eligible.",
+      "deadline": "Closed for the current cycle. Past deadline: May 31, 2026. The official page does not state a next-cycle deadline or opening date.",
+      "deadline_date": "2026-05-31",
+      "deadline_kind": "closed",
+      "application_url": "https://jewishmiami.org/sylviatumanscholarship_2026/",
+      "source_url": "https://jewishmiami.org/sylviatumanscholarship_2026/",
+      "levels": [
+        "undergraduate",
+        "graduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Miami-Dade County, Florida",
+        "Broward County, Florida"
+      ],
+      "notes": "The 2026 application page states the deadline as Sunday, May 31, 2026. The Miami scholarships overview does not state a 2027 deadline. The award amount is not stated on the application page.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "cjp-college-scholarship-fund",
+      "name": "CJP College Scholarship Fund",
+      "provider": "Combined Jewish Philanthropies, administered with Jewish Big Brothers Big Sisters of Greater Boston",
+      "eligibility": "Primarily need-based. Undergraduate students at two-year or four-year full-time accredited FAFSA-eligible institutions may apply, with limited funds for graduate students. Applicants must have lived in Greater Boston for at least two years. Primary consideration is given to Jewish students. Minimum GPA of 2.0.",
+      "deadline": "Closed for the current cycle. Past deadline: June 16, 2026 at 5:15 PM EST. The application portal does not state a next-cycle deadline or opening date.",
+      "deadline_date": "2026-06-16",
+      "deadline_kind": "closed",
+      "application_url": "https://jbbbs.smapply.io/prog/cjp_scholarship_fund/",
+      "source_url": "https://jbbbs.smapply.io/prog/cjp_scholarship_fund/",
+      "levels": [
+        "undergraduate",
+        "graduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Greater Boston, Massachusetts"
+      ],
+      "notes": "The application portal states it opened February 23, 2026 and the deadline was June 16, 2026. A later cycle is not stated on that page. CJP’s grants page describes the fund but does not state a newer deadline.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "jvs-chicago-academic-scholarships",
+      "name": "JVS Chicago academic scholarships from the Jewish Federation of Metropolitan Chicago",
+      "provider": "JVS Chicago and the Jewish United Fund",
+      "eligibility": "Jewish students born and raised in the Chicago metropolitan area, including Lake County, Indiana, or with one continuous year of full-time employment there before enrollment; intending to remain in or return to the area; entering a full-time accredited graduate program in a helping profession, or the junior or senior year of a bachelor’s program in a helping profession; demonstrating financial need.",
+      "amount": "Up to $4,000, potentially renewable",
+      "deadline": "Closed for the current cycle. Past deadline: March 1, 2026. The JVS page still says applications for academic year 2026/2027 are open and due March 1, 2026. A next-cycle deadline is not stated.",
+      "deadline_date": "2026-03-01",
+      "deadline_kind": "closed",
+      "application_url": "https://www.jcfs.org/jvs/find-help/scholarships",
+      "source_url": "https://www.jcfs.org/jvs/find-help/scholarships",
+      "levels": [
+        "undergraduate",
+        "graduate"
+      ],
+      "fields": [
+        "health",
+        "education",
+        "social-work",
+        "jewish-communal-service",
+        "law"
+      ],
+      "locations": [
+        "Chicago metropolitan area"
+      ],
+      "notes": "The JVS page says applications for academic year 2026/2027 are due no later than March 1, 2026. The separate JUF academic scholarships page still says applications for academic year 2025/2026 are closed and does not state a newer deadline.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "hias-chicago-scholarships",
+      "name": "HIAS Immigration and Citizenship scholarships",
+      "provider": "HIAS Immigration and Citizenship at JCFS Chicago",
+      "eligibility": "Eight scholarships for Jewish students whose families are from the former Soviet Union and were supported by HIAS, and two scholarships for refugees of any background whose families were supported by HIAS. Additional criteria on the page distinguish Chicago-specific assistance and the Benton Bernstein scholarships.",
+      "deadline": "Closed for the current cycle. Past deadline: February 15, 2026. The official page does not state a next-cycle deadline or opening date.",
+      "deadline_date": "2026-02-15",
+      "deadline_kind": "closed",
+      "application_url": "https://www.jcfs.org/hias/find-help/scholarships",
+      "source_url": "https://www.jcfs.org/hias/find-help/scholarships",
+      "levels": [
+        "high-school",
+        "undergraduate",
+        "graduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Chicago"
+      ],
+      "notes": "The page says applications for the 2026/2027 school year will be accepted through February 15, 2026. A later cycle is not stated.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "schneider-scholarship",
+      "name": "Sally and George Schneider Scholarship",
+      "provider": "B’nai B’rith International",
+      "eligibility": "A Jewish female graduate student in the metropolitan New York area, enrolled in a graduate program by January 31, 2026, in a field benefiting humankind, with involvement or interest in Jewish culture.",
+      "deadline": "Closed for the current cycle. Past deadline: April 23, 2026. The official announcement does not state a next-cycle deadline or opening date.",
+      "deadline_date": "2026-04-23",
+      "deadline_kind": "closed",
+      "application_url": "https://www.bnaibrith.org/bnai-brith-2026-sally-and-george-schneider-scholarship/",
+      "source_url": "https://www.bnaibrith.org/bnai-brith-2026-sally-and-george-schneider-scholarship/",
+      "levels": [
+        "graduate"
+      ],
+      "fields": [
+        "health",
+        "education",
+        "social-work"
+      ],
+      "locations": [
+        "New York City"
+      ],
+      "notes": "The dedicated scholarship page at bnaibrith.org/schneider-scholarship/ did not return award details when fetched. This entry cites the organization’s February 25, 2026 announcement, which states the deadline as April 23, 2026.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "eagle-scout-scholarships",
+      "name": "National Jewish Committee on Scouting Eagle Scout Scholarships",
+      "provider": "National Jewish Committee on Scouting",
+      "eligibility": "Registered active Scouts BSA, Varsity, or Venturing members who have received the Eagle Scout Award, are active synagogue members, possess the Ner Tamid or Etz Chaim religious emblem, and are in the final year of an accredited high school, with a stated exception for boards of review held the same year as graduation.",
+      "amount": "Chester M. Vernon Memorial: one-time $5,000 with financial need. Rick Arkans: one-time $5,000 with financial need. Frank L. Weil Memorial: two one-time $5,000 scholarships.",
+      "deadline": "not stated",
+      "deadline_date": null,
+      "deadline_kind": "not-stated",
+      "application_url": "https://www.jewishscouting.org/eagle-scout-scholarships/",
+      "source_url": "https://www.jewishscouting.org/eagle-scout-scholarships/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "leadership"
+      ],
+      "locations": [
+        "United States"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": ""
+    },
+    {
+      "id": "bronfman-fellowship",
+      "name": "The Bronfman Fellowship",
+      "provider": "The Bronfman Fellowship",
+      "eligibility": "For the 2027 cohort, applicants had to be in 11th grade in fall 2026, from the United States or Canada, and identify as Jewish. The fellowship is all-expenses-paid. Applications for 2027 are closed. For the 2028 cohort, applicants must be in 11th grade in fall 2027, from the United States or Canada, and identify as Jewish.",
+      "amount": "The source says the fellowship is all-expenses-paid and does not state a cash award amount.",
+      "deadline": "Closed for the current cycle. The 2027 application is closed. Past deadline: December 1, 2026. The 2028 opening date is not stated.",
+      "deadline_date": "2026-12-01",
+      "deadline_kind": "closed",
+      "application_url": "https://bronfman.org/become-a-fellow/",
+      "source_url": "https://bronfman.org/become-a-fellow/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "leadership",
+        "jewish-studies",
+        "israel-programs"
+      ],
+      "locations": [
+        "United States",
+        "Canada"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": "The page says applications for the 2027 Bronfman Fellowship are closed and still lists December 1, 2026 as the application deadline. It does not state a 2028 opening date."
+    },
+    {
+      "id": "alexander-jfs-undergraduate-scholarships",
+      "name": "Alexander JFS undergraduate scholarships",
+      "provider": "Alexander Jewish Family Service",
+      "eligibility": "Jewish undergraduate students with demonstrated financial need. Named funds on the page include the Lloyd and Morissa Parkans Scholarship, the Edith and Robert Zinn Scholarship, the Aileen and Mark Weycer Scholarship, the Hayley and Jared Sperling Scholarship, and others listed by the agency.",
+      "deadline": "Closed for the current cycle. The 2026 application is closed. Past deadline: May 20, 2026 for documents, and May 29, 2026 for the required scholarship interview. A later deadline is not stated on the agency’s pages.",
+      "deadline_date": "2026-05-20",
+      "deadline_kind": "closed",
+      "application_url": "https://www.alexanderjfs.org/forms/student-loan-scholarship-application",
+      "source_url": "https://www.alexanderjfs.org/jfs-central/cm-student-loans-scholarships",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Houston, Texas"
+      ],
+      "notes": "The Federation of Greater Houston camp page, checked the same day, says the Alexander JFS deadline is May 21, 2027. The agency’s own pages say the 2026 application is closed and state a May 20, 2026 document deadline and a May 29, 2026 interview deadline. This entry follows the agency’s pages. Award amounts are not stated on those two agency pages.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": ""
+    },
+    {
+      "id": "jssa-morton-gibson",
+      "name": "Morton A. Gibson Memorial Scholarship",
+      "provider": "Jewish Social Service Agency, funded by the Jewish Federation of Greater Washington",
+      "eligibility": "High school seniors who are Jewish residents of Montgomery County, Maryland, Fairfax County, Virginia, or Washington, DC; U.S. citizens or working toward citizenship; accepted into an accredited four-year undergraduate program full time; significant volunteer service in the local Jewish community.",
+      "amount": "$875–$2,500",
+      "deadline": "Closed for the current cycle. Scholarship applications are closed for 2026. The deadline is not stated. The official page does not state a next-cycle deadline or opening date.",
+      "deadline_date": null,
+      "deadline_kind": "closed",
+      "application_url": "https://www.jssa.org/training/college-scholarship/",
+      "source_url": "https://www.jssa.org/training/college-scholarship/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Montgomery County, Maryland",
+        "Fairfax County, Virginia",
+        "Washington, DC"
+      ],
+      "notes": "The page says scholarship applications are closed for 2026 and does not state the next deadline.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "jssa-dreyfuss",
+      "name": "Max and Emmy Dreyfuss Jewish Undergraduate Scholarship",
+      "provider": "Jewish Social Service Agency",
+      "eligibility": "Jewish residents of Montgomery County, Maryland, Fairfax County, Virginia, or Washington, DC who are first-generation college students, U.S. citizens or working toward citizenship, and accepted into an accredited four-year undergraduate program full time. Cannot be used for community college or study abroad.",
+      "amount": "$1,500–$4,000",
+      "deadline": "Closed for the current cycle. Scholarship applications are closed for 2026. The deadline is not stated. The official page does not state a next-cycle deadline or opening date.",
+      "deadline_date": null,
+      "deadline_kind": "closed",
+      "application_url": "https://www.jssa.org/training/college-scholarship/",
+      "source_url": "https://www.jssa.org/training/college-scholarship/",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "Montgomery County, Maryland",
+        "Fairfax County, Virginia",
+        "Washington, DC"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": "The page says scholarship applications are closed for 2026 and does not state the next deadline."
+    },
+    {
+      "id": "jssa-moldover",
+      "name": "Hyman P. Moldover Scholarship for Communal Service",
+      "provider": "Jewish Social Service Agency, funded by the Jewish Federation of Greater Washington",
+      "eligibility": "Jewish residents of Montgomery County, Maryland, Fairfax County, Virginia, or Washington, DC; U.S. citizens or working toward citizenship; accepted into a full-time graduate program in Jewish communal service; intending to work professionally in the Jewish community after graduation.",
+      "deadline": "Closed for the current cycle. Scholarship applications are closed for 2026. The deadline is not stated. The official page does not state a next-cycle deadline or opening date.",
+      "deadline_date": null,
+      "deadline_kind": "closed",
+      "application_url": "https://www.jssa.org/training/college-scholarship/",
+      "source_url": "https://www.jssa.org/training/college-scholarship/",
+      "levels": [
+        "graduate"
+      ],
+      "fields": [
+        "jewish-communal-service"
+      ],
+      "locations": [
+        "Montgomery County, Maryland",
+        "Fairfax County, Virginia",
+        "Washington, DC"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "amount": "not stated",
+      "source_note": "",
+      "notes": "The page says scholarship applications are closed for 2026 and does not state the next deadline."
+    },
+    {
+      "id": "jssa-sahm-goldman",
+      "name": "Sahm/Goldman Scholarship",
+      "provider": "Jewish Social Service Agency, funded by the Jewish Federation of Greater Washington",
+      "eligibility": "Jewish residents of Montgomery County, Maryland, Fairfax County, Virginia, or Washington, DC; U.S. citizens or working toward citizenship; completed at least two years of undergraduate study; studying or conducting significant research or career development in Israel. Priority is given to first-time travel to Israel.",
+      "amount": "$250–$2,500",
+      "deadline": "Closed for the current cycle. Scholarship applications are closed for 2026. The deadline is not stated. The official page does not state a next-cycle deadline or opening date.",
+      "deadline_date": null,
+      "deadline_kind": "closed",
+      "application_url": "https://www.jssa.org/training/college-scholarship/",
+      "source_url": "https://www.jssa.org/training/college-scholarship/",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "israel-programs"
+      ],
+      "locations": [
+        "Montgomery County, Maryland",
+        "Fairfax County, Virginia",
+        "Washington, DC",
+        "Israel"
+      ],
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": "",
+      "notes": "The page says scholarship applications are closed for 2026 and does not state the next deadline."
+    },
+    {
+      "id": "aronson-fussman-excellence-scholarship",
+      "name": "Aronson Fussman Excellence Scholarship",
+      "provider": "Hillel International",
+      "eligibility": "Current high school seniors, gap-year students, and undergraduate first-years, sophomores, and juniors in the United States and Canada who self-identify as Jewish, seek a bachelor’s degree full time, demonstrate leadership, and have a minimum GPA of 3.5.",
+      "amount": "$18,000, renewable",
+      "deadline": "Upcoming opening: January 2027 for the 2027–2028 academic year. The 2027–2028 deadline is not stated. The 2026–2027 cycle is closed. Past deadline: this scholarship page and Hillel’s deadline lists do not agree on the prior closing date: some Hillel pages say March 16, 2026 at 9:00 a.m. EST, and others say March 20, 2026 at 9:00 a.m. ET.",
+      "deadline_date": "2027-01-01",
+      "deadline_kind": "opens",
+      "application_url": "https://www.hillel.org/scholarships-2/",
+      "source_url": "https://www.hillel.org/aronson-fussman-excellence-scholarship/",
+      "levels": [
+        "high-school",
+        "undergraduate"
+      ],
+      "fields": [
+        "leadership"
+      ],
+      "locations": [
+        "United States",
+        "Canada"
+      ],
+      "notes": "Apply through the Hillel International scholarships page. Individual pages and the program FAQ list conflicting prior-cycle closing times.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "kudine-first-year-scholarship",
+      "name": "Jack and Harriet Kudine First-Year Student Scholarship",
+      "provider": "Hillel International",
+      "eligibility": "Three graduating high school seniors, or students entering the first year of a bachelor’s degree, at an accredited college or university in the United States or Canada. Applicants must self-identify as Jewish and demonstrate leadership or volunteer service.",
+      "amount": "$5,000, one-time",
+      "deadline": "Upcoming opening: January 2027 for the 2027–2028 academic year. The 2027–2028 deadline is not stated. The 2026–2027 cycle is closed. Past deadline: this scholarship page and Hillel’s deadline lists do not agree on the prior closing date: some Hillel pages say March 16, 2026 at 9:00 a.m. EST, and others say March 20, 2026 at 9:00 a.m. ET.",
+      "deadline_date": "2027-01-01",
+      "deadline_kind": "opens",
+      "application_url": "https://www.hillel.org/scholarships-2/",
+      "source_url": "https://www.hillel.org/jack-and-harriet-kudine-first-year-student-scholarship/",
+      "levels": [
+        "high-school"
+      ],
+      "fields": [
+        "leadership"
+      ],
+      "locations": [
+        "United States",
+        "Canada"
+      ],
+      "notes": "Apply through the Hillel International scholarships page. Individual pages and the program FAQ list conflicting prior-cycle closing times.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "spatz-scholarship-fund",
+      "name": "Maria and Marek Spatz Scholarship Fund",
+      "provider": "Hillel International",
+      "eligibility": "One incoming or current undergraduate who is a current high school senior, gap-year student, or undergraduate first-year, sophomore, or junior. Applicants must self-identify as Jewish. Top applicants have a GPA of 2.5 or higher and demonstrated leadership, entrepreneurship, or volunteerism.",
+      "amount": "$5,000, one-time, described as renewable for up to three additional school years",
+      "deadline": "Upcoming opening: January 2027 for the 2027–2028 academic year. The 2027–2028 deadline is not stated. The 2026–2027 cycle is closed. Past deadline: this scholarship page and Hillel’s deadline lists do not agree on the prior closing date: some Hillel pages say March 16, 2026 at 9:00 a.m. EST, and others say March 20, 2026 at 9:00 a.m. ET.",
+      "deadline_date": "2027-01-01",
+      "deadline_kind": "opens",
+      "application_url": "https://www.hillel.org/scholarships-2/",
+      "source_url": "https://www.hillel.org/maria-and-marek-spatz-scholarship-fund/",
+      "levels": [
+        "high-school",
+        "undergraduate"
+      ],
+      "fields": [
+        "leadership"
+      ],
+      "locations": [
+        "United States",
+        "Canada"
+      ],
+      "notes": "Apply through the Hillel International scholarships page. Individual pages and the program FAQ list conflicting prior-cycle closing times.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "knapp-campus-leadership-award",
+      "name": "Jules and Gwen Knapp Campus Leadership Award",
+      "provider": "Hillel International",
+      "eligibility": "A full-time student seeking a bachelor’s degree who is a current undergraduate first-year, sophomore, or junior, demonstrates leadership, has a minimum GPA of 2.5, self-identifies as Jewish, and commits to attending at least one Hillel event in the upcoming school year.",
+      "amount": "$5,000, renewable",
+      "deadline": "Upcoming opening: January 2027 for the 2027–2028 academic year. The 2027–2028 deadline is not stated. The 2026–2027 cycle is closed. Past deadline: this scholarship page and Hillel’s deadline lists do not agree on the prior closing date: some Hillel pages say March 16, 2026 at 9:00 a.m. EST, and others say March 20, 2026 at 9:00 a.m. ET.",
+      "deadline_date": "2027-01-01",
+      "deadline_kind": "opens",
+      "application_url": "https://www.hillel.org/scholarships-2/",
+      "source_url": "https://www.hillel.org/jules-and-gwen-knapp-campus-leadership-award/",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "leadership"
+      ],
+      "locations": [
+        "United States",
+        "Canada"
+      ],
+      "notes": "Apply through the Hillel International scholarships page. Individual pages and the program FAQ list conflicting prior-cycle closing times.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "knapp-first-generation-scholarship",
+      "name": "Jules and Gwen Knapp First Generation Student Scholarship",
+      "provider": "Hillel International",
+      "eligibility": "Current high school seniors, gap-year students, and undergraduate first-years, sophomores, and juniors. Top applicants have a GPA of 2.5 or higher and demonstrated leadership, entrepreneurship, or volunteerism. The applicant’s parents or guardians must not have completed a four-year degree. This scholarship page does not restate a Jewish-identity rule; the Hillel International scholarships overview says Hillel scholarships are for students who identify as Jewish.",
+      "amount": "$5,000, renewable",
+      "deadline": "Upcoming opening: January 2027 for the 2027–2028 academic year. The 2027–2028 deadline is not stated. The 2026–2027 cycle is closed. Past deadline: this scholarship page and Hillel’s deadline lists do not agree on the prior closing date: some Hillel pages say March 16, 2026 at 9:00 a.m. EST, and others say March 20, 2026 at 9:00 a.m. ET.",
+      "deadline_date": "2027-01-01",
+      "deadline_kind": "opens",
+      "application_url": "https://www.hillel.org/scholarships-2/",
+      "source_url": "https://www.hillel.org/jules-and-gwen-knapp-first-generation-student-scholarship/",
+      "levels": [
+        "high-school",
+        "undergraduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "United States",
+        "Canada"
+      ],
+      "notes": "Apply through the Hillel International scholarships page. Individual pages and the program FAQ list conflicting prior-cycle closing times.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "reiser-graduate-award",
+      "name": "Lilly E. Reiser Graduate Student Award",
+      "provider": "Hillel International",
+      "eligibility": "A Jewish student attending graduate school in the United States who has demonstrated academic excellence and community involvement. The page says applicants must have completed or be on track to complete an undergraduate degree by June 30, 2026 and attend graduate school in fall 2026.",
+      "amount": "$5,000, one-time",
+      "deadline": "Upcoming opening: January 2027 for the 2027–2028 academic year. The 2027–2028 deadline is not stated. The 2026–2027 cycle is closed. Past deadline: this scholarship page and Hillel’s deadline lists do not agree on the prior closing date: some Hillel pages say March 16, 2026 at 9:00 a.m. EST, and others say March 20, 2026 at 9:00 a.m. ET.",
+      "deadline_date": "2027-01-01",
+      "deadline_kind": "opens",
+      "application_url": "https://www.hillel.org/scholarships-2/",
+      "source_url": "https://www.hillel.org/lilly-e-reiser-graduate-student-award/",
+      "levels": [
+        "graduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "United States"
+      ],
+      "notes": "Apply through the Hillel International scholarships page. Individual pages and the program FAQ list conflicting prior-cycle closing times.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "siegel-miami-university-scholarship",
+      "name": "Robert Samuel Siegel Scholarship for Jewish Miami University of Ohio Students",
+      "provider": "Hillel International",
+      "eligibility": "Jewish students enrolled full time at Miami University of Ohio in the Farmer School of Business as accounting or finance majors, who are undergraduate first-years, sophomores, or juniors, demonstrate leadership, and commit to attending at least one Hillel event. Strong candidates have a minimum GPA of 3.0.",
+      "amount": "$5,000, renewable",
+      "deadline": "Upcoming opening: January 2027 for the 2027–2028 academic year. The 2027–2028 deadline is not stated. The 2026–2027 cycle is closed. Past deadline: this scholarship page and Hillel’s deadline lists do not agree on the prior closing date: some Hillel pages say March 16, 2026 at 9:00 a.m. EST, and others say March 20, 2026 at 9:00 a.m. ET.",
+      "deadline_date": "2027-01-01",
+      "deadline_kind": "opens",
+      "application_url": "https://www.hillel.org/scholarships-2/",
+      "source_url": "https://www.hillel.org/robert-samuel-siegel-scholarship-for-jewish-miami-university-of-ohio-students/",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "business"
+      ],
+      "locations": [
+        "Oxford, Ohio"
+      ],
+      "notes": "Apply through the Hillel International scholarships page. Individual pages and the program FAQ list conflicting prior-cycle closing times.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    },
+    {
+      "id": "bernard-warshaw-scholarship",
+      "name": "Bernard Warshaw Scholarship Fund",
+      "provider": "Hillel International",
+      "eligibility": "Three incoming or current undergraduate students at Baruch College, Brooklyn College, Hunter College, or the City College of New York who self-identify as Jewish. Top applicants have a GPA of 2.5 or higher and demonstrated leadership, entrepreneurship, or volunteerism.",
+      "amount": "$3,000, one-time",
+      "deadline": "Upcoming opening: January 2027 for the 2027–2028 academic year. The 2027–2028 deadline is not stated. The 2026–2027 cycle is closed. Past deadline: this scholarship page and Hillel’s deadline lists do not agree on the prior closing date: some Hillel pages say March 16, 2026 at 9:00 a.m. EST, and others say March 20, 2026 at 9:00 a.m. ET.",
+      "deadline_date": "2027-01-01",
+      "deadline_kind": "opens",
+      "application_url": "https://www.hillel.org/scholarships-2/",
+      "source_url": "https://www.hillel.org/bernard-warshaw-scholarship-fund/",
+      "levels": [
+        "undergraduate"
+      ],
+      "fields": [
+        "general"
+      ],
+      "locations": [
+        "New York City"
+      ],
+      "notes": "Apply through the Hillel International scholarships page. Individual pages and the program FAQ list conflicting prior-cycle closing times.",
+      "last_checked": "2026-12-24",
+      "added": "2026-12-24",
+      "source_note": ""
+    }
+  ]
+}

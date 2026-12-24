@@ -1,0 +1,109 @@
+{
+  "checked_on": "2026-12-24",
+  "used": [
+    "https://associated.org/getinvolved/travel/travel-subsidies/",
+    "https://bbyo.org/summer/resources/scholarship/",
+    "https://bronfman.org/become-a-fellow/",
+    "https://dillerteenawards.org/apply/",
+    "https://dorot.smapply.org/prog/dorot/",
+    "https://gmjf.submittable.com/submit",
+    "https://grantmakingportal.smapply.org/",
+    "https://hfls.org/apply-for-a-scholarship/",
+    "https://jbbbs.smapply.io/prog/cjp_scholarship_fund/",
+    "https://jewishatlanta.org/initiative/gap-year-fellowship/",
+    "https://jewishatlanta.org/initiative/grants/",
+    "https://jewishcamp.org/families/grants-scholarships/one-happy-camper/",
+    "https://jewishdetroit.org/get-involved/israel-and-overseas/get-there/",
+    "https://jewishfed.org/what-we-do/our-programs/scholarships/college-scholarships/",
+    "https://jewishla.spectrumportal.net/",
+    "https://jewishmiami.org/about/departments/israel_overseas/looking_for_scholarships/",
+    "https://jewishmiami.org/connect/interest/scholarships-loans/",
+    "https://jewishmiami.org/sylviatumanscholarship_2026/",
+    "https://jewishpgh.org/info/scholarships/",
+    "https://jewishphilly.org/resources/scholarships/endowed-scholarship-and-loan-funds/",
+    "https://jewishphilly.org/resources/scholarships/israel-program-scholarships-faqs/",
+    "https://jvs-socal.org/scholarship-application/",
+    "https://rootone.org/faqs/",
+    "https://www.alexanderjfs.org/forms/student-loan-scholarship-application",
+    "https://www.alexanderjfs.org/jfs-central/cm-student-loans-scholarships",
+    "https://www.bnaibrith.org/bnai-brith-2026-sally-and-george-schneider-scholarship/",
+    "https://www.cjp.org/grants-and-scholarships",
+    "https://www.cjp.org/israel-teen-travel-boston",
+    "https://www.cjp.org/jewish-summer-camps",
+    "https://www.dorot.org/dorot-fellowship/",
+    "https://www.dorot.org/dorot-fellowship/faq/",
+    "https://www.hillel.org/aronson-fussman-excellence-scholarship/",
+    "https://www.hillel.org/bernard-warshaw-scholarship-fund/",
+    "https://www.hillel.org/jack-and-harriet-kudine-first-year-student-scholarship/",
+    "https://www.hillel.org/jules-and-gwen-knapp-campus-leadership-award/",
+    "https://www.hillel.org/jules-and-gwen-knapp-first-generation-student-scholarship/",
+    "https://www.hillel.org/lilly-e-reiser-graduate-student-award/",
+    "https://www.hillel.org/maria-and-marek-spatz-scholarship-fund/",
+    "https://www.hillel.org/robert-samuel-siegel-scholarship-for-jewish-miami-university-of-ohio-students/",
+    "https://www.hillel.org/scholarships-2/",
+    "https://www.houstonjewish.org/resources/camp-israel-scholarships/",
+    "https://www.jcfs.org/hias/find-help/scholarships",
+    "https://www.jcfs.org/jvs/find-help/scholarships",
+    "https://www.jesbaltimore.org/grants-funding/community-fund-for-israel-experiences/",
+    "https://www.jewishla.org/program/brawerman-fellowship/application-guidelines/",
+    "https://www.jewishomaha.org/academic-excellence-scholarship/",
+    "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/",
+    "https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/music-cultural-arts-scholarship/",
+    "https://www.jewishomaha.org/post-secondary-education-scholarship/",
+    "https://www.jewishscouting.org/eagle-scout-scholarships/",
+    "https://www.jfcspgh.org/services/scholarships-2/",
+    "https://www.jfsa-cleveland.org/get-help/empowering-youth/college-financial-aid/",
+    "https://www.jfsa-cleveland.org/get-help/empowering-youth/college-financial-aid/college-financial-aid-eligibility-guidelines-requirements/",
+    "https://www.jfssd.org/jewish-community/jewish-community-services/jfs-david-rubenstein-memorial-scholarship/",
+    "https://www.jssa.org/training/college-scholarship/",
+    "https://www.juf.org/college/scholarships/academic-scholarships/",
+    "https://www.juf.org/college/scholarships/merit-scholarship-program/",
+    "https://www.juf.org/travel-with-juf/access-affordability/",
+    "https://www.shalomdc.org/get-involved/teens-youth/israel-quest/",
+    "https://www.ujafedny.org/stay-informed/resources/uja-graduate-fellowship-program"
+  ],
+  "failed": [
+    {
+      "url": "https://www.bnaibrith.org/schneider-scholarship/",
+      "reason": "Page loaded but contained no scholarship details. The February 25, 2026 announcement was used instead."
+    },
+    {
+      "url": "https://www.bnaibrith.org/bershad-scholarship/",
+      "reason": "Page loaded with only a PDF download label and no eligibility, amount, or deadline text. Not included."
+    },
+    {
+      "url": "https://www.jfsa-cleveland.org/get-help/empowering-youth/college-financial-aid/eligibility/",
+      "reason": "Returned 404. The eligibility guidelines page at the longer official URL was used instead."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Bennett G. Hornstein Endowment Fund",
+      "reason": "Official Omaha page does not state that applicants must be Jewish."
+    },
+    {
+      "name": "B’nai B’rith Great Lakes College Scholarship",
+      "reason": "Official page does not state a Jewish-identity requirement."
+    },
+    {
+      "name": "Kaplun Foundation essay contest",
+      "reason": "Official FAQ says applicants do not have to be Jewish."
+    },
+    {
+      "name": "American Jewish Archives fellowship",
+      "reason": "Not limited to Jewish students."
+    },
+    {
+      "name": "Wexner programs",
+      "reason": "Graduate fellowship ended; Davidson is a professional leadership program, not a student scholarship listing."
+    },
+    {
+      "name": "Philadelphia Strickler and Feinman funds",
+      "reason": "Official page describes interest-free loans, not scholarships."
+    },
+    {
+      "name": "JSSA Educational Scholarships that do not require Jewish residency",
+      "reason": "Those awards do not state a Jewish eligibility rule."
+    }
+  ]
+}
