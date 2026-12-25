@@ -52,6 +52,19 @@
     originalApply();
     var filtering = Boolean(form.q.value || form.window.value || form.level.value || form.field.value || form.location.value);
     if (pager) pager.hidden = filtering;
+    if (window.history && window.history.replaceState && window.URLSearchParams) {
+      var params = new URLSearchParams();
+      ["q", "window", "level", "field", "location"].forEach(function (name) {
+        if (!form[name]) return;
+        var val = (form[name].value || "").trim();
+        if (val) params.set(name, val);
+      });
+      var qs = params.toString();
+      var nextUrl = window.location.pathname + (qs ? "?" + qs : "") + window.location.hash;
+      if (nextUrl !== window.location.pathname + window.location.search + window.location.hash) {
+        window.history.replaceState(null, "", nextUrl);
+      }
+    }
     if (status && filtering) {
       var shown = cards.filter(function (card) { return !card.hidden; }).length;
       if (shown === 0) status.textContent = "No scholarships match these filters. Clear a filter or try a shorter search.";
@@ -187,6 +200,9 @@
   }
   function syncButtons() {
     var saved = read();
+    Array.prototype.forEach.call(document.querySelectorAll('nav a[href="/jewish-scholarships/shortlist/"]'), function (link) {
+      link.textContent = saved.length > 0 ? "Shortlist (" + saved.length + ")" : "Shortlist";
+    });
     Array.prototype.forEach.call(document.querySelectorAll("[data-save]"), function (button) {
       var id = button.getAttribute("data-save");
       var on = saved.indexOf(id) !== -1;
@@ -215,12 +231,27 @@
     catalog.forEach(function (item) { byId[item.id] = item; });
     var saved = read().filter(function (id) { return byId[id]; });
     var status = document.getElementById("shortlist-status");
+    var tools = document.getElementById("shortlist-tools");
+    var toolFeedback = document.getElementById("shortlist-tool-feedback");
+    if (toolFeedback) toolFeedback.textContent = "";
     if (!saved.length) {
       root.innerHTML = "<p>No scholarships are saved in this browser yet.</p>";
       if (status) status.textContent = "";
+      if (tools) tools.hidden = true;
       return;
     }
     if (status) status.textContent = saved.length === 1 ? "1 saved scholarship." : saved.length + " saved scholarships.";
+    if (tools) {
+      tools.hidden = false;
+      var calBtn = document.getElementById("shortlist-download-ics");
+      var datedItems = saved.map(function (id) { return byId[id]; }).filter(function (item) { return Boolean(item.calendar); });
+      if (calBtn) {
+        calBtn.hidden = datedItems.length === 0;
+        calBtn.textContent = datedItems.length === 1
+          ? "Download 1 deadline (.ics)"
+          : "Download all " + datedItems.length + " deadlines (.ics)";
+      }
+    }
     function escapeHtml(value) {
       return String(value).replace(/[&<>"']/g, function (ch) {
         return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch];
@@ -234,6 +265,77 @@
       return '<article class="card"><p class="status">' + escapeHtml(item.status) + "</p><h2><a href=\"" + escapeHtml(item.href) + "\">" + escapeHtml(item.name) + "</a></h2><p class=\"deadline\">" + escapeHtml(item.deadline) + "</p><p class=\"meta\">" + escapeHtml(item.provider) + " · " + escapeHtml(item.amount) + '</p><p class="actions"><button type="button" class="save" data-save="' + escapeHtml(item.id) + '" aria-pressed="true">Remove from shortlist</button>' + calendar + "</p></article>";
     }).join("");
   }
+  (function wireShortlistTools() {
+    var copyBtn = document.getElementById("shortlist-copy");
+    var icsBtn = document.getElementById("shortlist-download-ics");
+    var catalogNode = document.getElementById("scholarship-catalog");
+    var feedback = document.getElementById("shortlist-tool-feedback");
+    if (!catalogNode || (!copyBtn && !icsBtn)) return;
+    var catalog = JSON.parse(catalogNode.textContent);
+    var byId = {};
+    catalog.forEach(function (item) { byId[item.id] = item; });
+    if (copyBtn) {
+      copyBtn.addEventListener("click", function () {
+        var saved = read().filter(function (id) { return byId[id]; });
+        if (!saved.length) return;
+        var origin = window.location.origin || "https://chumzygood.github.io";
+        var lines = ["Scholarship Luach shortlist (" + saved.length + " saved):", ""];
+        saved.forEach(function (id, idx) {
+          var item = byId[id];
+          lines.push((idx + 1) + ". " + item.name + " (" + item.provider + ")");
+          lines.push("   Deadline: " + item.deadline);
+          lines.push("   Amount: " + item.amount);
+          lines.push("   Details: " + origin + item.href);
+        });
+        var text = lines.join("\n");
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            if (feedback) feedback.textContent = "Copied " + saved.length + " saved scholarship" + (saved.length === 1 ? "" : "s") + " to your clipboard.";
+          }).catch(function () {
+            if (feedback) feedback.textContent = "Could not copy automatically. Select and copy from the list below.";
+          });
+        } else {
+          if (feedback) feedback.textContent = "Clipboard copy is not available in this browser.";
+        }
+      });
+    }
+    if (icsBtn) {
+      icsBtn.addEventListener("click", function () {
+        var saved = read().filter(function (id) { return byId[id] && byId[id].calendar; });
+        if (!saved.length) return;
+        icsBtn.disabled = true;
+        if (feedback) feedback.textContent = "Building combined calendar file…";
+        Promise.all(saved.map(function (id) {
+          return fetch(byId[id].calendar).then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; });
+        })).then(function (files) {
+          var events = [];
+          files.forEach(function (content) {
+            var match = content.match(/BEGIN:VEVENT[\s\S]*?END:VEVENT/g);
+            if (match) events = events.concat(match);
+          });
+          if (!events.length) {
+            if (feedback) feedback.textContent = "No dated calendar events were found for the saved scholarships.";
+            return;
+          }
+          var ics = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Scholarship Luach//Shortlist//EN\r\n" + events.join("\r\n") + "\r\nEND:VCALENDAR\r\n";
+          var blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement("a");
+          a.href = url;
+          a.download = "scholarship-luach-shortlist.ics";
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+          if (feedback) feedback.textContent = "Downloaded " + events.length + " deadline" + (events.length === 1 ? "" : "s") + " in scholarship-luach-shortlist.ics.";
+        }).catch(function () {
+          if (feedback) feedback.textContent = "Could not build the combined calendar file.";
+        }).then(function () {
+          icsBtn.disabled = false;
+        });
+      });
+    }
+  })();
   syncButtons();
   renderShortlist();
 })();

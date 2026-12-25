@@ -38,6 +38,38 @@ National means the recorded locations include the United States, or are limited 
 - Vocational: no open or upcoming national award with a stated amount.
 - Young adult: [Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/), Up to $8,000 toward a Personal Learning Program and a $30,000 living stipend. This stated amount is not a single comparable figure.
 
+### Directory snapshot (checked 2026-12-25)
+- Total verified scholarships: 66 (53 open, upcoming, rolling, or active; 13 closed for the current cycle and clearly marked closed).
+- Dated upcoming deadlines: 22 with full dates and 3 with month/day dates.
+- Upcoming application openings: 15 programs with stated opening dates (including late Dec 2026 through Feb 2027).
+- Rolling deadlines: 9 programs reviewed on a rolling basis.
+- Machine-readable catalog: https://chumzygood.github.io/jewish-scholarships/data/scholarships.json
+
+### Opening soon (Dec 28, 2026 – Feb 2027)
+- [Jewish Scholarship Service of Greater Pittsburgh](https://chumzygood.github.io/jewish-scholarships/scholarships/pittsburgh-jewish-scholarship-service/) (Jewish Family and Community Services of Pittsburgh, a program of the Jewish Federation of Greater Pittsburgh): Opens January 2027. Official source: https://www.jfcspgh.org/services/scholarships-2/
+- [Aronson Fussman Excellence Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/aronson-fussman-excellence-scholarship/) (Hillel International): Upcoming opening: January 2027 for the 2027–2028. Official source: https://www.hillel.org/aronson-fussman-excellence-scholarship/
+- [Jack and Harriet Kudine First-Year Student Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/kudine-first-year-scholarship/) (Hillel International): Upcoming opening: January 2027 for the 2027–2028. Official source: https://www.hillel.org/jack-and-harriet-kudine-first-year-student-scholarship/
+- [Maria and Marek Spatz Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/spatz-scholarship-fund/) (Hillel International): Upcoming opening: January 2027 for the 2027–2028. Official source: https://www.hillel.org/maria-and-marek-spatz-scholarship-fund/
+- [Jules and Gwen Knapp Campus Leadership Award](https://chumzygood.github.io/jewish-scholarships/scholarships/knapp-campus-leadership-award/) (Hillel International): Upcoming opening: January 2027 for the 2027–2028. Official source: https://www.hillel.org/jules-and-gwen-knapp-campus-leadership-award/
+- [Jules and Gwen Knapp First Generation Student Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/knapp-first-generation-scholarship/) (Hillel International): Upcoming opening: January 2027 for the 2027–2028. Official source: https://www.hillel.org/jules-and-gwen-knapp-first-generation-student-scholarship/
+- [Lilly E. Reiser Graduate Student Award](https://chumzygood.github.io/jewish-scholarships/scholarships/reiser-graduate-award/) (Hillel International): Upcoming opening: January 2027 for the 2027–2028. Official source: https://www.hillel.org/lilly-e-reiser-graduate-student-award/
+- [Robert Samuel Siegel Scholarship for Jewish Miami University of Ohio Students](https://chumzygood.github.io/jewish-scholarships/scholarships/siegel-miami-university-scholarship/) (Hillel International): Upcoming opening: January 2027 for the 2027–2028. Official source: https://www.hillel.org/robert-samuel-siegel-scholarship-for-jewish-miami-university-of-ohio-students/
+- [Bernard Warshaw Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/bernard-warshaw-scholarship/) (Hillel International): Upcoming opening: January 2027 for the 2027–2028. Official source: https://www.hillel.org/bernard-warshaw-scholarship-fund/
+- [Jewish Federation Bay Area College Scholarship Program](https://chumzygood.github.io/jewish-scholarships/scholarships/bay-area-college-scholarship-program/) (Jewish Federation Bay Area): Opens January 4, 2027. Official source: https://jewishfed.org/what-we-do/our-programs/scholarships/college-scholarships/
+- [Morton Stein Scholarship Fund for Orthodox Yeshivot in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/morton-stein-yeshiva-scholarship/) (Jewish Federation of Greater Philadelphia): Opens January 4, 2027. Official source: https://jewishphilly.org/resources/scholarships/endowed-scholarship-and-loan-funds/
+- [Community Fund for Israel Experiences](https://chumzygood.github.io/jewish-scholarships/scholarships/baltimore-cfie/) (Jewish Educational Services, on behalf of The Associated: Jewish Federation of Baltimore): Opens February 2027. Official source: https://www.jesbaltimore.org/grants-funding/community-fund-for-israel-experiences/
+
+### Rolling & year-round programs
+- [Atlanta Israel Gap Year Fellowship](https://chumzygood.github.io/jewish-scholarships/scholarships/atlanta-israel-gap-year-fellowship/) (Jewish Federation of Greater Atlanta, in partnership with Masa Israel Journey): Up to $10. Official source: https://jewishatlanta.org/initiative/gap-year-fellowship/
+- [BBYO summer experience need-based scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/bbyo-summer-scholarships/) (BBYO): Amount varies. Official source: https://bbyo.org/summer/resources/scholarship/
+- [Dorothy L. Riekes Music and Cultural Arts Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-riekes-music-cultural-arts/) (Jewish Federation of Omaha): Amount varies. Official source: https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/music-cultural-arts-scholarship/
+- [Get There! Incentive Grant](https://chumzygood.github.io/jewish-scholarships/scholarships/detroit-get-there-incentive/) (Jewish Federation of Detroit): Trips up to 42 days: $1. Official source: https://jewishdetroit.org/get-involved/israel-and-overseas/get-there/
+- [Jewish Federation of Greater Atlanta Teen Scholarship Grant](https://chumzygood.github.io/jewish-scholarships/scholarships/atlanta-teen-scholarship-grant/) (Jewish Federation of Greater Atlanta): Up to 50% of program or event costs. Official source: https://jewishatlanta.org/initiative/grants/
+- [Jewish Federation of Greater Philadelphia Israel Program Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/philly-israel-program-scholarship/) (Jewish Federation of Greater Philadelphia): Maximum $2. Official source: https://jewishphilly.org/resources/scholarships/israel-program-scholarships-faqs/
+- [Jewish Federation of Greater Pittsburgh Israel Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/pittsburgh-israel-scholarships/) (Jewish Federation of Greater Pittsburgh): $2. Official source: https://jewishpgh.org/info/scholarships/
+- [Jewish Federation of Omaha youth group scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-youth-group-scholarships/) (Jewish Federation of Omaha): Amount varies. Official source: https://www.jewishomaha.org/jewish-youth-and-families/scholarships-grants/
+- [RootOne Voucher](https://chumzygood.github.io/jewish-scholarships/scholarships/rootone-voucher/) (RootOne at The Jewish Education Project): Up to $3. Official source: https://rootone.org/faqs/
+
 ## Key pages
 - [Deadline list](https://chumzygood.github.io/jewish-scholarships/)
 - [Shortlist](https://chumzygood.github.io/jewish-scholarships/shortlist/)

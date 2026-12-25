@@ -165,3 +165,30 @@ input[type="checkbox"] {
 }
 .actions .button { width: auto; margin: 0; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+.shortlist-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 12px 0 18px;
+}
+.shortlist-tools button {
+  background: #fff;
+  color: var(--navy);
+  border: 1px solid var(--navy);
+  padding: 8px 14px;
+  min-height: 40px;
+  cursor: pointer;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+}
+.shortlist-tools button.primary {
+  background: var(--navy);
+  color: #fff;
+}
+.shortlist-tools .tool-feedback {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
