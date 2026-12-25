@@ -3,13 +3,13 @@
 > A directory of scholarships open to Jewish students, sorted by upcoming application deadline. Every entry links to the provider’s official application page.
 
 Canonical site: https://chumzygood.github.io/jewish-scholarships/
-Last checked: 2026-12-24
+Last checked: 2026-12-25
 
 ## Quick answers
 
 - Open or upcoming scholarships: 53.
 - Closed for the current cycle: 13.
-- Counts are from the directory data checked on 2026-12-24.
+- Counts are from the directory data checked on 2026-12-25.
 
 ### Nearest January 2027 deadlines
 
