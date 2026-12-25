@@ -3,12 +3,34 @@
   if (!form) return;
   var cards = Array.prototype.slice.call(document.querySelectorAll("[data-scholarship]"));
   var status = document.getElementById("filter-status");
+  /* Location filter: merge duplicate spellings of the same area into one option. */
+  var LOCATION_GROUPS = {
+    "baltimore area": ["baltimore", "baltimore, maryland"],
+    "chicago area": ["chicago", "chicago metropolitan area"],
+    "houston area": ["houston, texas", "greater houston, texas"],
+    "washington area": ["washington", "washington, dc", "greater washington"],
+    "atlanta area": ["atlanta, georgia", "greater atlanta, georgia"]
+  };
+  function canonicalLocation(value) {
+    value = (value || "").trim().toLowerCase();
+    if (!value || LOCATION_GROUPS[value]) return value;
+    for (var key in LOCATION_GROUPS) {
+      if (LOCATION_GROUPS[key].indexOf(value) !== -1) return key;
+    }
+    return value;
+  }
+  function locationMatches(attr, selected) {
+    var tokens = (attr || "").toLowerCase().split("|").map(function (t) { return t.trim(); });
+    var group = LOCATION_GROUPS[selected];
+    if (group) return tokens.some(function (t) { return group.indexOf(t) !== -1; });
+    return tokens.indexOf(selected) !== -1;
+  }
   function apply() {
     var q = (form.q.value || "").toLowerCase();
     var windowValue = form.window.value;
     var level = form.level.value;
     var field = form.field.value;
-    var location = form.location.value;
+    var location = canonicalLocation(form.location.value);
     var filtering = Boolean(q || windowValue || level || field || location);
     var shown = 0;
     cards.forEach(function (card, index) {
@@ -17,7 +39,7 @@
         && (!windowValue || card.getAttribute("data-window") === windowValue)
         && (!level || card.getAttribute("data-levels").split("|").indexOf(level) !== -1)
         && (!field || card.getAttribute("data-fields").split("|").indexOf(field) !== -1)
-        && (!location || card.getAttribute("data-locations").indexOf(location) !== -1);
+        && (!location || locationMatches(card.getAttribute("data-locations"), location));
       if (!filtering) ok = index < 25;
       card.hidden = !ok;
       if (ok) shown += 1;
@@ -32,12 +54,42 @@
     if (pager) pager.hidden = filtering;
     if (status && filtering) {
       var shown = cards.filter(function (card) { return !card.hidden; }).length;
-      status.textContent = shown === 1 ? "1 scholarship matches these filters." : shown + " scholarships match these filters.";
+      if (shown === 0) status.textContent = "No scholarships match these filters. Clear a filter or try a shorter search.";
+      else status.textContent = shown === 1 ? "1 scholarship matches these filters." : shown + " scholarships match these filters.";
     }
   };
   form.addEventListener("input", apply);
   form.addEventListener("change", apply);
   form.addEventListener("reset", function () { setTimeout(apply, 0); });
+  /* Pressing Enter must filter, not reload the page and lose the search. */
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    apply();
+  });
+  /* Fill the filters from the URL (?q=..., &level=..., etc.) so shared or reloaded URLs keep their filters. */
+  (function hydrateFromUrl() {
+    if (!window.URLSearchParams) return;
+    var params = new URLSearchParams(window.location.search);
+    var any = false;
+    ["q", "window", "level", "field", "location"].forEach(function (name) {
+      if (!params.has(name) || !form[name]) return;
+      var v = params.get(name) || "";
+      var field = form[name];
+      if (field.tagName === "SELECT") {
+        var want = name === "location" ? canonicalLocation(v) : v;
+        var found = false;
+        for (var i = 0; i < field.options.length; i++) {
+          if (field.options[i].value === want) { found = true; break; }
+        }
+        if (!found) return;
+        field.value = want;
+      } else {
+        field.value = v;
+      }
+      if (v) any = true;
+    });
+    if (any) apply();
+  })();
 })();
 
 (function () {
