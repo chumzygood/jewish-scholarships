@@ -43,10 +43,79 @@
 (function () {
   var form = document.getElementById("deadline-reminders");
   if (!form) return;
+  var note = document.getElementById("signup-status");
+  var button = form.querySelector("button[type='submit']");
+
+  function show(message) {
+    if (note) note.textContent = message;
+  }
+
+  function kitCheckUrl(value) {
+    try {
+      var url = new URL(value);
+      if (url.protocol === "https:" && (url.hostname === "app.kit.com" || url.hostname === "app.convertkit.com")) {
+        return url.href;
+      }
+    } catch (err) {
+      return "";
+    }
+    return "";
+  }
+
   form.addEventListener("submit", function (event) {
+    if (!form.action || form.action.indexOf("https://app.kit.com/forms/") !== 0 || !window.fetch || !window.URLSearchParams) return;
     event.preventDefault();
-    var note = document.getElementById("signup-status");
-    if (note) note.textContent = "Signups are not open yet. This form does not store or send email.";
+    var emailInput = form.querySelector("[name='email_address']");
+    var optIn = form.querySelector("[name='optin']");
+    var email = emailInput ? emailInput.value.trim() : "";
+    if (!email || (optIn && !optIn.checked)) {
+      show("Enter an email address and confirm that you want Scholarship Luach deadline reminders.");
+      return;
+    }
+    if (button) button.disabled = true;
+    show("Sending your signup to Kit…");
+    var body = new URLSearchParams();
+    body.set("email_address", email);
+    fetch(form.action, {
+      method: "POST",
+      headers: { Accept: "application/json" },
+      body: body,
+    })
+      .then(function (response) {
+        return response.json().then(function (payload) {
+          return { ok: response.ok, payload: payload || {} };
+        });
+      })
+      .then(function (result) {
+        var payload = result.payload;
+        if (payload.status === "success") {
+          show("Signup sent to Kit for Scholarship Luach deadline reminders. Check your email if Kit asks you to confirm. You can unsubscribe from any update email.");
+          form.reset();
+          return;
+        }
+        if (payload.status === "quarantined") {
+          var checkUrl = kitCheckUrl(payload.url);
+          if (note) {
+            note.textContent = "Kit needs one more check before this signup can finish. ";
+            if (checkUrl) {
+              var link = document.createElement("a");
+              link.href = checkUrl;
+              link.target = "_blank";
+              link.rel = "noopener noreferrer";
+              link.textContent = "Continue on Kit";
+              note.appendChild(link);
+            }
+          }
+          return;
+        }
+        show("Kit did not accept that signup. Check the email address and try again.");
+      })
+      .catch(function () {
+        show("The signup could not reach Kit. Try again in a moment.");
+      })
+      .then(function () {
+        if (button) button.disabled = false;
+      });
   });
 })();
 
