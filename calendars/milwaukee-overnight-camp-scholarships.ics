@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:milwaukee-overnight-camp-scholarships@jewish-scholarships
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Milwaukee Jewish Community Foundation Overnight Camp Scholarships deadline
+DESCRIPTION:March 1\, 2027 Confirm the deadline on the official page: https://milwaukeejewish.org/scholarships
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/milwaukee-overnight-camp-scholarships/
+END:VEVENT
+END:VCALENDAR

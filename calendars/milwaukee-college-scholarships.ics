@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:milwaukee-college-scholarships@jewish-scholarships
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Milwaukee Jewish Community Foundation College Scholarships deadline
+DESCRIPTION:March 4\, 2027 at 11:59 PM Confirm the deadline on the official page: https://milwaukeejewish.org/scholarships
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/milwaukee-college-scholarships/
+END:VEVENT
+END:VCALENDAR

@@ -138,7 +138,7 @@
       return;
     }
     if (button) button.disabled = true;
-    show("Sending your signup to Kit…");
+    show("Sending your signup…");
     var body = new URLSearchParams();
     body.set("email_address", email);
     fetch(form.action, {
@@ -154,29 +154,29 @@
       .then(function (result) {
         var payload = result.payload;
         if (payload.status === "success") {
-          show("Signup sent to Kit for Scholarship Luach deadline reminders. Check your email if Kit asks you to confirm. You can unsubscribe from any update email.");
+          show("Thanks for signing up for Scholarship Luach deadline reminders. Check your email if you are asked to confirm. You can unsubscribe from any email.");
           form.reset();
           return;
         }
         if (payload.status === "quarantined") {
           var checkUrl = kitCheckUrl(payload.url);
           if (note) {
-            note.textContent = "Kit needs one more check before this signup can finish. ";
+            note.textContent = "One more check is needed before this signup can finish. ";
             if (checkUrl) {
               var link = document.createElement("a");
               link.href = checkUrl;
               link.target = "_blank";
               link.rel = "noopener noreferrer";
-              link.textContent = "Continue on Kit";
+              link.textContent = "Continue to confirm";
               note.appendChild(link);
             }
           }
           return;
         }
-        show("Kit did not accept that signup. Check the email address and try again.");
+        show("That signup was not accepted. Check the email address and try again.");
       })
       .catch(function () {
-        show("The signup could not reach Kit. Try again in a moment.");
+        show("The signup could not be sent. Try again in a moment.");
       })
       .then(function () {
         if (button) button.disabled = false;

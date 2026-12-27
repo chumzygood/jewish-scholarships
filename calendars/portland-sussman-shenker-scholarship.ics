@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:portland-sussman-shenker-scholarship@jewish-scholarships
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Sussman-Shenker Scholarship Fund deadline
+DESCRIPTION:March 1\, 2027 Confirm the deadline on the official page: https://jewishportland.org/shenkersussman
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/portland-sussman-shenker-scholarship/
+END:VEVENT
+END:VCALENDAR

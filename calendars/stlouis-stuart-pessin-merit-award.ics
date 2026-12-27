@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:stlouis-stuart-pessin-merit-award@jewish-scholarships
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Stuart I. Pessin Merit-Based Scholarship deadline
+DESCRIPTION:February 19\, 2027 Confirm the deadline on the official page: https://www.jfedstl.org/teen-merit-based-grants/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/stlouis-stuart-pessin-merit-award/
+END:VEVENT
+END:VCALENDAR
