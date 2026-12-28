@@ -192,3 +192,14 @@ input[type="checkbox"] {
   font-size: 0.95rem;
   color: var(--muted);
 }
+
+/* Noon improvements Dec 28, 2026 */
+.days-left { display: inline-block; margin-left: 4px; padding: 1px 8px; border-radius: 999px; background: #eef3ee; color: #2f4f3a; font-size: 0.85rem; font-weight: 600; white-space: nowrap; }
+.days-left.soon { background: #fff3d6; color: #6b4a00; }
+.card.closed .days-left { color: #8a4b3a; }
+.breadcrumb { font-size: 0.92rem; margin: 0 0 10px; }
+.breadcrumb ol { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.breadcrumb li + li::before { content: "›"; margin-right: 6px; color: #5c564d; }
+.quick-answer { background: #f6f4ef; border-left: 4px solid #3d5a45; padding: 8px 12px; }
+.recently-viewed { margin: 18px 0; }
+.recently-viewed h2 { font-size: 1.1rem; margin-bottom: 6px; }

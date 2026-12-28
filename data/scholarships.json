@@ -380,9 +380,9 @@
       "provider": "Combined Jewish Philanthropies",
       "eligibility": "For a child registered at a Jewish overnight camp in the United States that is not one of CJP’s 14 partner camps, for at least 12 days, entering grades 1–12 after camp, living in CJP’s catchment area, with household adjusted gross income not exceeding $250,000. Partner-camp aid is handled by the camp.",
       "amount": "$1,500 per camper, maximum $6,000 per family, subject to funding availability",
-      "deadline": "March 12, 2027",
-      "deadline_date": "2027-03-12",
-      "deadline_kind": "dated",
+      "deadline": "Closed for the current cycle. CJP’s camp page says scholarship funding for the 2027 camping season has already been fully distributed and that CJP is no longer accepting new applications at this time; families may ask to be added to a waitlist. The page no longer lists the March 12, 2027 deadline.",
+      "deadline_date": null,
+      "deadline_kind": "closed",
       "application_url": "https://www.cjp.org/jewish-summer-camps",
       "source_url": "https://www.cjp.org/jewish-summer-camps",
       "levels": [
@@ -397,7 +397,7 @@
       "last_checked": "2026-12-28",
       "added": "2026-12-24",
       "source_note": "",
-      "notes": ""
+      "notes": "On December 28, 2026 (noon check) the official CJP camp page said: “Scholarship funding for the 2027 camping season has already been fully distributed, and we are no longer accepting new applications at this time. However, families may choose to be added to a waitlist.” The previously listed deadline was March 12, 2027. A reopening date is not stated."
     },
     {
       "id": "cjp-one-happy-camper",

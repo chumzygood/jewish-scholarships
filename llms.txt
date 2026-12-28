@@ -7,8 +7,8 @@ Last checked: 2026-12-28
 
 ## Quick answers
 
-- Open or upcoming scholarships: 74.
-- Closed for the current cycle: 13.
+- Open or upcoming scholarships: 73.
+- Closed for the current cycle: 14.
 - Counts are from the directory data checked on 2026-12-28.
 
 ### Nearest January 2027 deadlines
@@ -41,8 +41,8 @@ National means the recorded locations include the United States, or are limited 
 - Young adult: [Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/), Up to $8,000 toward a Personal Learning Program and a $30,000 living stipend. This stated amount is not a single comparable figure.
 
 ### Directory snapshot (checked 2026-12-28)
-- Total verified scholarships: 87 (74 open, upcoming, rolling, or active; 13 closed for the current cycle and clearly marked closed).
-- Dated upcoming deadlines: 27 with full dates and 13 with month/day dates whose year the source does not state.
+- Total verified scholarships: 87 (73 open, upcoming, rolling, or active; 14 closed for the current cycle and clearly marked closed).
+- Dated upcoming deadlines: 26 with full dates and 13 with month/day dates whose year the source does not state.
 - Upcoming application openings: 19 programs with stated opening dates (including late Dec 2026 through Feb 2027).
 - Rolling deadlines: 11 programs reviewed on a rolling basis.
 - Machine-readable catalog: https://chumzygood.github.io/jewish-scholarships/data/scholarships.json
@@ -103,6 +103,59 @@ National means the recorded locations include the United States, or are limited 
 - [Kesselman Israel Program Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/milwaukee-kesselman-israel-scholarship/) (Jewish Community Foundation of the Milwaukee Jewish Federation): Date stated, year not stated. May 1. The source does not state the year. Applications are due May 1 for programs beginning between June 1 and May 31 of the following year. Official source: https://milwaukeejewish.org/wp-content/uploads/2026/01/Kesselman-Israel-Scholarship-Fund.pdf
 - [Minneapolis Jewish Federation Israel Center Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/minneapolis-israel-center-scholarship/) (Minneapolis Jewish Federation): Open, rolling. Rolling. Scholarship applications must be submitted at least 2 months prior to the beginning of the program. Official source: https://jewishminneapolis.org/our-initiatives/mjf-grants-scholarships/israel-center-scholarship/
 
+
+### Dates stated without a year
+
+13 scholarships list a deadline day and month, but the official source does not state the year. Scholarship Luach shows these dates as the source wrote them and does not assign a year. Confirm the current cycle on the official page.
+
+- [Get There! Need-Based Grant](https://chumzygood.github.io/jewish-scholarships/scholarships/detroit-get-there-need-based/): January 1 and July 1
+- [Jewish Community Foundation Israel Experience Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/hartford-israel-experience-scholarships/): January 31. Applications for the upcoming year must be submitted no later than January 31. The source does not state the year.
+- [Summer Experience Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/kc-jcf-summer-experience-fund/): February 28. Applications are due February 28; if the deadline falls on a weekend, applications are due the next business day. The source does not state the year.
+- [Joe and Sylvia Rothbard Family Jewish Summer Camp Grant](https://chumzygood.github.io/jewish-scholarships/scholarships/indianapolis-rothbard-camp-grant/): March 1. Application Deadline: March 1. The source does not state the year.
+- [Joe and Sylvia Rothbard Family Israel Youth Experience Grant](https://chumzygood.github.io/jewish-scholarships/scholarships/indianapolis-rothbard-israel-grant/): March 1. Application Deadline: March 1. The source does not state the year.
+- [Jewish Federation of Greater Indianapolis Academic Scholarships and Grants](https://chumzygood.github.io/jewish-scholarships/scholarships/indianapolis-academic-scholarships/): March 1. The application deadline is March 1st. The source does not state the year.
+- [Rabbi Gershon Hadas Guardian Society Financial Assistance for Summer Camp](https://chumzygood.github.io/jewish-scholarships/scholarships/kc-guardian-society-camp-assistance/): March 1. Guardian Society applications close on March 1, and late applications may be accepted on a rolling basis. The source does not state the year.
+- [JUF Israel Experience College Student and Young Adult Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/juf-israel-college-scholarship/): Winter and spring programs: November 9 for the named 2026–2027 winter and spring term. The year is not written beside November 9. Summer programs: March 15. Fall or academic-year programs: June 1. The source does not state the year next to March 15 or June 1. The summer and fall application link will be available late January.
+- [JUF Israel Experience High School Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/juf-israel-high-school-scholarship/): Winter and spring programs: November 9 for the named 2026–2027 winter and spring term. The year is not written beside November 9. Summer programs: March 15. Fall or academic-year programs: June 1. The source does not state the year next to March 15 or June 1. The summer and fall application link will be available late January.
+- [Jewish Federation of Greater Orange County Camp and Israel Experience Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/orange-county-ny-camp-israel-scholarships/): March 31. The application deadline is March 31st. The source does not state the year.
+- [Indianapolis Bureau of Jewish Education Jewish Studies Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/indianapolis-bje-jewish-studies-scholarship/): April 1. Application deadline: April 1. The source does not state the year.
+- [Bushman Gift of Camp](https://chumzygood.github.io/jewish-scholarships/scholarships/kc-bushman-gift-of-camp/): April 30. Bushman Gift of Camp applications close on April 30. The source does not state the year. In 2027, this gift is limited to the first 270 children.
+- [Kesselman Israel Program Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/milwaukee-kesselman-israel-scholarship/): May 1. The source does not state the year. Applications are due May 1 for programs beginning between June 1 and May 31 of the following year.
+
+### Deadlines not stated
+
+4 scholarships have no deadline stated on the official source page.
+
+- [Greater Miami Jewish Federation Israel Program Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/miami-israel-program-scholarship/): deadline not stated.
+- [Margaret R. Rice Music Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/philly-margaret-rice-music/): deadline not stated.
+- [National Jewish Committee on Scouting Eagle Scout Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/eagle-scout-scholarships/): deadline not stated.
+- [One Happy Camper](https://chumzygood.github.io/jewish-scholarships/scholarships/one-happy-camper/): deadline not stated.
+
+### Closed for the current cycle
+
+14 scholarships are closed for the current cycle. Do not describe these as open or give them a current deadline.
+
+- [Melinda Joy Siegel Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/melinda-joy-siegel-scholarship/): Past deadline: July 15, 2025. The official page does not state a next-cycle deadline or opening date.
+- [HIAS Immigration and Citizenship scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/hias-chicago-scholarships/): Past deadline: February 15, 2026. The official page does not state a next-cycle deadline or opening date.
+- [JVS Chicago academic scholarships from the Jewish Federation of Metropolitan Chicago](https://chumzygood.github.io/jewish-scholarships/scholarships/jvs-chicago-academic-scholarships/): Past deadline: March 1, 2026. The JVS page still says applications for academic year 2026/2027 are open and due March 1, 2026. A next-cycle deadline is not stated.
+- [Sally and George Schneider Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/schneider-scholarship/): Past deadline: April 23, 2026. The official announcement does not state a next-cycle deadline or opening date.
+- [Alexander JFS undergraduate scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/alexander-jfs-undergraduate-scholarships/): The 2026 application is closed. Past deadline: May 20, 2026 for documents, and May 29, 2026 for the required scholarship interview. A later deadline is not stated on the agency’s pages.
+- [Sylvia Tuman Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/sylvia-tuman-scholarship/): Past deadline: May 31, 2026. The official page does not state a next-cycle deadline or opening date.
+- [CJP College Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/cjp-college-scholarship-fund/): Past deadline: June 16, 2026 at 5:15 PM EST. The application portal does not state a next-cycle deadline or opening date.
+- [The Bronfman Fellowship](https://chumzygood.github.io/jewish-scholarships/scholarships/bronfman-fellowship/): The 2027 application is closed. Past deadline: December 1, 2026. The 2028 opening date is not stated.
+- [Hyman P. Moldover Scholarship for Communal Service](https://chumzygood.github.io/jewish-scholarships/scholarships/jssa-moldover/): Scholarship applications are closed for 2026. The deadline is not stated. The official page does not state a next-cycle deadline or opening date.
+- [JUF Israel Experience College Student and Young Adult Merit Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/juf-israel-merit-scholarship/): The JUF Access and Affordability page says the merit scholarship application is currently closed and to check back in late January. The merit scholarship page says applications are due March 15 for summer, fall, and academic-year programs; the year is not stated. A next-cycle calendar deadline is not stated.
+- [Max and Emmy Dreyfuss Jewish Undergraduate Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/jssa-dreyfuss/): Scholarship applications are closed for 2026. The deadline is not stated. The official page does not state a next-cycle deadline or opening date.
+- [Morton A. Gibson Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/jssa-morton-gibson/): Scholarship applications are closed for 2026. The deadline is not stated. The official page does not state a next-cycle deadline or opening date.
+- [Sahm/Goldman Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/jssa-sahm-goldman/): Scholarship applications are closed for 2026. The deadline is not stated. The official page does not state a next-cycle deadline or opening date.
+- [CJP Jewish Overnight Camp Affordability Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/cjp-camp-affordability-scholarship/): CJP’s camp page says scholarship funding for the 2027 camping season has already been fully distributed and that CJP is no longer accepting new applications at this time; families may ask to be added to a waitlist. The page no longer lists the March 12, 2027 deadline.
+
+### How to use this directory
+
+- Each scholarship page gives the provider, eligibility, award amount, status, deadline, and a link to the official application page.
+- Saved scholarships (the shortlist) stay in the visitor’s browser only.
+- Deadline details can change. The last-checked date shows when official pages were last reviewed.
+
 ## Key pages
 - [Deadline list](https://chumzygood.github.io/jewish-scholarships/)
 - [Shortlist](https://chumzygood.github.io/jewish-scholarships/shortlist/)
@@ -131,7 +184,6 @@ National means the recorded locations include the United States, or are limited 
 - [Milwaukee Jewish Community Foundation Overnight Camp Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/milwaukee-overnight-camp-scholarships/): Open. March 1, 2027
 - [Sussman-Shenker Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/portland-sussman-shenker-scholarship/): Open. March 1, 2027
 - [Milwaukee Jewish Community Foundation College Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/milwaukee-college-scholarships/): Open. March 4, 2027 at 11:59 PM
-- [CJP Jewish Overnight Camp Affordability Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/cjp-camp-affordability-scholarship/): Open. March 12, 2027
 - [CJP Teen Israel Travel Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/cjp-teen-israel-travel-scholarship/): Open. Summer applications are due Friday, March 12, 2027. Semester applications are reviewed on a rolling basis while funds are available.
 - [JVS SoCal Undergraduate and Graduate Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/jvs-socal-scholarship/): Open. March 12, 2027
 - [One Happy Camper grant through Combined Jewish Philanthropies](https://chumzygood.github.io/jewish-scholarships/scholarships/cjp-one-happy-camper/): Open. March 12, 2027
@@ -188,6 +240,7 @@ National means the recorded locations include the United States, or are limited 
 - [Margaret R. Rice Music Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/philly-margaret-rice-music/): Deadline not stated. not stated
 - [National Jewish Committee on Scouting Eagle Scout Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/eagle-scout-scholarships/): Deadline not stated. not stated
 - [One Happy Camper](https://chumzygood.github.io/jewish-scholarships/scholarships/one-happy-camper/): Deadline not stated. not stated
+- [CJP Jewish Overnight Camp Affordability Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/cjp-camp-affordability-scholarship/): Closed for the current cycle. Closed for the current cycle. CJP’s camp page says scholarship funding for the 2027 camping season has already been fully distributed and that CJP is no longer accepting new applications at this time; families may ask to be added to a waitlist. The page no longer lists the March 12, 2027 deadline.
 - [Melinda Joy Siegel Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/melinda-joy-siegel-scholarship/): Closed for the current cycle. Closed for the current cycle. Past deadline: July 15, 2025. The official page does not state a next-cycle deadline or opening date.
 - [HIAS Immigration and Citizenship scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/hias-chicago-scholarships/): Closed for the current cycle. Closed for the current cycle. Past deadline: February 15, 2026. The official page does not state a next-cycle deadline or opening date.
 - [JVS Chicago academic scholarships from the Jewish Federation of Metropolitan Chicago](https://chumzygood.github.io/jewish-scholarships/scholarships/jvs-chicago-academic-scholarships/): Closed for the current cycle. Closed for the current cycle. Past deadline: March 1, 2026. The JVS page still says applications for academic year 2026/2027 are open and due March 1, 2026. A next-cycle deadline is not stated.

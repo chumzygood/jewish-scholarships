@@ -339,3 +339,72 @@
   syncButtons();
   renderShortlist();
 })();
+
+/* Days left: computed in the visitor's browser from the dated deadline, so it stays accurate after the last build. */
+(function () {
+  var nodes = document.querySelectorAll("[data-due]");
+  if (!nodes.length) return;
+  var now = new Date();
+  var today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  Array.prototype.forEach.call(nodes, function (el) {
+    if (el.querySelector(".days-left")) return;
+    var p = (el.getAttribute("data-due") || "").split("-");
+    if (p.length !== 3) return;
+    var due = Date.UTC(+p[0], +p[1] - 1, +p[2]);
+    var days = Math.round((due - today) / 86400000);
+    var label;
+    if (days > 1) label = days + " days left";
+    else if (days === 1) label = "1 day left";
+    else if (days === 0) label = "Due today";
+    else label = "Listed deadline has passed; check the official page";
+    var span = document.createElement("span");
+    span.className = "days-left" + (days <= 14 ? " soon" : "");
+    span.textContent = label;
+    el.appendChild(document.createTextNode(" "));
+    el.appendChild(span);
+  });
+})();
+
+/* Recently viewed scholarships, stored only in this browser. */
+(function () {
+  var KEY = "scholarshipLuachRecentlyViewed";
+  var catalogEl = document.getElementById("recent-catalog");
+  if (!catalogEl) return;
+  var catalog;
+  try { catalog = JSON.parse(catalogEl.textContent); } catch (e) { return; }
+  var byId = {};
+  catalog.forEach(function (item) { byId[item.id] = item; });
+  function read() {
+    try {
+      var parsed = JSON.parse(window.localStorage.getItem(KEY) || "[]");
+      return Array.isArray(parsed) ? parsed.filter(function (id) { return typeof id === "string" && byId[id]; }) : [];
+    } catch (e) { return []; }
+  }
+  function write(ids) {
+    try { window.localStorage.setItem(KEY, JSON.stringify(ids.slice(0, 8))); } catch (e) {}
+  }
+  var m = window.location.pathname.match(/\/jewish-scholarships\/scholarships\/([^\/]+)\/?$/);
+  var current = m ? m[1] : null;
+  var list = read();
+  var section = document.getElementById("recently-viewed");
+  if (section) {
+    var show = list.filter(function (id) { return id !== current; }).slice(0, 5);
+    if (show.length) {
+      var ul = section.querySelector("ul");
+      ul.innerHTML = "";
+      show.forEach(function (id) {
+        var li = document.createElement("li");
+        var a = document.createElement("a");
+        a.href = byId[id].href;
+        a.textContent = byId[id].name;
+        li.appendChild(a);
+        li.appendChild(document.createTextNode(" \u00b7 " + byId[id].status));
+        ul.appendChild(li);
+      });
+      section.hidden = false;
+    }
+  }
+  if (current && byId[current]) {
+    write([current].concat(list.filter(function (id) { return id !== current; })));
+  }
+})();
