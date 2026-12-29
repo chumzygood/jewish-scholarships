@@ -203,3 +203,19 @@ input[type="checkbox"] {
 .quick-answer { background: #f6f4ef; border-left: 4px solid #3d5a45; padding: 8px 12px; }
 .recently-viewed { margin: 18px 0; }
 .recently-viewed h2 { font-size: 1.1rem; margin-bottom: 6px; }
+
+/* Noon improvements Dec 29, 2026 */
+.pager { flex-wrap: wrap; gap: 8px 10px; align-items: center; }
+.pager [aria-current="page"] { font-weight: 700; }
+.last-search { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 12px 0; padding: 10px 14px; background: var(--card); border: 1px solid var(--line); }
+.last-search[hidden] { display: none; }
+.last-search p { margin: 0; overflow-wrap: anywhere; }
+.last-search button { width: auto; margin: 0; padding: 6px 10px; background: white; color: var(--navy); border: 1px solid var(--navy); font-size: 0.9rem; }
+.browse-directory { margin: 28px 0; }
+.browse-directory h3 { font-size: 1rem; margin: 16px 0 8px; }
+.browse-directory ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px 16px; }
+.application-tracker { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 12px; }
+.application-tracker label { margin-top: 10px; }
+.application-tracker select { max-width: 320px; }
+.application-tracker textarea { resize: vertical; }
+.application-tracker p { margin: 6px 0 0; min-height: 1em; }
