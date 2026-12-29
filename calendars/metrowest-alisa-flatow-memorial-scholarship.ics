@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metrowest-alisa-flatow-memorial-scholarship@jewish-scholarships
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Alisa Flatow Memorial Scholarship Fund deadline
+DESCRIPTION:February 22\, 2027 Confirm the deadline on the official page: h
+ ttps://jcfgmw.org/alisafund/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/metrowest
+ -alisa-flatow-memorial-scholarship/
+END:VEVENT
+END:VCALENDAR

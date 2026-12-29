@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:stpaul-jewish-camp-scholarships@jewish-scholarships
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:St. Paul Jewish Federation Jewish Camp Scholarships deadline
+DESCRIPTION:February 19\, 2027 Confirm the deadline on the official page: h
+ ttps://jewishstpaul.org/grants-scholarships/scholarships/camp-scholarships
+ /
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/stpaul-je
+ wish-camp-scholarships/
+END:VEVENT
+END:VCALENDAR

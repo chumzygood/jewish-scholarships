@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metrowest-rocker-family-camp-scholarship@jewish-scholarships
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Rocker Family Scholarship Program deadline
+DESCRIPTION:January 18\, 2027 Confirm the deadline on the official page: ht
+ tps://www.onehappycampernj.org/financial-incentives/greater-metrowest-scho
+ larship/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/metrowest
+ -rocker-family-camp-scholarship/
+END:VEVENT
+END:VCALENDAR

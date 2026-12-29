@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sandiego-peter-chortek-leadership-award@jewish-scholarships
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Peter Chortek Leadership Award deadline
+DESCRIPTION:January 10\, 2027 at 11:59 pm PST Confirm the deadline on the o
+ fficial page: https://jcfsandiego.org/individuals-families/scholarship-opp
+ ortunities/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/sandiego-
+ peter-chortek-leadership-award/
+END:VEVENT
+END:VCALENDAR
