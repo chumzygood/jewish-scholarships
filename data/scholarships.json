@@ -1305,10 +1305,10 @@
       "id": "hias-chicago-scholarships",
       "name": "HIAS Immigration and Citizenship scholarships",
       "provider": "HIAS Immigration and Citizenship at JCFS Chicago",
-      "eligibility": "Eight scholarships for Jewish students whose families are from the former Soviet Union and were supported by HIAS, and two scholarships for refugees of any background whose families were supported by HIAS. Additional criteria on the page distinguish Chicago-specific assistance and the Benton Bernstein scholarships.",
-      "deadline": "Closed for the current cycle. Past deadline: February 15, 2026. The official page does not state a next-cycle deadline or opening date.",
-      "deadline_date": "2026-02-15",
-      "deadline_kind": "closed",
+      "eligibility": "Eight scholarships for Jewish students whose families are from the former Soviet Union and were supported by HIAS, and two scholarships for refugees of any background whose families were supported by HIAS. The Benton Bernstein scholarships are for a student of any faith or background enrolling or continuing in a helping profession. All applicants must have come to the United States with HIAS assistance, be a U.S.-born child or grandchild of someone who immigrated with HIAS assistance, or have applied (or had family apply) for permanent residency, citizenship, or DACA with HIAS assistance.",
+      "deadline": "Applications for the 2027/2028 school year will be accepted through February 28, 2027.",
+      "deadline_date": "2027-02-28",
+      "deadline_kind": "dated",
       "application_url": "https://www.jcfs.org/hias/find-help/scholarships",
       "source_url": "https://www.jcfs.org/hias/find-help/scholarships",
       "levels": [
@@ -1322,7 +1322,7 @@
       "locations": [
         "Chicago"
       ],
-      "notes": "The page says applications for the 2026/2027 school year will be accepted through February 15, 2026. A later cycle is not stated.",
+      "notes": "The official page now lists applications for the 2027/2028 school year, accepted through February 28, 2027.",
       "last_checked": "2026-12-30",
       "added": "2026-12-24",
       "amount": "not stated",

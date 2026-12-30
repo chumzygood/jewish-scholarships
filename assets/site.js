@@ -628,3 +628,302 @@
     }).observe(root, { childList: true });
   }
 })();
+
+
+/* Noon improvements Dec 30, 2026: search within category and recently added pages. */
+(function () {
+  var form = document.getElementById("category-filters");
+  if (!form) return;
+  var cards = Array.prototype.slice.call(document.querySelectorAll("[data-scholarship]"));
+  var q = document.getElementById("category-q");
+  var availability = document.getElementById("category-availability");
+  var extra = document.getElementById("category-extra");
+  var status = document.getElementById("category-filter-status");
+  function norm(v) {
+    return (v || "").toLowerCase().replace(/[‘’]/g, "'").replace(/[‐‑‒–—]/g, "-");
+  }
+  function isClosed(card) {
+    if (card.getAttribute("data-window") === "closed") return true;
+    var due = card.querySelector("[data-due]");
+    if (!due) return false;
+    var p = due.getAttribute("data-due").split("-");
+    var now = new Date();
+    return Date.UTC(+p[0], +p[1] - 1, +p[2]) < Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  }
+  function apply() {
+    var terms = norm(q.value).trim().split(/\s+/).filter(Boolean);
+    var filtering = Boolean(terms.length || availability.value || extra.value);
+    var shown = 0;
+    cards.forEach(function (card) {
+      var text = norm(card.getAttribute("data-text"));
+      var closed = isClosed(card);
+      var ok = terms.every(function (t) { return text.indexOf(t) !== -1; });
+      if (availability.value === "hide-closed" && closed) ok = false;
+      if (availability.value === "closed" && !closed) ok = false;
+      if (extra.value && (card.getAttribute(extra.getAttribute("data-attribute")) || "").split("|").indexOf(extra.value) === -1) ok = false;
+      card.hidden = !ok;
+      if (ok) shown++;
+    });
+    var heading = null;
+    Array.prototype.forEach.call(document.querySelector("main").children, function (el) {
+      if (el.hasAttribute("data-added-heading")) { heading = el; heading.hidden = true; }
+      else if (el.hasAttribute("data-scholarship") && heading && !el.hidden) heading.hidden = false;
+    });
+    status.textContent = !filtering ? "" :
+      shown === 0 ? "No scholarships on this page match. Clear the filters or try another search." :
+      shown === 1 ? "1 scholarship on this page matches." :
+      shown + " scholarships on this page match.";
+  }
+  form.hidden = false;
+  form.addEventListener("input", apply);
+  form.addEventListener("change", apply);
+  form.addEventListener("submit", function (e) { e.preventDefault(); apply(); });
+  form.addEventListener("reset", function () { setTimeout(apply, 0); });
+})();
+
+/* Compare saved scholarships side by side. */
+(function () {
+  var box = document.getElementById("shortlist-compare");
+  var root = document.getElementById("shortlist");
+  var catalogNode = document.getElementById("scholarship-catalog");
+  if (!box || !root || !catalogNode) return;
+  var byHref = {};
+  JSON.parse(catalogNode.textContent).forEach(function (c) { byHref[c.href] = c; });
+  var choices = document.getElementById("compare-choices");
+  var output = document.getElementById("compare-output");
+  var feedback = document.getElementById("compare-feedback");
+  var labels = JSON.parse(document.getElementById("compare-labels").textContent);
+  var details = null, loading = null, selected = [], initialized = false;
+  function saved() {
+    return Array.prototype.map.call(root.querySelectorAll("article.card h2 a"), function (a) {
+      return byHref[a.getAttribute("href")];
+    }).filter(Boolean);
+  }
+  function el(tag, text) {
+    var e = document.createElement(tag);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function link(text, href) {
+    var a = el("a", text); a.href = href; return a;
+  }
+  function render() {
+    var items = saved();
+    box.hidden = items.length === 0;
+    selected = selected.filter(function (id) { return items.some(function (x) { return x.id === id; }); });
+    if (!initialized && items.length) {
+      selected = items.slice(0, 3).map(function (x) { return x.id; });
+      initialized = true;
+    }
+    choices.textContent = "";
+    output.textContent = "";
+    if (items.length < 2) {
+      feedback.textContent = "Save at least two scholarships to compare them side by side.";
+      return;
+    }
+    items.forEach(function (item) {
+      var lab = el("label"), cb = el("input");
+      cb.type = "checkbox"; cb.value = item.id;
+      cb.checked = selected.indexOf(item.id) !== -1;
+      cb.disabled = !cb.checked && selected.length >= 3;
+      cb.addEventListener("change", function () {
+        if (cb.checked && selected.length < 3) selected.push(item.id);
+        if (!cb.checked) selected = selected.filter(function (id) { return id !== item.id; });
+        render();
+        var again = Array.prototype.filter.call(choices.querySelectorAll("input"), function (x) { return x.value === item.id; })[0];
+        if (again) again.focus();
+      });
+      lab.appendChild(cb);
+      lab.appendChild(document.createTextNode(item.name));
+      choices.appendChild(lab);
+    });
+    if (selected.length < 2) {
+      feedback.textContent = "Select two or three saved scholarships to compare.";
+      return;
+    }
+    if (!details) { feedback.textContent = ""; return; }
+    feedback.textContent = "";
+    var chosen = items.filter(function (x) { return selected.indexOf(x.id) !== -1 && details[x.id]; });
+    var wrap = el("div");
+    wrap.className = "compare-grid";
+    chosen.forEach(function (item) {
+      var d = details[item.id];
+      var col = el("article"); col.className = "compare-column";
+      var h = el("h3"); h.appendChild(link(d.name, item.href)); col.appendChild(h);
+      var dl = el("dl");
+      [
+        ["Status", item.status],
+        ["Deadline", d.deadline],
+        ["Award", d.amount],
+        ["Who is eligible", d.eligibility],
+        ["Level", d.levels.map(function (x) { return labels.level[x] || x; }).join(", ")],
+        ["Location", d.locations.join(", ")],
+        ["Provider", d.provider]
+      ].forEach(function (row) {
+        dl.appendChild(el("dt", row[0]));
+        dl.appendChild(el("dd", row[1]));
+      });
+      col.appendChild(dl);
+      if (/^https?:\/\//.test(d.application_url || "")) {
+        var p = el("p"); p.appendChild(link("Official application page", d.application_url)); col.appendChild(p);
+      }
+      wrap.appendChild(col);
+    });
+    output.appendChild(wrap);
+  }
+  function load() {
+    if (!box.open || details || loading) { render(); return; }
+    loading = fetch("/jewish-scholarships/data/scholarships.json").then(function (r) {
+      if (!r.ok) throw new Error("unavailable");
+      return r.json();
+    }).then(function (data) {
+      details = {};
+      data.scholarships.forEach(function (s) { details[s.id] = s; });
+      loading = null;
+      render();
+    }).catch(function () {
+      loading = null;
+      feedback.textContent = "Could not load the comparison. Close and reopen this section to try again.";
+    });
+    render();
+  }
+  box.addEventListener("toggle", function () { if (box.open) load(); });
+  if (window.MutationObserver) new MutationObserver(function () {
+    if (box.open) load(); else render();
+  }).observe(root, { childList: true });
+  render();
+})();
+
+
+/* Local backup and restoration of the shortlist and application tracker. */
+(function () {
+  var box = document.getElementById("shortlist-backup");
+  var root = document.getElementById("shortlist");
+  var catalogNode = document.getElementById("scholarship-catalog");
+  if (!box || !root || !catalogNode) return;
+  var LIST = "scholarship-luach-shortlist", TRACK = "scholarshipLuachApplicationTracker";
+  var MSG = "scholarshipLuachRestoreMessage";
+  var STATES = ["saved", "preparing", "submitted", "finished"];
+  var known = Object.create(null);
+  JSON.parse(catalogNode.textContent).forEach(function (c) { known[c.id] = true; });
+  var download = document.getElementById("backup-download");
+  var button = document.getElementById("backup-restore");
+  var input = document.getElementById("backup-file");
+  var feedback = document.getElementById("backup-feedback");
+  function own(o, k) { return Object.prototype.hasOwnProperty.call(o, k); }
+  function object(v) { return v !== null && typeof v === "object" && !Array.isArray(v); }
+  function put(o, k, v) { Object.defineProperty(o, k, { value: v, enumerable: true, writable: true, configurable: true }); }
+  function current() {
+    var l = window.localStorage.getItem(LIST), t = window.localStorage.getItem(TRACK);
+    var list = l ? JSON.parse(l) : [], track = t ? JSON.parse(t) : {};
+    if (!Array.isArray(list) || !object(track)) throw new Error("storage");
+    return { list: list.filter(function (id) { return typeof id === "string"; }), track: track };
+  }
+  function sync() {
+    try { download.disabled = !current().list.some(function (id) { return known[id]; }); }
+    catch (e) { download.disabled = true; }
+  }
+  try {
+    var message = window.sessionStorage.getItem(MSG);
+    if (message) {
+      feedback.textContent = message; box.open = true;
+      window.sessionStorage.removeItem(MSG);
+    }
+  } catch (e) {}
+
+  download.addEventListener("click", function () {
+    try {
+      var data = current();
+      var entries = data.list.filter(function (id) { return known[id]; }).map(function (id) {
+        var t = own(data.track, id) && object(data.track[id]) ? data.track[id] : {};
+        return { id: id, progress: STATES.indexOf(t.progress) !== -1 ? t.progress : "saved", note: typeof t.note === "string" ? t.note : "" };
+      });
+      if (!entries.length) return;
+      var backup = { format: "scholarship-luach-backup", version: 1, created: new Date().toISOString(), entries: entries };
+      var url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: "application/json" }));
+      var a = document.createElement("a");
+      a.href = url; a.download = "scholarship-luach-backup.json";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      feedback.textContent = "Backup downloaded. Keep this file private because it includes your application notes.";
+    } catch (e) {
+      feedback.textContent = "Could not create a backup. Check whether browser storage is available.";
+    }
+  });
+
+  button.addEventListener("click", function () {
+    var file = input.files && input.files[0];
+    if (!file) { feedback.textContent = "Choose a Scholarship Luach backup file first."; return; }
+    if (file.size > 1024 * 1024) { feedback.textContent = "This file is too large to be a Scholarship Luach backup."; return; }
+    button.disabled = true;
+    file.text().then(function (text) {
+      var backup;
+      try {
+        backup = JSON.parse(text);
+        if (!object(backup) || backup.format !== "scholarship-luach-backup" || backup.version !== 1 ||
+            !Array.isArray(backup.entries) || backup.entries.length > 500) throw new Error("format");
+        backup.entries.forEach(function (e) {
+          if (!object(e) || typeof e.id !== "string" ||
+              (e.progress !== undefined && STATES.indexOf(e.progress) === -1) ||
+              (e.note !== undefined && (typeof e.note !== "string" || e.note.length > 2000))) throw new Error("entry");
+        });
+      } catch (e) {
+        feedback.textContent = "This is not a valid Scholarship Luach backup. Nothing was changed.";
+        return;
+      }
+      try {
+        var data = current();
+        var oldList = window.localStorage.getItem(LIST), oldTrack = window.localStorage.getItem(TRACK);
+        var added = 0, restored = 0, kept = 0, skipped = 0;
+        var seen = Object.create(null);
+        backup.entries.forEach(function (e) {
+          if (!known[e.id]) { skipped++; return; }
+          if (seen[e.id]) return;
+          seen[e.id] = true;
+          var incoming = { progress: e.progress || "saved", note: e.note || "" };
+          if (data.list.indexOf(e.id) === -1) {
+            data.list.push(e.id);
+            put(data.track, e.id, incoming);
+            added++;
+            return;
+          }
+          var existing = own(data.track, e.id) && object(data.track[e.id]) ? data.track[e.id] : null;
+          var empty = !existing || ((!existing.progress || existing.progress === "saved") && !existing.note);
+          if (empty) {
+            if (incoming.progress !== "saved" || incoming.note) {
+              put(data.track, e.id, incoming);
+              restored++;
+            }
+          } else if ((existing.progress || "saved") !== incoming.progress || (existing.note || "") !== incoming.note) {
+            kept++;
+          }
+        });
+        try {
+          window.localStorage.setItem(TRACK, JSON.stringify(data.track));
+          window.localStorage.setItem(LIST, JSON.stringify(data.list));
+        } catch (err) {
+          try {
+            if (oldTrack === null) window.localStorage.removeItem(TRACK); else window.localStorage.setItem(TRACK, oldTrack);
+            if (oldList === null) window.localStorage.removeItem(LIST); else window.localStorage.setItem(LIST, oldList);
+          } catch (e2) {}
+          throw err;
+        }
+        var msg = "Restored from backup: " + added + " added; " + restored + " existing scholarship" + (restored === 1 ? "" : "s") + " received saved progress or notes.";
+        if (kept) msg += " Kept this browser's different progress or notes for " + kept + " scholarship" + (kept === 1 ? "" : "s") + ".";
+        if (skipped) msg += " Skipped " + skipped + " scholarship" + (skipped === 1 ? "" : "s") + " no longer in this directory.";
+        try { window.sessionStorage.setItem(MSG, msg); } catch (e) {}
+        window.location.reload();
+      } catch (e) {
+        feedback.textContent = "Could not restore the backup. Check whether browser storage is available.";
+      }
+    }).catch(function () {
+      feedback.textContent = "Could not read this file. Nothing was changed.";
+    }).then(function () {
+      button.disabled = false;
+      sync();
+    });
+  });
+  box.hidden = false;
+  sync();
+  if (window.MutationObserver) new MutationObserver(sync).observe(root, { childList: true });
+})();

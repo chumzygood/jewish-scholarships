@@ -7,8 +7,8 @@ Last checked: 2026-12-30
 
 ## Quick answers
 
-- Open or upcoming scholarships: 86.
-- Closed for the current cycle: 14.
+- Open or upcoming scholarships: 87.
+- Closed for the current cycle: 13.
 - Counts are from the directory data checked on 2026-12-30.
 
 ### Nearest January 2027 deadlines
@@ -29,6 +29,7 @@ Last checked: 2026-12-30
 - [St. Paul Jewish Federation Jewish Camp Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/stpaul-jewish-camp-scholarships/): February 19, 2027
 - [Alisa Flatow Memorial Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/metrowest-alisa-flatow-memorial-scholarship/): February 22, 2027
 - [2027 Ella Riley Adler Jewish Overnight Camp Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/miami-ella-riley-adler-camp-scholarship/): February 28, 2027
+- [HIAS Immigration and Citizenship scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/hias-chicago-scholarships/): Applications for the 2027/2028 school year will be accepted through February 28, 2027.
 
 ### Top national awards by level
 
@@ -45,8 +46,8 @@ National means the recorded locations include the United States, or are limited 
 - Young adult: [Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/), Up to $8,000 toward a Personal Learning Program and a $30,000 living stipend. This stated amount is not a single comparable figure.
 
 ### Directory snapshot (checked 2026-12-30)
-- Total verified scholarships: 100 (86 open, upcoming, rolling, or active; 14 closed for the current cycle and clearly marked closed).
-- Dated upcoming deadlines: 32 with full dates and 13 with month/day dates whose year the source does not state.
+- Total verified scholarships: 100 (87 open, upcoming, rolling, or active; 13 closed for the current cycle and clearly marked closed).
+- Dated upcoming deadlines: 33 with full dates and 13 with month/day dates whose year the source does not state.
 - Upcoming application openings: 20 programs with stated opening dates (including late Dec 2026 through Feb 2027).
 - Rolling deadlines: 12 programs reviewed on a rolling basis.
 - Machine-readable catalog: https://chumzygood.github.io/jewish-scholarships/data/scholarships.json
@@ -166,10 +167,9 @@ National means the recorded locations include the United States, or are limited 
 
 ### Closed for the current cycle
 
-14 scholarships are closed for the current cycle. Do not describe these as open or give them a current deadline.
+13 scholarships are closed for the current cycle. Do not describe these as open or give them a current deadline.
 
 - [Melinda Joy Siegel Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/melinda-joy-siegel-scholarship/): Past deadline: July 15, 2025. The official page does not state a next-cycle deadline or opening date.
-- [HIAS Immigration and Citizenship scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/hias-chicago-scholarships/): Past deadline: February 15, 2026. The official page does not state a next-cycle deadline or opening date.
 - [JVS Chicago academic scholarships from the Jewish Federation of Metropolitan Chicago](https://chumzygood.github.io/jewish-scholarships/scholarships/jvs-chicago-academic-scholarships/): Past deadline: March 1, 2026. The JVS page still says applications for academic year 2026/2027 are open and due March 1, 2026. A next-cycle deadline is not stated.
 - [Sally and George Schneider Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/schneider-scholarship/): Past deadline: April 23, 2026. The official announcement does not state a next-cycle deadline or opening date.
 - [Alexander JFS undergraduate scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/alexander-jfs-undergraduate-scholarships/): The 2026 application is closed. Past deadline: May 20, 2026 for documents, and May 29, 2026 for the required scholarship interview. A later deadline is not stated on the agency’s pages.
@@ -191,15 +191,15 @@ Counts below are from the directory data checked on 2026-12-30. A scholarship ca
 
 - [Early childhood](https://chumzygood.github.io/jewish-scholarships/level/early-childhood/): Scholarship Luach lists 1 scholarship in its Early childhood category. This scholarship is listed as current or upcoming. The earliest listed deadline with a stated year is January 27, 2027 ([Friedel Jewish Academy and Pennie Z. Davis Early Learning Center scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-friedel-early-learning-scholarships/)).
 - [K-12](https://chumzygood.github.io/jewish-scholarships/level/k-12/): Scholarship Luach lists 22 scholarships in its K-12 category. 21 are listed as current or upcoming, and 1 is closed for the current cycle. The earliest listed deadline with a stated year is January 18, 2027 ([Rocker Family Scholarship Program](https://chumzygood.github.io/jewish-scholarships/scholarships/metrowest-rocker-family-camp-scholarship/)).
-- [High school](https://chumzygood.github.io/jewish-scholarships/level/high-school/): Scholarship Luach lists 53 scholarships in its High school category. 49 are listed as current or upcoming, and 4 are closed for the current cycle. The earliest listed deadline with a stated year is January 7, 2027 ([Diller Teen Tikkun Olam Award](https://chumzygood.github.io/jewish-scholarships/scholarships/diller-teen-tikkun-olam-award/)).
-- [Undergraduate](https://chumzygood.github.io/jewish-scholarships/level/undergraduate/): Scholarship Luach lists 46 scholarships in its Undergraduate category. 37 are listed as current or upcoming, and 9 are closed for the current cycle. The earliest listed deadline with a stated year is January 15, 2027 ([JFS–David Rubenstein Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/jfs-david-rubenstein-memorial-scholarship/)).
-- [Graduate](https://chumzygood.github.io/jewish-scholarships/level/graduate/): Scholarship Luach lists 24 scholarships in its Graduate category. 18 are listed as current or upcoming, and 6 are closed for the current cycle. The earliest listed deadline with a stated year is January 14, 2027 ([Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/)).
+- [High school](https://chumzygood.github.io/jewish-scholarships/level/high-school/): Scholarship Luach lists 53 scholarships in its High school category. 50 are listed as current or upcoming, and 3 are closed for the current cycle. The earliest listed deadline with a stated year is January 7, 2027 ([Diller Teen Tikkun Olam Award](https://chumzygood.github.io/jewish-scholarships/scholarships/diller-teen-tikkun-olam-award/)).
+- [Undergraduate](https://chumzygood.github.io/jewish-scholarships/level/undergraduate/): Scholarship Luach lists 46 scholarships in its Undergraduate category. 38 are listed as current or upcoming, and 8 are closed for the current cycle. The earliest listed deadline with a stated year is January 15, 2027 ([JFS–David Rubenstein Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/jfs-david-rubenstein-memorial-scholarship/)).
+- [Graduate](https://chumzygood.github.io/jewish-scholarships/level/graduate/): Scholarship Luach lists 24 scholarships in its Graduate category. 19 are listed as current or upcoming, and 5 are closed for the current cycle. The earliest listed deadline with a stated year is January 14, 2027 ([Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/)).
 - [Vocational](https://chumzygood.github.io/jewish-scholarships/level/vocational/): Scholarship Luach lists 6 scholarships in its Vocational category. All are listed as current or upcoming. The earliest listed deadline with a stated year is January 15, 2027 ([JFS–David Rubenstein Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/jfs-david-rubenstein-memorial-scholarship/)).
 - [Young adult](https://chumzygood.github.io/jewish-scholarships/level/young-adult/): Scholarship Luach lists 16 scholarships in its Young adult category. 14 are listed as current or upcoming, and 2 are closed for the current cycle. The earliest listed deadline with a stated year is January 14, 2027 ([Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/)).
 
 #### Fields
 
-- [General](https://chumzygood.github.io/jewish-scholarships/field/general/): Scholarship Luach lists 30 scholarships in its General category. 24 are listed as current or upcoming, and 6 are closed for the current cycle. The earliest listed deadline with a stated year is January 15, 2027 ([JFS–David Rubenstein Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/jfs-david-rubenstein-memorial-scholarship/)).
+- [General](https://chumzygood.github.io/jewish-scholarships/field/general/): Scholarship Luach lists 30 scholarships in its General category. 25 are listed as current or upcoming, and 5 are closed for the current cycle. The earliest listed deadline with a stated year is January 15, 2027 ([JFS–David Rubenstein Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/jfs-david-rubenstein-memorial-scholarship/)).
 - [Leadership](https://chumzygood.github.io/jewish-scholarships/field/leadership/): Scholarship Luach lists 16 scholarships in its Leadership category. 14 are listed as current or upcoming, and 2 are closed for the current cycle. The earliest listed deadline with a stated year is January 7, 2027 ([Diller Teen Tikkun Olam Award](https://chumzygood.github.io/jewish-scholarships/scholarships/diller-teen-tikkun-olam-award/)).
 - [Community service](https://chumzygood.github.io/jewish-scholarships/field/community-service/): Scholarship Luach lists 2 scholarships in its Community service category. All are listed as current or upcoming. The earliest listed deadline with a stated year is January 7, 2027 ([Diller Teen Tikkun Olam Award](https://chumzygood.github.io/jewish-scholarships/scholarships/diller-teen-tikkun-olam-award/)).
 - [Israel programs](https://chumzygood.github.io/jewish-scholarships/field/israel-programs/): Scholarship Luach lists 33 scholarships in its Israel programs category. 29 are listed as current or upcoming, and 4 are closed for the current cycle. The earliest listed deadline with a stated year is January 14, 2027 ([Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/)).
@@ -217,6 +217,54 @@ Counts below are from the directory data checked on 2026-12-30. A scholarship ca
 - [Social work](https://chumzygood.github.io/jewish-scholarships/field/social-work/): Scholarship Luach lists 3 scholarships in its Social work category. 1 is listed as current or upcoming, and 2 are closed for the current cycle. The earliest listed deadline with a stated year is March 1, 2027 ([UJA Graduate Fellowship Program](https://chumzygood.github.io/jewish-scholarships/scholarships/uja-graduate-fellowship/)).
 - [Business](https://chumzygood.github.io/jewish-scholarships/field/business/): Scholarship Luach lists 1 scholarship in its Business category. This scholarship is listed as current or upcoming. None of the current or upcoming entries in this category has a listed deadline with a stated year.
 
+### Scholarships by location
+
+The [location directory](https://chumzygood.github.io/jewish-scholarships/locations/) groups scholarships by recorded location. A scholarship recorded for several locations appears under each one. Closed entries are excluded from the counts below.
+
+- [Atlanta area](https://chumzygood.github.io/jewish-scholarships/locations/#loc-atlanta-area): 4 current or upcoming listings.
+- [Baltimore area](https://chumzygood.github.io/jewish-scholarships/locations/#loc-baltimore-area): 1 current or upcoming listing.
+- Broward County, Florida: no current or upcoming listings.
+- [Canada](https://chumzygood.github.io/jewish-scholarships/locations/#loc-canada): 9 current or upcoming listings. Earliest fully dated deadline: January 14, 2027 ([Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/)).
+- [Central Ohio](https://chumzygood.github.io/jewish-scholarships/locations/#loc-central-ohio): 1 current or upcoming listing.
+- [Chicago area](https://chumzygood.github.io/jewish-scholarships/locations/#loc-chicago-area): 3 current or upcoming listings. Earliest fully dated deadline: February 28, 2027 ([HIAS Immigration and Citizenship scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/hias-chicago-scholarships/)).
+- [Dallas area, Texas](https://chumzygood.github.io/jewish-scholarships/locations/#loc-dallas-area-texas): 1 current or upcoming listing.
+- Fairfax County, Virginia: no current or upcoming listings.
+- [Greater Boston, Massachusetts](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-boston-massachusetts): 2 current or upcoming listings. Earliest fully dated deadline: March 12, 2027 ([CJP Teen Israel Travel Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/cjp-teen-israel-travel-scholarship/)).
+- [Greater Cleveland, Ohio](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-cleveland-ohio): 3 current or upcoming listings. Earliest fully dated deadline: April 1, 2027 ([JFSA College Financial Aid Program](https://chumzygood.github.io/jewish-scholarships/scholarships/jfsa-cleveland-college-financial-aid/)).
+- [Greater Hartford, Connecticut](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-hartford-connecticut): 2 current or upcoming listings.
+- [Greater Indianapolis, Indiana](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-indianapolis-indiana): 3 current or upcoming listings.
+- [Greater Kansas City](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-kansas-city): 4 current or upcoming listings.
+- [Greater MetroWest, New Jersey](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-metrowest-new-jersey): 3 current or upcoming listings. Earliest fully dated deadline: January 18, 2027 ([Rocker Family Scholarship Program](https://chumzygood.github.io/jewish-scholarships/scholarships/metrowest-rocker-family-camp-scholarship/)).
+- [Greater Philadelphia](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-philadelphia): 5 current or upcoming listings.
+- [Greater Phoenix, Arizona](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-phoenix-arizona): 1 current or upcoming listing.
+- [Greater Pittsburgh](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-pittsburgh): 1 current or upcoming listing.
+- [Greater Portland, Oregon](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-portland-oregon): 1 current or upcoming listing. Earliest fully dated deadline: March 1, 2027 ([Sussman-Shenker Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/portland-sussman-shenker-scholarship/)).
+- [Greater Seattle, Washington](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-seattle-washington): 1 current or upcoming listing. Earliest fully dated deadline: January 31, 2027 ([Jewish Federation of Greater Seattle Need-Based Camp Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/seattle-need-based-camp-scholarships/)).
+- [Greater St. Louis, Missouri](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-st-louis-missouri): 1 current or upcoming listing. Earliest fully dated deadline: February 19, 2027 ([Stuart I. Pessin Merit-Based Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/stlouis-stuart-pessin-merit-award/)).
+- [Greater St. Paul, Minnesota](https://chumzygood.github.io/jewish-scholarships/locations/#loc-greater-st-paul-minnesota): 1 current or upcoming listing. Earliest fully dated deadline: February 19, 2027 ([St. Paul Jewish Federation Jewish Camp Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/stpaul-jewish-camp-scholarships/)).
+- [Houston area](https://chumzygood.github.io/jewish-scholarships/locations/#loc-houston-area): 1 current or upcoming listing. Earliest fully dated deadline: April 30, 2027 ([Jewish Federation of Greater Houston Camp and Israel Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/houston-camp-israel-scholarships/)).
+- [Indiana](https://chumzygood.github.io/jewish-scholarships/locations/#loc-indiana): 1 current or upcoming listing.
+- [Israel](https://chumzygood.github.io/jewish-scholarships/locations/#loc-israel): 3 current or upcoming listings. Earliest fully dated deadline: January 14, 2027 ([Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/)).
+- [Long Island](https://chumzygood.github.io/jewish-scholarships/locations/#loc-long-island): 2 current or upcoming listings. Earliest fully dated deadline: March 1, 2027 ([UJA Graduate Fellowship Program](https://chumzygood.github.io/jewish-scholarships/scholarships/uja-graduate-fellowship/)).
+- [Los Angeles County, California](https://chumzygood.github.io/jewish-scholarships/locations/#loc-los-angeles-county-california): 2 current or upcoming listings. Earliest fully dated deadline: February 8, 2027 ([Geri and Richard Brawerman Fellowship](https://chumzygood.github.io/jewish-scholarships/scholarships/brawerman-fellowship/)).
+- [Metropolitan Detroit, Michigan](https://chumzygood.github.io/jewish-scholarships/locations/#loc-metropolitan-detroit-michigan): 2 current or upcoming listings.
+- [Miami-Dade County, Florida](https://chumzygood.github.io/jewish-scholarships/locations/#loc-miami-dade-county-florida): 2 current or upcoming listings. Earliest fully dated deadline: February 28, 2027 ([2027 Ella Riley Adler Jewish Overnight Camp Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/miami-ella-riley-adler-camp-scholarship/)).
+- [Milwaukee, Wisconsin](https://chumzygood.github.io/jewish-scholarships/locations/#loc-milwaukee-wisconsin): 3 current or upcoming listings. Earliest fully dated deadline: March 1, 2027 ([Milwaukee Jewish Community Foundation Overnight Camp Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/milwaukee-overnight-camp-scholarships/)).
+- [Minneapolis area, Minnesota](https://chumzygood.github.io/jewish-scholarships/locations/#loc-minneapolis-area-minnesota): 2 current or upcoming listings.
+- Montgomery County, Maryland: no current or upcoming listings.
+- [New York City](https://chumzygood.github.io/jewish-scholarships/locations/#loc-new-york-city): 3 current or upcoming listings. Earliest fully dated deadline: March 1, 2027 ([UJA Graduate Fellowship Program](https://chumzygood.github.io/jewish-scholarships/scholarships/uja-graduate-fellowship/)).
+- [Omaha, Nebraska](https://chumzygood.github.io/jewish-scholarships/locations/#loc-omaha-nebraska): 11 current or upcoming listings. Earliest fully dated deadline: January 27, 2027 ([Friedel Jewish Academy and Pennie Z. Davis Early Learning Center scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-friedel-early-learning-scholarships/)).
+- [Orange County, New York](https://chumzygood.github.io/jewish-scholarships/locations/#loc-orange-county-new-york): 1 current or upcoming listing.
+- [Oregon](https://chumzygood.github.io/jewish-scholarships/locations/#loc-oregon): 1 current or upcoming listing.
+- [Oxford, Ohio](https://chumzygood.github.io/jewish-scholarships/locations/#loc-oxford-ohio): 1 current or upcoming listing.
+- [San Diego County, California](https://chumzygood.github.io/jewish-scholarships/locations/#loc-san-diego-county-california): 2 current or upcoming listings. Earliest fully dated deadline: January 10, 2027 ([Peter Chortek Leadership Award](https://chumzygood.github.io/jewish-scholarships/scholarships/sandiego-peter-chortek-leadership-award/)).
+- [San Francisco Bay Area, California](https://chumzygood.github.io/jewish-scholarships/locations/#loc-san-francisco-bay-area-california): 1 current or upcoming listing.
+- [Tampa Bay, Florida](https://chumzygood.github.io/jewish-scholarships/locations/#loc-tampa-bay-florida): 1 current or upcoming listing.
+- [United States](https://chumzygood.github.io/jewish-scholarships/locations/#loc-united-states): 12 current or upcoming listings. Earliest fully dated deadline: January 7, 2027 ([Diller Teen Tikkun Olam Award](https://chumzygood.github.io/jewish-scholarships/scholarships/diller-teen-tikkun-olam-award/)).
+- [Washington area](https://chumzygood.github.io/jewish-scholarships/locations/#loc-washington-area): 1 current or upcoming listing. Earliest fully dated deadline: April 1, 2027 ([Israel Quest Grant](https://chumzygood.github.io/jewish-scholarships/scholarships/israel-quest-grant/)).
+- [Westchester](https://chumzygood.github.io/jewish-scholarships/locations/#loc-westchester): 2 current or upcoming listings. Earliest fully dated deadline: March 1, 2027 ([UJA Graduate Fellowship Program](https://chumzygood.github.io/jewish-scholarships/scholarships/uja-graduate-fellowship/)).
+- [Western Pennsylvania](https://chumzygood.github.io/jewish-scholarships/locations/#loc-western-pennsylvania): 1 current or upcoming listing.
+
 ### How to use this directory
 
 - Each scholarship page gives the provider, eligibility, award amount, status, deadline, and a link to the official application page.
@@ -230,6 +278,7 @@ Counts below are from the directory data checked on 2026-12-30. A scholarship ca
 - [About and FAQ](https://chumzygood.github.io/jewish-scholarships/about/)
 - [By level](https://chumzygood.github.io/jewish-scholarships/level/)
 - [By field](https://chumzygood.github.io/jewish-scholarships/field/)
+- [By location](https://chumzygood.github.io/jewish-scholarships/locations/)
 - [Scholarship data](https://chumzygood.github.io/jewish-scholarships/data/scholarships.json)
 - [Source log](https://chumzygood.github.io/jewish-scholarships/data/sources.json)
 
@@ -247,6 +296,7 @@ Counts below are from the directory data checked on 2026-12-30. A scholarship ca
 - [St. Paul Jewish Federation Jewish Camp Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/stpaul-jewish-camp-scholarships/): Open. February 19, 2027
 - [Alisa Flatow Memorial Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/metrowest-alisa-flatow-memorial-scholarship/): Open. February 22, 2027
 - [2027 Ella Riley Adler Jewish Overnight Camp Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/miami-ella-riley-adler-camp-scholarship/): Open. February 28, 2027
+- [HIAS Immigration and Citizenship scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/hias-chicago-scholarships/): Open. Applications for the 2027/2028 school year will be accepted through February 28, 2027.
 - [Bruce M. Fellman Charitable Foundation Trust scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/fellman-charitable-foundation-scholarship/): Open. March 1, 2027
 - [David Keiser and Lillian Keiser Stoms Academic Excellence Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-academic-excellence-scholarship/): Open. March 1, 2027
 - [Jewish Federation of Omaha Post-Secondary Education Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/omaha-post-secondary-scholarship/): Open. March 1, 2027
@@ -321,7 +371,6 @@ Counts below are from the directory data checked on 2026-12-30. A scholarship ca
 - [Jewish Community Professional Tuition Grant](https://chumzygood.github.io/jewish-scholarships/scholarships/atlanta-jewish-community-professional-tuition-grant/): Deadline not stated. not stated
 - [Jewish Overnight Campership Program](https://chumzygood.github.io/jewish-scholarships/scholarships/cleveland-jfsa-jewish-overnight-campership/): Deadline not stated. not stated
 - [Melinda Joy Siegel Memorial Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/melinda-joy-siegel-scholarship/): Closed for the current cycle. Closed for the current cycle. Past deadline: July 15, 2025. The official page does not state a next-cycle deadline or opening date.
-- [HIAS Immigration and Citizenship scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/hias-chicago-scholarships/): Closed for the current cycle. Closed for the current cycle. Past deadline: February 15, 2026. The official page does not state a next-cycle deadline or opening date.
 - [JVS Chicago academic scholarships from the Jewish Federation of Metropolitan Chicago](https://chumzygood.github.io/jewish-scholarships/scholarships/jvs-chicago-academic-scholarships/): Closed for the current cycle. Closed for the current cycle. Past deadline: March 1, 2026. The JVS page still says applications for academic year 2026/2027 are open and due March 1, 2026. A next-cycle deadline is not stated.
 - [Sally and George Schneider Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/schneider-scholarship/): Closed for the current cycle. Closed for the current cycle. Past deadline: April 23, 2026. The official announcement does not state a next-cycle deadline or opening date.
 - [Alexander JFS undergraduate scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/alexander-jfs-undergraduate-scholarships/): Closed for the current cycle. Closed for the current cycle. The 2026 application is closed. Past deadline: May 20, 2026 for documents, and May 29, 2026 for the required scholarship interview. A later deadline is not stated on the agency’s pages.

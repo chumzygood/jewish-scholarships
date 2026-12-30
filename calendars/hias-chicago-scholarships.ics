@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hias-chicago-scholarships@jewish-scholarships
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:HIAS Immigration and Citizenship scholarships deadline
+DESCRIPTION:Applications for the 2027/2028 school year will be accepted thr
+ ough February 28\, 2027. Confirm the deadline on the official page: https:
+ //www.jcfs.org/hias/find-help/scholarships
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/hias-chic
+ ago-scholarships/
+END:VEVENT
+END:VCALENDAR

@@ -219,3 +219,27 @@ input[type="checkbox"] {
 .application-tracker select { max-width: 320px; }
 .application-tracker textarea { resize: vertical; }
 .application-tracker p { margin: 6px 0 0; min-height: 1em; }
+
+/* Noon improvements Dec 30, 2026 */
+.filters[hidden] { display: none; }
+#category-filters button[type="reset"] { background: #fff; color: var(--navy); border: 1px solid var(--navy); }
+.shortlist-extra { background: var(--card); border: 1px solid var(--line); padding: 12px 16px; margin: 18px 0; }
+.shortlist-extra[hidden] { display: none; }
+.shortlist-extra summary { cursor: pointer; font-weight: 700; font-family: "Segoe UI", sans-serif; }
+#compare-choices { display: grid; gap: 8px; margin: 12px 0; }
+#compare-choices label { display: flex; align-items: flex-start; color: var(--ink); overflow-wrap: anywhere; }
+#compare-choices input { flex: 0 0 auto; margin-top: 3px; }
+.compare-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.compare-column { border-top: 3px solid var(--gold); padding: 8px 4px; min-width: 0; overflow-wrap: anywhere; }
+.compare-column h3 { margin-top: 0; font-size: 1.05rem; }
+.compare-column dl { display: block; }
+.compare-column dt { font-size: 0.85rem; margin-top: 10px; }
+.compare-column dd { margin: 0; }
+.scholarship-questions { margin-top: 24px; }
+.scholarship-questions h3 { font-size: 1.05rem; margin-bottom: 4px; }
+.scholarship-questions p { margin-top: 0; }
+.location-index { display: block; }
+.location-index ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 6px 16px; }
+.location-section { scroll-margin-top: 12px; }
+.location-section li { margin-bottom: 6px; overflow-wrap: anywhere; }
+dd, .card { overflow-wrap: anywhere; }
