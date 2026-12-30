@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cleveland-mandel-myers-fellowship@jewish-scholarships
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Mandel Myers Fellowship deadline
+DESCRIPTION:April 1\, 2027 Confirm the deadline on the official page: https
+ ://www.jfsa-cleveland.org/wp-content/uploads/2026/12/Mandel-Myers-Fellowsh
+ ip-Information-2027.pdf
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/cleveland
+ -mandel-myers-fellowship/
+END:VEVENT
+END:VCALENDAR

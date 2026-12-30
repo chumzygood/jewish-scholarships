@@ -3,13 +3,13 @@
 > A directory of scholarships open to Jewish students, sorted by upcoming application deadline. Every entry links to the provider’s official application page.
 
 Canonical site: https://chumzygood.github.io/jewish-scholarships/
-Last checked: 2026-12-29
+Last checked: 2026-12-30
 
 ## Quick answers
 
-- Open or upcoming scholarships: 84.
+- Open or upcoming scholarships: 85.
 - Closed for the current cycle: 14.
-- Counts are from the directory data checked on 2026-12-29.
+- Counts are from the directory data checked on 2026-12-30.
 
 ### Nearest January 2027 deadlines
 
@@ -44,9 +44,9 @@ National means the recorded locations include the United States, or are limited 
 - Vocational: no open or upcoming national award with a stated amount.
 - Young adult: [Dorot Fellowship in Israel](https://chumzygood.github.io/jewish-scholarships/scholarships/dorot-fellowship-in-israel/), Up to $8,000 toward a Personal Learning Program and a $30,000 living stipend. This stated amount is not a single comparable figure.
 
-### Directory snapshot (checked 2026-12-29)
-- Total verified scholarships: 98 (84 open, upcoming, rolling, or active; 14 closed for the current cycle and clearly marked closed).
-- Dated upcoming deadlines: 30 with full dates and 13 with month/day dates whose year the source does not state.
+### Directory snapshot (checked 2026-12-30)
+- Total verified scholarships: 99 (85 open, upcoming, rolling, or active; 14 closed for the current cycle and clearly marked closed).
+- Dated upcoming deadlines: 31 with full dates and 13 with month/day dates whose year the source does not state.
 - Upcoming application openings: 20 programs with stated opening dates (including late Dec 2026 through Feb 2027).
 - Rolling deadlines: 12 programs reviewed on a rolling basis.
 - Machine-readable catalog: https://chumzygood.github.io/jewish-scholarships/data/scholarships.json
@@ -70,6 +70,7 @@ National means the recorded locations include the United States, or are limited 
 - [Oregon Jewish Community Foundation Higher Education Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/ojcf-higher-education-scholarships/) (Oregon Jewish Community Foundation): Applications are open February 1 - March 31; the source does not state the year. Official source: https://www.ojcf.org/scholarships
 - [Louise Eatroff Memorial College Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/tampa-louise-eatroff-college-scholarship/) (Tampa JCCs and Federation): Upcoming opening: February 1, 2027. Applications for the 2027–2028 school year start February 1, 2027. The foundation’s information document says the application process closes March 20. Official source: https://www.jewishtampa.com/eatroffscholarship
 
+
 ### Rolling & year-round programs
 - [Atlanta Israel Gap Year Fellowship](https://chumzygood.github.io/jewish-scholarships/scholarships/atlanta-israel-gap-year-fellowship/) (Jewish Federation of Greater Atlanta, in partnership with Masa Israel Journey): $10,000. Official source: https://jewishatlanta.org/initiative/gap-year-fellowship/
 - [BBYO summer experience need-based scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/bbyo-summer-scholarships/) (BBYO): Amount varies. Official source: https://bbyo.org/summer/resources/scholarship/
@@ -83,6 +84,11 @@ National means the recorded locations include the United States, or are limited 
 - [Minneapolis Jewish Federation Israel Center Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/minneapolis-israel-center-scholarship/) (Minneapolis Jewish Federation): Amount not stated. Apply at least 2 months before the program begins. Official source: https://jewishminneapolis.org/our-initiatives/mjf-grants-scholarships/israel-center-scholarship/
 - [Rabbi Gershon Hadas Guardian Society Long-Term Israel Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/kc-guardian-society-long-term-israel/) (Jewish Federation of Kansas City): Amount not stated. Apply at least 8 weeks before the program's payment deadline. Official source: https://jewishkansascity.org/camp-scholarships
 - [Camp Scholarship Grants](https://chumzygood.github.io/jewish-scholarships/scholarships/hartford-federation-camp-scholarship-grants/) (Jewish Federation of Greater Hartford): Up to $500. Official source: https://www.jewishhartford.org/campgrants
+
+
+### Added 2026-12-30
+
+- [Mandel Myers Fellowship](https://chumzygood.github.io/jewish-scholarships/scholarships/cleveland-mandel-myers-fellowship/) (Jewish Federation of Cleveland, in partnership with Jewish Family Service Association of Cleveland): Open. April 1, 2027. Official source: https://www.jfsa-cleveland.org/wp-content/uploads/2026/12/Mandel-Myers-Fellowship-Information-2027.pdf
 
 ### Added 2026-12-29
 
@@ -155,6 +161,7 @@ National means the recorded locations include the United States, or are limited 
 - [Jewish Federation of Greater Atlanta One Happy Camper Grants](https://chumzygood.github.io/jewish-scholarships/scholarships/atlanta-one-happy-camper/): deadline not stated.
 - [Jewish Community Professional Tuition Grant](https://chumzygood.github.io/jewish-scholarships/scholarships/atlanta-jewish-community-professional-tuition-grant/): deadline not stated.
 - [Jewish Overnight Campership Program](https://chumzygood.github.io/jewish-scholarships/scholarships/cleveland-jfsa-jewish-overnight-campership/): deadline not stated.
+
 
 ### Closed for the current cycle
 
@@ -255,6 +262,7 @@ Counts below are from the directory data checked on 2026-12-29. A scholarship ca
 - [Karen Sokolof Javitch Music Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/karen-sokolof-javitch-music-scholarship/): Open. April 1, 2027
 - [Phil and Ruth Sokolof Honor Roll Scholarship for graduating high school students](https://chumzygood.github.io/jewish-scholarships/scholarships/sokolof-honor-roll-high-school/): Open. April 1, 2027
 - [Sokolof merit scholarship for health-care study](https://chumzygood.github.io/jewish-scholarships/scholarships/sokolof-health-care-scholarship/): Open. April 1, 2027
+- [Mandel Myers Fellowship](https://chumzygood.github.io/jewish-scholarships/scholarships/cleveland-mandel-myers-fellowship/): Open. April 1, 2027
 - [Jewish Federation of Greater Houston Camp and Israel Scholarships](https://chumzygood.github.io/jewish-scholarships/scholarships/houston-camp-israel-scholarships/): Open. April 30, 2027. Applications for long-term Israel programs of 8 weeks to 1 year should be submitted by March 1. The year is not written next to March 1.
 - [Aronson Fussman Excellence Scholarship](https://chumzygood.github.io/jewish-scholarships/scholarships/aronson-fussman-excellence-scholarship/): Upcoming. Upcoming opening: January 2027 for the 2027–2028 academic year. The 2027–2028 deadline is not stated. The 2026–2027 cycle is closed. Past deadline: this scholarship page and Hillel’s deadline lists do not agree on the prior closing date: some Hillel pages say March 16, 2026 at 9:00 a.m. EST, and others say March 20, 2026 at 9:00 a.m. ET.
 - [Bernard Warshaw Scholarship Fund](https://chumzygood.github.io/jewish-scholarships/scholarships/bernard-warshaw-scholarship/): Upcoming. Upcoming opening: January 2027 for the 2027–2028 academic year. The 2027–2028 deadline is not stated. The 2026–2027 cycle is closed. Past deadline: this scholarship page and Hillel’s deadline lists do not agree on the prior closing date: some Hillel pages say March 16, 2026 at 9:00 a.m. EST, and others say March 20, 2026 at 9:00 a.m. ET.
