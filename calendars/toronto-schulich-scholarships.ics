@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:toronto-schulich-scholarships@jewish-scholarships
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Schulich Scholarships deadline
+DESCRIPTION:March 31\, 2027 Confirm the deadline on the official page: http
+ s://www.jewishtoronto.com/schulich-scholarships
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/toronto-s
+ chulich-scholarships/
+END:VEVENT
+END:VCALENDAR

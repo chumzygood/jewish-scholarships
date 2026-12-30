@@ -2604,6 +2604,33 @@
       "source_note": "",
       "last_checked": "2026-12-30",
       "added": "2026-12-30"
+    },
+    {
+      "id": "toronto-schulich-scholarships",
+      "name": "Schulich Scholarships",
+      "provider": "The Schulich Foundation and UJA Federation of Greater Toronto",
+      "eligibility": "Jewish students graduating from high school or cégep in Canada in academic 2026/2027 who are Canadian citizens. Applicants should demonstrate an entrepreneurial mindset and intend to pursue a career in technology, engineering, applied scientific research, or entrepreneurship and business enterprise.",
+      "amount": "Up to $120,000 in multi-year financial support",
+      "deadline": "March 31, 2027",
+      "deadline_date": "2027-03-31",
+      "deadline_kind": "dated",
+      "application_url": "https://uja.smartsimple.biz/s_Login.jsp",
+      "source_url": "https://www.jewishtoronto.com/schulich-scholarships",
+      "levels": [
+        "high-school",
+        "undergraduate"
+      ],
+      "fields": [
+        "leadership",
+        "general"
+      ],
+      "locations": [
+        "Canada"
+      ],
+      "notes": "The official page says applications for the Fall 2027 cohort opened December 15, 2026. The page lists 10 Jewish students annually and 20 partner universities. Applicants demonstrating financial need are strongly considered, but financial need is not a requirement.",
+      "source_note": "",
+      "last_checked": "2026-12-30",
+      "added": "2026-12-30"
     }
   ]
 }
