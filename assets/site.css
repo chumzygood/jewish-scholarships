@@ -243,3 +243,19 @@ input[type="checkbox"] {
 .location-section { scroll-margin-top: 12px; }
 .location-section li { margin-bottom: 6px; overflow-wrap: anywhere; }
 dd, .card { overflow-wrap: anywhere; }
+
+/* Noon improvements Dec 31, 2026 */
+.saved-reminder { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--sage); padding: 14px 16px; margin: 18px 0; }
+.saved-reminder[hidden], .personal-application[hidden], .undo-removal[hidden] { display: none; }
+.saved-reminder h2, .personal-application h2 { font-size: 1.1rem; margin: 0 0 8px; }
+.saved-reminder ul { padding-left: 1.2rem; }
+.saved-reminder li { margin-bottom: 12px; overflow-wrap: anywhere; }
+.personal-note { white-space: pre-wrap; overflow-wrap: anywhere; }
+.personal-note-label { font-weight: 700; margin-bottom: 4px; }
+.undo-removal { margin: 16px 0; padding: 12px 16px; background: #efe6d6; border: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.undo-removal p { margin: 0; overflow-wrap: anywhere; }
+.undo-removal button { width: auto; margin: 0; min-height: 40px; }
+.directory-faq { margin: 28px 0; }
+@media print {
+  .personal-application, .saved-reminder, .undo-removal { display: none !important; }
+}

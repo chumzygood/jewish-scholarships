@@ -426,6 +426,10 @@
   })();
   syncButtons();
   renderShortlist();
+  document.addEventListener("scholarship-luach:refresh-shortlist", function () {
+    syncButtons();
+    renderShortlist();
+  });
 })();
 
 /* Days left: computed in the visitor's browser from the dated deadline, so it stays accurate after the last build. */
@@ -926,4 +930,271 @@
   box.hidden = false;
   sync();
   if (window.MutationObserver) new MutationObserver(sync).observe(root, { childList: true });
+})();
+
+
+/* Noon improvements Dec 31, 2026: returning visitors' saved applications and undo removal. */
+(function () {
+  var LIST = "scholarship-luach-shortlist";
+  var TRACK = "scholarshipLuachApplicationTracker";
+  var LABELS = {
+    saved: "Not started",
+    preparing: "Preparing application",
+    submitted: "Application submitted",
+    finished: "No longer pursuing"
+  };
+  function strict(key, fallback) {
+    var raw = window.localStorage.getItem(key);
+    return raw === null || raw === "" ? fallback : JSON.parse(raw);
+  }
+  function list(strictMode) {
+    try {
+      var v = strict(LIST, []);
+      if (!Array.isArray(v)) throw new Error("Invalid shortlist");
+      return v;
+    } catch (e) { if (strictMode) throw e; return []; }
+  }
+  function tracker(strictMode) {
+    try {
+      var v = strict(TRACK, {});
+      if (!v || typeof v !== "object" || Array.isArray(v)) throw new Error("Invalid tracker");
+      return v;
+    } catch (e) { if (strictMode) throw e; return {}; }
+  }
+  function own(o, k) { return Object.prototype.hasOwnProperty.call(o, k); }
+  function entry(t, id) { return own(t, id) && t[id] && typeof t[id] === "object" ? t[id] : {}; }
+  function progress(e) { return own(LABELS, e.progress) ? e.progress : "saved"; }
+  function el(tag, text, cls) {
+    var n = document.createElement(tag);
+    if (text !== undefined && text !== null) n.textContent = text;
+    if (cls) n.className = cls;
+    return n;
+  }
+  function link(text, href) { var a = el("a", text); a.href = href; return a; }
+
+  /* Homepage reminder for returning visitors. Fetch public data only when something is saved. */
+  var recent = document.getElementById("recently-viewed");
+  var isHome = Boolean(document.getElementById("filters"));
+  if (isHome && recent) {
+    var panel = el("section", null, "saved-reminder");
+    panel.id = "saved-reminder";
+    panel.hidden = true;
+    panel.setAttribute("aria-labelledby", "saved-reminder-heading");
+    recent.parentNode.insertBefore(panel, recent);
+    var promise = null;
+
+    function renderHome(data) {
+      var saved = list(), t = tracker(), byId = Object.create(null);
+      data.scholarships.forEach(function (s) { byId[s.id] = s; });
+      var seen = Object.create(null);
+      var items = saved.filter(function (id) {
+        if (!byId[id] || seen[id]) return false;
+        seen[id] = true; return true;
+      }).map(function (id) { return byId[id]; });
+      panel.textContent = "";
+      panel.hidden = !items.length;
+      if (!items.length) return;
+      var h = el("h2", "Your saved applications");
+      h.id = "saved-reminder-heading";
+      panel.appendChild(h);
+      var pending = items.filter(function (s) {
+        var p = progress(entry(t, s.id));
+        return p !== "submitted" && p !== "finished";
+      });
+      var now = new Date();
+      var today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+      function rank(s) {
+        if (s.deadline_kind === "closed") return 3;
+        if (s.deadline_kind === "dated" && s.deadline_date) return s.deadline_date >= today ? 0 : 2;
+        return 1;
+      }
+      pending = pending.map(function (s, i) { return { s: s, i: i }; }).sort(function (a, b) {
+        var x = rank(a.s), y = rank(b.s);
+        if (x !== y) return x - y;
+        if (x === 0 && a.s.deadline_date !== b.s.deadline_date) return a.s.deadline_date < b.s.deadline_date ? -1 : 1;
+        return a.i - b.i;
+      }).map(function (x) { return x.s; });
+      if (pending.length) {
+        panel.appendChild(el("p", pending.length === 1
+          ? "1 saved scholarship is not marked as submitted or no longer pursuing."
+          : pending.length + " saved scholarships are not marked as submitted or no longer pursuing.", "meta"));
+        var ul = el("ul");
+        pending.slice(0, 3).forEach(function (s) {
+          var li = el("li");
+          li.appendChild(link(s.name, "/jewish-scholarships/scholarships/" + encodeURIComponent(s.id) + "/"));
+          var detail = s.deadline_kind === "closed" ? "Closed for the current cycle"
+            : s.deadline_kind === "dated" ? "Deadline: " + s.deadline
+            : s.deadline_kind === "rolling" ? (s.deadline === "rolling" ? "Rolling applications" : s.deadline)
+            : s.deadline_kind === "not-stated" ? "Deadline not stated"
+            : s.deadline_kind === "dated-year-partial" ? "Deadline: " + s.deadline + (String(s.deadline).indexOf("year") === -1 ? " (year not stated)" : "")
+            : s.deadline;
+          if (s.deadline_kind === "dated" && s.deadline_date && s.deadline_date < today) detail += ". Listed deadline has passed; check the official page";
+          li.appendChild(el("div", detail, "meta"));
+          li.appendChild(el("div", "My progress: " + LABELS[progress(entry(t, s.id))], "meta"));
+          ul.appendChild(li);
+        });
+        panel.appendChild(ul);
+      } else {
+        panel.appendChild(el("p", "All your saved scholarships are marked as submitted or no longer pursuing.", "meta"));
+      }
+      panel.appendChild(link("Open your shortlist", "/jewish-scholarships/shortlist/"));
+    }
+    function updateHome() {
+      if (!list().length) { panel.hidden = true; panel.textContent = ""; return; }
+      if (!window.fetch) return;
+      if (!promise) {
+        promise = fetch("/jewish-scholarships/data/scholarships.json").then(function (r) {
+          if (!r.ok) throw new Error("unavailable");
+          return r.json();
+        }).catch(function () { promise = null; return null; });
+      }
+      promise.then(function (data) {
+        if (data && Array.isArray(data.scholarships)) renderHome(data);
+      }).catch(function () { panel.hidden = true; });
+    }
+    updateHome();
+    document.addEventListener("click", function (e) {
+      if (e.target.closest && e.target.closest("[data-save]")) updateHome();
+    });
+    window.addEventListener("storage", updateHome);
+    window.addEventListener("pageshow", function (e) { if (e.persisted) updateHome(); });
+  }
+
+  /* Show the visitor's own saved progress and notes on the scholarship page. */
+  var match = window.location.pathname.match(/\/jewish-scholarships\/scholarships\/([^\/]+)\/?$/);
+  if (match && document.querySelector("main article h1")) {
+    var currentId;
+    try { currentId = decodeURIComponent(match[1]); } catch (e) { currentId = match[1]; }
+    var personal = el("section", null, "personal-application note");
+    personal.id = "personal-application";
+    personal.hidden = true;
+    personal.setAttribute("aria-label", "Your saved application");
+    var article = document.querySelector("main article");
+    var questions = article.querySelector(".scholarship-questions");
+    if (questions) questions.parentNode.insertBefore(personal, questions);
+    else article.parentNode.insertBefore(personal, article.nextSibling);
+    var renderPersonal = function () {
+      personal.textContent = "";
+      if (list().indexOf(currentId) === -1) { personal.hidden = true; return; }
+      var e = entry(tracker(), currentId);
+      personal.appendChild(el("h2", "Your saved application"));
+      personal.appendChild(el("p", "My progress: " + LABELS[progress(e)]));
+      if (typeof e.note === "string" && e.note.length) {
+        personal.appendChild(el("p", "My private notes", "personal-note-label"));
+        personal.appendChild(el("p", e.note, "personal-note"));
+      }
+      var p = el("p");
+      p.appendChild(link("Edit progress and notes in your shortlist", "/jewish-scholarships/shortlist/"));
+      personal.appendChild(p);
+      personal.hidden = false;
+    };
+    renderPersonal();
+    document.addEventListener("click", function (e) {
+      if (e.target.closest && e.target.closest("[data-save]")) renderPersonal();
+    });
+    window.addEventListener("storage", renderPersonal);
+    window.addEventListener("pageshow", function (e) { if (e.persisted) renderPersonal(); });
+  }
+
+  /* Undo the most recent shortlist removals during this page visit. */
+  var shortlist = document.getElementById("shortlist");
+  if (shortlist) {
+    var removed = [], pendingRemoval = null;
+    var area = el("div", null, "undo-removal");
+    area.id = "undo-removal";
+    area.hidden = true;
+    var message = el("p");
+    message.setAttribute("role", "status");
+    message.setAttribute("aria-live", "polite");
+    var undo = el("button", "Undo removal");
+    undo.type = "button";
+    area.appendChild(message);
+    area.appendChild(undo);
+    shortlist.parentNode.insertBefore(area, shortlist);
+    var catalog = [];
+    try { catalog = JSON.parse(document.getElementById("scholarship-catalog").textContent); } catch (e) {}
+    function nameOf(id) {
+      for (var i = 0; i < catalog.length; i++) if (catalog[i].id === id) return catalog[i].name;
+      return "This scholarship";
+    }
+    function showRemoved() {
+      area.hidden = !removed.length;
+      if (!removed.length) { message.textContent = ""; return; }
+      var last = removed[removed.length - 1];
+      message.textContent = "Removed " + nameOf(last.id) + " from your shortlist. ";
+      if (last.hasEntry) message.textContent += "You can undo this while you stay on this page to restore its progress and notes.";
+      else message.textContent += "You can undo this while you stay on this page.";
+    }
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest("[data-save]");
+      pendingRemoval = null;
+      if (!b || !shortlist.contains(b)) return;
+      var id = b.getAttribute("data-save");
+      try {
+        var saved = list(true), t = tracker(true), index = saved.indexOf(id);
+        if (index !== -1) pendingRemoval = { id: id, index: index, hasEntry: own(t, id), entry: own(t, id) ? t[id] : null };
+      } catch (err) {}
+    }, true);
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest("[data-save]");
+      if (!b || !pendingRemoval) return;
+      var snapshot = pendingRemoval;
+      pendingRemoval = null;
+      if (b.getAttribute("data-save") === snapshot.id && list().indexOf(snapshot.id) === -1) {
+        removed.push(snapshot);
+        showRemoved();
+        undo.focus();
+      }
+    });
+    undo.addEventListener("click", function () {
+      if (!removed.length) return;
+      var last = removed[removed.length - 1];
+      var oldList = null, oldTrack = null, started = false;
+      try {
+        var saved = list(true), t = tracker(true);
+        oldList = window.localStorage.getItem(LIST);
+        oldTrack = window.localStorage.getItem(TRACK);
+        if (last.hasEntry) {
+          var restored = last.entry;
+          if (own(t, last.id)) {
+            var current = entry(t, last.id), old = last.entry && typeof last.entry === "object" ? last.entry : {};
+            var currentEmpty = progress(current) === "saved" && !current.note;
+            if (!currentEmpty && JSON.stringify(t[last.id]) !== JSON.stringify(last.entry)) {
+              if (progress(old) === "saved" && !old.note) restored = t[last.id];
+              else {
+                var notes = [current.note || "", old.note || ""].filter(function (n, i, a) { return n && a.indexOf(n) === i; }).join("\n\n");
+                if (notes.length > 2000) {
+                  message.textContent = "Could not restore the previous notes because the combined notes would be too long. Your current notes were kept. Shorten them and try Undo removal again.";
+                  return;
+                }
+                restored = { progress: progress(current) !== "saved" ? progress(current) : progress(old), note: notes };
+              }
+            }
+          }
+          Object.defineProperty(t, last.id, { value: restored, enumerable: true, writable: true, configurable: true });
+        }
+        if (saved.indexOf(last.id) === -1) saved.splice(Math.min(last.index, saved.length), 0, last.id);
+        started = true;
+        window.localStorage.setItem(TRACK, JSON.stringify(t));
+        window.localStorage.setItem(LIST, JSON.stringify(saved));
+      } catch (err) {
+        if (started) {
+          try {
+            if (oldTrack === null) window.localStorage.removeItem(TRACK); else window.localStorage.setItem(TRACK, oldTrack);
+            if (oldList === null) window.localStorage.removeItem(LIST); else window.localStorage.setItem(LIST, oldList);
+          } catch (rollback) {}
+        }
+        message.textContent = "Could not undo the removal. Check whether browser storage is available.";
+        return;
+      }
+      removed.pop();
+      document.dispatchEvent(new Event("scholarship-luach:refresh-shortlist"));
+      showRemoved();
+      if (!removed.length) message.textContent = "Restored " + nameOf(last.id) + " to your shortlist.";
+      var buttons = shortlist.querySelectorAll("[data-save]");
+      for (var i = 0; i < buttons.length; i++) {
+        if (buttons[i].getAttribute("data-save") === last.id) { buttons[i].focus({ preventScroll: true }); break; }
+      }
+    });
+  }
 })();

@@ -11,6 +11,13 @@ Last checked: 2026-12-31
 - Closed for the current cycle: 13.
 - Counts are from the directory data checked on 2026-12-31.
 
+### Common questions
+
+- **Are there scholarships open to Jewish students with rolling deadlines?** Yes. For example, BBYO reviews its summer scholarship applications on a rolling basis until funds run out, and Hartford Federation camp scholarship grants are awarded on a first come, first served basis. Check the provider’s official page to confirm that funding is still available. See https://chumzygood.github.io/jewish-scholarships/?window=rolling
+- **Which scholarships are listed for Canada?** The Dorot Fellowship in Israel and the Schulich Scholarships are among the programs Scholarship Luach lists for Canada. Each program has its own eligibility rules, so check the provider’s official page before applying. See https://chumzygood.github.io/jewish-scholarships/locations/#loc-canada
+- **How does Scholarship Luach show closed scholarships and dates without a year?** A closed scholarship carries the label “Closed for the current cycle.” If a provider’s source gives a month and day without a year, Scholarship Luach keeps that date as the source wrote it. Confirm every deadline on the official page. See https://chumzygood.github.io/jewish-scholarships/?window=closed
+- **Can I reuse Scholarship Luach’s directory data?** The directory’s structured data is published as a JSON file. Scholarship facts come from the official provider pages cited on each listing and remain the providers’ content. If you reuse the data, credit Scholarship Luach, link to the listing, and confirm details on the official page. See https://chumzygood.github.io/jewish-scholarships/about/#data-and-reuse
+
 ### Nearest January 2027 deadlines
 
 - [Diller Teen Tikkun Olam Award](https://chumzygood.github.io/jewish-scholarships/scholarships/diller-teen-tikkun-olam-award/): January 7, 2027
@@ -48,7 +55,7 @@ National means the recorded locations include the United States, or are limited 
 ### Directory snapshot (checked 2026-12-31)
 - Total verified scholarships: 101 (88 open, upcoming, rolling, or active; 13 closed for the current cycle and clearly marked closed).
 - Dated upcoming deadlines: 33 with full dates and 13 with month/day dates whose year the source does not state.
-- Upcoming application openings: 20 programs with stated opening dates (including late Dec 2026 through Feb 2027).
+- Upcoming application openings: 20 programs with stated opening dates (opening timing depends on the program).
 - Rolling deadlines: 13 programs reviewed on a rolling basis.
 - Machine-readable catalog: https://chumzygood.github.io/jewish-scholarships/data/scholarships.json
 
