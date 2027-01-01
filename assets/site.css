@@ -259,3 +259,16 @@ dd, .card { overflow-wrap: anywhere; }
 @media print {
   .personal-application, .saved-reminder, .undo-removal { display: none !important; }
 }
+
+/* Noon improvements Jan 1, 2027 */
+.new-visits { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--gold); padding: 14px 16px; margin: 18px 0; overflow-wrap: anywhere; }
+.new-visits[hidden] { display: none; }
+.new-visits h2 { font-size: 1.1rem; margin: 0 0 8px; }
+.new-visits li { margin-bottom: 6px; }
+.new-visits button { width: auto; min-height: 40px; padding: 8px 14px; }
+.organize-note { grid-column: 1 / -1; margin: 0; }
+#shortlist-organize button[type="reset"] { align-self: end; background: #fff; color: var(--navy); border: 1px solid var(--navy); }
+.deadline-index ul { padding-left: 1.2rem; }
+.deadline-index li { margin-bottom: 12px; overflow-wrap: anywhere; }
+.deadline-index { scroll-margin-top: 12px; }
+@media print { .new-visits, #shortlist-organize, #shortlist-organize-status { display: none !important; } }

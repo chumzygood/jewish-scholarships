@@ -42,13 +42,70 @@
     if (days < 0) return "closed";
     return days <= 30 ? "30" : days <= 90 ? "90" : "later";
   }
+  /* Optional sorting and availability filters; the default view is unchanged. */
+  var originalOrder = cards.slice();
+  var originalPositions = new Map();
+  originalOrder.forEach(function (card, i) { originalPositions.set(card, i); });
+  var addedDates = null, addedLoading = false, addedFailed = false;
+  function sortValue() { return form.sort ? form.sort.value : ""; }
+  function availabilityValue() { return form.availability ? form.availability.value : ""; }
+  function cardName(card) {
+    var a = card.querySelector("h2 a");
+    return a ? a.textContent.trim() : "";
+  }
+  function excludeClosed(card) {
+    return availabilityValue() === "hide-closed" &&
+      (card.getAttribute("data-status") === "Closed for the current cycle" || currentWindow(card) === "closed");
+  }
+  function sortCards() {
+    var mode = sortValue();
+    if (mode === "newest" && !addedDates && !addedLoading && !addedFailed) {
+      addedLoading = true;
+      fetch("/jewish-scholarships/data/scholarships.json").then(function (r) {
+        if (!r.ok) throw new Error("data");
+        return r.json();
+      }).then(function (d) {
+        addedDates = Object.create(null);
+        d.scholarships.forEach(function (s) { addedDates[s.id] = s.added || ""; });
+        addedLoading = false;
+        apply();
+      }).catch(function () {
+        addedLoading = false;
+        addedFailed = true;
+        apply();
+      });
+    }
+    var ordered = originalOrder.slice();
+    ordered.sort(function (a, b) {
+      var diff = 0;
+      if (mode === "name") diff = cardName(a).localeCompare(cardName(b));
+      if (mode === "newest" && addedDates) {
+        var ad = addedDates[a.getAttribute("data-id")] || "";
+        var bd = addedDates[b.getAttribute("data-id")] || "";
+        diff = bd.localeCompare(ad);
+      }
+      return diff || originalPositions.get(a) - originalPositions.get(b);
+    });
+    var parent = originalOrder.length ? originalOrder[0].parentNode : null;
+    if (!parent) return;
+    var current = Array.prototype.filter.call(parent.children, function (c) { return c.hasAttribute("data-scholarship"); });
+    if (ordered.some(function (c, i) { return current[i] !== c; })) {
+      var anchor = document.getElementById("pager");
+      ordered.forEach(function (c) { parent.insertBefore(c, anchor); });
+    }
+  }
+  form.addEventListener("change", function (e) {
+    if (e.target === form.sort) addedFailed = false;
+  }, true);
+
   function apply() {
     var q = (form.q.value || "").toLowerCase();
     var windowValue = form.window.value;
     var level = form.level.value;
     var field = form.field.value;
     var location = canonicalLocation(form.location.value);
-    var filtering = Boolean(q || windowValue || level || field || location);
+    var filtering = Boolean(q || windowValue || level || field || location || sortValue() || availabilityValue());
+    sortCards();
     var shown = 0;
     cards.forEach(function (card, index) {
       var text = card.getAttribute("data-text");
@@ -58,7 +115,8 @@
         && (!windowValue || currentWindow(card) === windowValue)
         && (!level || card.getAttribute("data-levels").split("|").indexOf(level) !== -1)
         && (!field || card.getAttribute("data-fields").split("|").indexOf(field) !== -1)
-        && (!location || locationMatches(card.getAttribute("data-locations"), location));
+        && (!location || locationMatches(card.getAttribute("data-locations"), location))
+        && !excludeClosed(card);
       if (!filtering) ok = index < 25;
       card.hidden = !ok;
       if (ok) shown += 1;
@@ -69,7 +127,7 @@
   var originalApply = apply;
   apply = function () {
     originalApply();
-    var filtering = Boolean(form.q.value || form.window.value || form.level.value || form.field.value || form.location.value);
+    var filtering = Boolean(form.q.value || form.window.value || form.level.value || form.field.value || form.location.value || sortValue() || availabilityValue());
     if (pager) pager.hidden = filtering;
     if (window.history && window.history.replaceState && window.URLSearchParams) {
       var params = new URLSearchParams();
@@ -78,6 +136,8 @@
         var val = (form[name].value || "").trim();
         if (val) params.set(name, val);
       });
+      if (sortValue()) params.set("sort", sortValue());
+      if (availabilityValue()) params.set("availability", availabilityValue());
       var qs = params.toString();
       var nextUrl = window.location.pathname + (qs ? "?" + qs : "") + window.location.hash;
       if (nextUrl !== window.location.pathname + window.location.search + window.location.hash) {
@@ -88,6 +148,9 @@
       var shown = cards.filter(function (card) { return !card.hidden; }).length;
       if (shown === 0) status.textContent = "No scholarships match these filters. Clear a filter or try a shorter search.";
       else status.textContent = shown === 1 ? "1 scholarship matches these filters." : shown + " scholarships match these filters.";
+      if (sortValue() === "newest" && !addedDates) {
+        status.textContent += addedFailed ? " Recently added order could not load; showing the default order." : " Loading recently added order…";
+      }
     }
   };
   form.addEventListener("input", apply);
@@ -120,12 +183,20 @@
       }
       if (v) any = true;
     });
+    ["sort", "availability"].forEach(function (name) {
+      if (!params.has(name) || !form[name]) return;
+      var v = params.get(name) || "";
+      if (v && Array.prototype.some.call(form[name].options, function (o) { return o.value === v; })) {
+        form[name].value = v;
+        any = true;
+      }
+    });
     if (any) apply();
   })();
   /* Offer returning visitors their last search without changing the default view. */
   (function () {
     var KEY = "scholarshipLuachLastSearch";
-    var names = ["q", "window", "level", "field", "location"];
+    var names = ["q", "window", "level", "field", "location", "sort", "availability"];
     var box = document.getElementById("last-search");
     if (!box) return;
     var link = box.querySelector("[data-last-search-link]");
@@ -1197,4 +1268,262 @@
       }
     });
   }
+})();
+
+
+/* Noon improvements Jan 1, 2027: scholarships added since a returning visitor's previous visit. */
+(function () {
+  var KEY = "scholarshipLuachVisitCatalog";
+  var catalog = null;
+  function parse(id) {
+    var n = document.getElementById(id);
+    if (!n) return null;
+    try { var v = JSON.parse(n.textContent); return Array.isArray(v) ? v : null; } catch (e) { return null; }
+  }
+  catalog = parse("recent-catalog") || parse("scholarship-catalog");
+  var newPage = document.getElementById("new-visits");
+  if (!catalog && newPage) {
+    catalog = Array.prototype.map.call(document.querySelectorAll("[data-scholarship]"), function (c) {
+      var a = c.querySelector("h2 a, h3 a");
+      return { id: c.getAttribute("data-id"), name: a ? a.textContent : "", href: a ? a.getAttribute("href") : "", status: c.getAttribute("data-status") || "" };
+    });
+  }
+  if (!catalog || !catalog.length) return;
+  var byId = Object.create(null);
+  catalog.forEach(function (c) { byId[c.id] = c; });
+  function read() {
+    var raw = window.localStorage.getItem(KEY);
+    if (!raw) return null;
+    var v = JSON.parse(raw);
+    if (!v || !Array.isArray(v.known) || !Array.isArray(v.pending)) return null;
+    return {
+      known: v.known.filter(function (x) { return typeof x === "string"; }),
+      pending: v.pending.filter(function (x) { return typeof x === "string"; })
+    };
+  }
+  function write(v) { window.localStorage.setItem(KEY, JSON.stringify(v)); }
+  var state;
+  try {
+    state = read();
+    var ids = catalog.map(function (c) { return c.id; });
+    if (!state) {
+      state = { known: ids, pending: [] };
+      write(state);
+    } else {
+      var added = ids.filter(function (id) { return state.known.indexOf(id) === -1; });
+      added.forEach(function (id) {
+        state.known.push(id);
+        if (state.pending.indexOf(id) === -1) state.pending.push(id);
+      });
+      if (added.length) write(state);
+    }
+  } catch (e) { return; }
+
+  var panel = newPage;
+  if (!panel) return;
+  var heading = document.createElement("h2");
+  heading.id = "new-visits-heading";
+  panel.setAttribute("aria-labelledby", heading.id);
+  var intro = document.createElement("p");
+  var list = document.createElement("ul");
+  var more = document.createElement("p");
+  var all = document.createElement("a");
+  all.href = "/jewish-scholarships/new/";
+  all.textContent = "Browse all recently added scholarships";
+  more.appendChild(all);
+  var dismiss = document.createElement("button");
+  dismiss.type = "button";
+  dismiss.textContent = "Mark as seen";
+  var note = document.createElement("p");
+  note.className = "meta";
+  note.textContent = "These additions stay here until you mark them as seen. This record is stored only in this browser.";
+  [heading, intro, list, more, dismiss, note].forEach(function (n) { panel.appendChild(n); });
+
+  function render() {
+    try { state = read(); } catch (e) { panel.hidden = true; return; }
+    if (!state) { panel.hidden = true; return; }
+    var items = state.pending.filter(function (id) { return byId[id]; }).map(function (id) { return byId[id]; });
+    list.textContent = "";
+    if (!items.length) { panel.hidden = true; return; }
+    items.sort(function (a, b) {
+      return Number(a.status === "Closed for the current cycle") - Number(b.status === "Closed for the current cycle");
+    });
+    heading.textContent = "New since your previous visits";
+    intro.textContent = items.length === 1 ? "1 scholarship was added to the directory." : items.length + " scholarships were added to the directory.";
+    items.slice(0, 5).forEach(function (c) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = c.href;
+      a.textContent = c.name;
+      li.appendChild(a);
+      li.appendChild(document.createTextNode(" · " + c.status));
+      list.appendChild(li);
+    });
+    all.textContent = items.length > 5 ? "Browse the recently added page for the other scholarships" : "Browse all recently added scholarships";
+    panel.hidden = false;
+  }
+  dismiss.addEventListener("click", function () {
+    try {
+      var latest = read();
+      if (latest) { latest.pending = []; write(latest); }
+      panel.hidden = true;
+      var h = document.querySelector("main h1");
+      if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+    } catch (e) {
+      note.textContent = "Could not save this change in this browser.";
+    }
+  });
+  window.addEventListener("storage", function (e) { if (!e.key || e.key === KEY) render(); });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) render(); });
+  render();
+})();
+
+/* Noon improvements Jan 1, 2027: find, filter, and sort saved scholarships. */
+(function () {
+  var root = document.getElementById("shortlist");
+  var catalogNode = document.getElementById("scholarship-catalog");
+  var form = document.getElementById("shortlist-organize");
+  if (!root || !catalogNode || !form) return;
+  var byHref = Object.create(null);
+  JSON.parse(catalogNode.textContent).forEach(function (c) { byHref[c.href] = c; });
+  var q = document.getElementById("shortlist-q");
+  var progress = document.getElementById("shortlist-progress");
+  var sort = document.getElementById("shortlist-sort");
+  var status = document.getElementById("shortlist-organize-status");
+  var details = null, loading = null, failed = false, observer = null;
+
+  function read(key, fallback) {
+    try {
+      var v = JSON.parse(window.localStorage.getItem(key) || "null");
+      return v === null ? fallback : v;
+    } catch (e) { return fallback; }
+  }
+  function norm(v) {
+    return String(v || "").toLowerCase().replace(/[‘’]/g, "'").replace(/[‐‑‒–—]/g, "-");
+  }
+  function itemOf(card) {
+    var a = card.querySelector("h2 a");
+    return a ? byHref[a.getAttribute("href")] : null;
+  }
+  function load() {
+    if (details || loading) return;
+    failed = false;
+    loading = fetch("/jewish-scholarships/data/scholarships.json").then(function (r) {
+      if (!r.ok) throw new Error("data");
+      return r.json();
+    }).then(function (data) {
+      details = Object.create(null);
+      data.scholarships.forEach(function (s) { details[s.id] = s; });
+      loading = null;
+      update();
+    }).catch(function () {
+      loading = null;
+      failed = true;
+      update();
+    });
+  }
+  function apply() {
+    var cards = Array.prototype.slice.call(root.querySelectorAll(":scope > article.card"));
+    form.hidden = !cards.length;
+    if (!cards.length) { status.textContent = ""; return; }
+    var order = read("scholarship-luach-shortlist", []);
+    if (!Array.isArray(order)) order = [];
+    var track = read("scholarshipLuachApplicationTracker", {});
+    if (!track || typeof track !== "object" || Array.isArray(track)) track = {};
+    var terms = norm(q.value).trim().split(/\s+/).filter(Boolean);
+    var shown = 0;
+    var now = new Date();
+    var today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+
+    cards.forEach(function (card) {
+      var item = itemOf(card);
+      if (!item) return;
+      var entry = Object.prototype.hasOwnProperty.call(track, item.id) && track[item.id] ? track[item.id] : {};
+      var p = ["saved", "preparing", "submitted", "finished"].indexOf(entry.progress) !== -1 ? entry.progress : "saved";
+      var haystack = norm([item.name, item.provider, item.amount, item.deadline, typeof entry.note === "string" ? entry.note : ""].join(" "));
+      var ok = terms.every(function (t) { return haystack.indexOf(t) !== -1; });
+      if (progress.value === "active") ok = ok && p !== "submitted" && p !== "finished" && item.status !== "Closed for the current cycle";
+      else if (progress.value && p !== progress.value) ok = false;
+      card.hidden = !ok;
+      if (ok) shown++;
+    });
+
+    function rank(item) {
+      var d = details && details[item.id];
+      if (item.status === "Closed for the current cycle" || (d && d.deadline_kind === "closed")) return [4, ""];
+      if (d && d.deadline_kind === "dated" && d.deadline_date) {
+        return d.deadline_date < today ? [3, d.deadline_date] : [0, d.deadline_date];
+      }
+      if (d && d.deadline_kind === "opens") return [1, ""];
+      return [2, ""];
+    }
+    var sorted = cards.map(function (card, i) {
+      var item = itemOf(card);
+      var pos = item ? order.indexOf(item.id) : -1;
+      return { card: card, item: item || { name: "" }, pos: pos === -1 ? order.length + i : pos };
+    });
+    sorted.sort(function (a, b) {
+      var diff = 0;
+      if (sort.value === "name") diff = a.item.name.localeCompare(b.item.name);
+      if (sort.value === "deadline" && details && a.item.id && b.item.id) {
+        var x = rank(a.item), y = rank(b.item);
+        diff = x[0] - y[0] || x[1].localeCompare(y[1]);
+      }
+      return diff || a.pos - b.pos;
+    });
+    if (sorted.some(function (x, i) { return x.card !== cards[i]; })) {
+      sorted.forEach(function (x) { root.appendChild(x.card); });
+    }
+    if (sort.value === "deadline" && !details && !failed) load();
+    var msg = "";
+    if (terms.length || progress.value) {
+      msg = shown ? "Showing " + shown + " of " + cards.length + " saved scholarships." : "No saved scholarships match. Clear these filters to see your whole shortlist.";
+    }
+    if (sort.value === "deadline" && !details) {
+      msg += (msg ? " " : "") + (failed ? "Deadline sorting could not load. Choose another order and try again." : "Loading deadline order…");
+    }
+    status.textContent = msg;
+  }
+  function update() {
+    if (observer) observer.disconnect();
+    try { apply(); } finally {
+      if (observer) observer.observe(root, { childList: true });
+    }
+  }
+  if (window.MutationObserver) {
+    observer = new MutationObserver(update);
+    observer.observe(root, { childList: true });
+  }
+  form.addEventListener("input", update);
+  form.addEventListener("change", update);
+  form.addEventListener("submit", function (e) { e.preventDefault(); update(); });
+  form.addEventListener("reset", function () { setTimeout(update, 0); });
+  sort.addEventListener("change", function () { failed = false; update(); });
+
+  /* Let the tracker save a progress change before applying the progress filter.
+     Editing notes does not hide a card while the visitor is typing. */
+  root.addEventListener("change", function (e) {
+    if (!e.target.matches("[data-tracker-progress]")) return;
+    var card = e.target.closest("article.card");
+    setTimeout(function () {
+      if (!progress.value) return;
+      var item = itemOf(card);
+      var track = read("scholarshipLuachApplicationTracker", {});
+      var entry = item && track && Object.prototype.hasOwnProperty.call(track, item.id) ? track[item.id] : null;
+      var p = entry && entry.progress ? entry.progress : "saved";
+      var ok = progress.value === "active"
+        ? p !== "submitted" && p !== "finished" && item && item.status !== "Closed for the current cycle"
+        : p === progress.value;
+      /* Apply progress filtering without discarding the card because of a pending note edit. */
+      var terms = norm(q.value).trim().split(/\s+/).filter(Boolean);
+      var text = item ? norm([item.name, item.provider, item.amount, item.deadline, entry && typeof entry.note === "string" ? entry.note : ""].join(" ")) : "";
+      card.hidden = !(ok && terms.every(function (t) { return text.indexOf(t) !== -1; }));
+      var all = root.querySelectorAll(":scope > article.card");
+      var shown = Array.prototype.filter.call(all, function (c) { return !c.hidden; }).length;
+      status.textContent = shown ? "Showing " + shown + " of " + all.length + " saved scholarships." : "No saved scholarships match. Clear these filters to see your whole shortlist.";
+      if (card.hidden) progress.focus();
+    }, 0);
+  });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) update(); });
+  update();
 })();
