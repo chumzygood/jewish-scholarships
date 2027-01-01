@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Luach//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dallas-djcf-jewish-overnight-camp-scholarships@jewish-scholarships
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Dallas Jewish Community Foundation Jewish Overnight Camp Scholarships deadline
+DESCRIPTION:February 17\, 2027 Confirm the deadline on the official page: https://djcf.org/community-impact/additional-grants-and-scholarships/
+URL:https://chumzygood.github.io/jewish-scholarships/scholarships/dallas-djcf-jewish-overnight-camp-scholarships/
+END:VEVENT
+END:VCALENDAR
